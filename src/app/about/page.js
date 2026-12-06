@@ -1,7 +1,7 @@
 import AboutPage from '../../components/about/AboutPage'
 
 export const metadata = {
-    title: 'About | BCBX Innovations Private Limited — BigChalkBox',
+    title: 'About BCBX Innovations Private Limited',
     description:
         'BCBX Innovations Private Limited is an EdTech engineering company solving the hardest, most tedious problems in education so teachers can get back to teaching. Makers of BigChalkBox — AI examination suite for Indian universities.',
     openGraph: {
