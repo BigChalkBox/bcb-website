@@ -56,6 +56,7 @@ const jsonLd = {
                 name: 'India',
             },
             sameAs: [
+                'https://www.linkedin.com/company/bcbx-innovations/',
                 'https://www.youtube.com/@bigchalkbox_ai',
             ],
             makesOffer: {
