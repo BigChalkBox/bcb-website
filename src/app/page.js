@@ -75,8 +75,7 @@ const jsonLd = {
                 name: 'India',
             },
             sameAs: [
-                'https://linkedin.com/company/bigchalkbox',
-                'https://youtube.com/@bigchalkbox_ai',
+                'https://www.youtube.com/@bigchalkbox_ai',
             ],
         },
         {
