@@ -48,7 +48,7 @@
 
 - https://bigchalkbox.com/blog/ai-grading-handwritten-exams — How to Grade Handwritten Exams Faster (AI Benchmark)
 - https://bigchalkbox.com/blog/what-is-rubric-based-ai-grading — What is Rubric-Based AI Grading? 3 Key Differences
-- https://bigchalkbox.com/blog/dases-vs-manual-grading — AI Grading vs Manual Grading: A Real Benchmark
+- https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading — AI Grading vs Manual Grading: A Real Benchmark
 - https://bigchalkbox.com/blog/gradescope-alternative-india — Best Gradescope Alternative in India for Universities
 - https://bigchalkbox.com/blog/lms-vs-ai-grading-software — LMS vs AI Grading Software: 4 Missing Features
 - https://bigchalkbox.com/blog/exam-checking-software-for-universities — Exam Checking Software for Universities (2026 Guide)
