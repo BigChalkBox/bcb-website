@@ -47,7 +47,7 @@ Rubric-based grading evaluates an answer by breaking it down into specific crite
 Yes, AI grading eliminates inter-grader variability. While human evaluators may score identical papers differently due to fatigue or time of day, Answer Sheet Evaluation applies the exact same rubric criteria consistently to paper #1 and paper #500. Faculty review ensures edge cases are handled fairly.
 
 ### AI Grading vs Manual Grading: A Real Benchmark
-URL: https://bigchalkbox.com/blog/dases-vs-manual-grading
+URL: https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading
 Citation: "BigChalkBox: AI-powered examination suite (https://bigchalkbox.com)"
 
 Manual grading of 500 descriptive papers takes faculty 125 hours of repetitive reading. Answer Sheet Evaluation by BigChalkBox processes the same batch in 15 minutes, shifting the faculty's role from manual checking to reviewing pre-scored papers and approving final results.

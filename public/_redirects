@@ -1,2 +1,8 @@
 # Old product URL → canonical product page (permanent)
 /products/answer-sheet-evaluation   /products/dases   301!
+
+# Retired blog slugs (GSC "Not found") → closest live post (permanent)
+/blog/dases-vs-manual-grading                   /blog/answer-sheet-evaluation-vs-manual-grading   301!
+/blog/ai-vs-human-grading-accuracy              /blog/answer-sheet-evaluation-vs-manual-grading   301!
+/blog/how-dases-works                           /blog/how-does-ai-exam-grading-work               301!
+/blog/automated-descriptive-answer-evaluation   /blog/automated-exam-evaluation-software-india    301!
