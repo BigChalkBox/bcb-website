@@ -38,6 +38,7 @@ const jsonLd = {
     '@graph': [
         {
             '@type': 'Organization',
+            '@id': 'https://bigchalkbox.com/#organization',
             name: 'BCBX Innovations Private Limited',
             alternateName: 'BigChalkBox',
             url: 'https://bigchalkbox.com',
@@ -55,8 +56,8 @@ const jsonLd = {
                 name: 'India',
             },
             sameAs: [
-                'https://linkedin.com/company/bigchalkbox',
-                'https://youtube.com/@bigchalkbox_ai',
+                'https://www.linkedin.com/company/bcbx-innovations/',
+                'https://www.youtube.com/@bigchalkbox_ai',
             ],
             makesOffer: {
                 '@type': 'Offer',

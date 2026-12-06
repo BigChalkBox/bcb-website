@@ -144,7 +144,7 @@ export default function SiteFooter() {
                         <h4 style={{ marginTop: '1.5rem' }}>Find us online</h4>
                         <ul>
                             <li>
-                                <a href="https://youtube.com/@dases_ai" target="_blank" rel="noopener noreferrer">
+                                <a href="https://www.youtube.com/@bigchalkbox_ai" target="_blank" rel="noopener noreferrer">
                                     YouTube
                                 </a>
                             </li>

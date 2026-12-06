@@ -96,7 +96,8 @@ export default async function BlogArticlePage({ params }) {
                 },
                 publisher: {
                     '@type': 'Organization',
-                    name: 'Answer Sheet Evaluation',
+                    '@id': 'https://bigchalkbox.com/#organization',
+                    name: 'BCBX Innovations Private Limited',
                     url: 'https://bigchalkbox.com',
                     logo: {
                         '@type': 'ImageObject',
