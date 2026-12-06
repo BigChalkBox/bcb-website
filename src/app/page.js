@@ -4,21 +4,6 @@ export const metadata = {
     title: 'BigChalkBox | AI Examination Suite for Indian Universities — Answer Sheet Evaluation, Question Paper Moderation & More',
     description:
         'BigChalkBox automates answer sheet grading, question paper moderation, and exam content creation for Indian universities. Grade 500 sheets in 15 minutes. Book a Free Demo.',
-    keywords: [
-        'AI answer sheet checking India',
-        'automated answer evaluation software',
-        'question paper moderation software India',
-        'Bloom\'s Taxonomy question paper checker',
-        'AI question paper generation',
-        'university exam automation India',
-        'Answer Sheet Evaluation',
-        'NAAC exam quality improvement',
-        'IQAC digital tools',
-        'EdTech for universities India',
-        'BigChalkBox',
-        'handwritten answer sheet OCR',
-        'descriptive answer grading AI',
-    ],
     alternates: {
         canonical: 'https://bigchalkbox.com',
     },

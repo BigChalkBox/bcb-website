@@ -14,31 +14,6 @@ export const metadata = {
   description:
     'BigChalkBox automates answer sheet grading, question paper moderation, and exam content creation for Indian universities. Grade 500 sheets in 15 minutes. Built by BCBX Innovations Private Limited.',
 
-  keywords: [
-    'BigChalkBox',
-    'BCBX Innovations',
-    'AI answer sheet checking India',
-    'automated answer evaluation software',
-    'question paper moderation software India',
-    "Bloom's Taxonomy question paper checker",
-    "Bloom's Taxonomy question papers",
-    'AI question paper generation India',
-    'university exam automation India',
-    'Answer Sheet Evaluation answer sheet evaluation',
-    'NAAC exam quality improvement',
-    'IQAC digital tools India',
-    'EdTech for universities India',
-    'handwritten answer sheet OCR',
-    'descriptive answer grading AI',
-    'AI grading software India',
-    'exam grading automation',
-    'engineering college assessment software',
-    'AI examination platform India',
-    'education assessment software',
-    'university assessment platform',
-    'handwritten answer evaluation',
-  ],
-
   authors: [{ name: 'BCBX Innovations Private Limited', url: 'https://bigchalkbox.com' }],
   creator: 'BCBX Innovations Private Limited',
   publisher: 'BCBX Innovations Private Limited',
@@ -95,22 +70,6 @@ export const metadata = {
   category: 'educational technology',
 };
 
-// SiteLinksSearchBox — enables Google to show a search box for bigchalkbox.com in SERPs
-const siteLinksSearchBoxLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'BigChalkBox',
-  url: 'https://bigchalkbox.com',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: 'https://bigchalkbox.com/blog?q={search_term_string}',
-    },
-    'query-input': 'required name=search_term_string',
-  },
-};
-
 import SmoothScroll from '@/components/shared/SmoothScroll';
 
 export default function RootLayout({ children }) {
@@ -129,10 +88,6 @@ export default function RootLayout({ children }) {
         <link
           href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
           rel="stylesheet"
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLinksSearchBoxLd) }}
         />
       </head>
       <body>
