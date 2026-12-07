@@ -278,7 +278,7 @@
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-.pp-faq-item h4 {
+.pp-faq-item h3 {
     padding: 1.5rem 0;
     font-size: 1.125rem;
     font-weight: 700;
@@ -288,12 +288,12 @@
     align-items: center;
 }
 
-.pp-faq-item h4 span {
+.pp-faq-item h3 span {
     transition: transform 0.3s;
     color: #64748b;
 }
 
-.pp-faq-item.open h4 span {
+.pp-faq-item.open h3 span {
     transform: rotate(180deg);
 }
 
