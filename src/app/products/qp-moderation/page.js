@@ -2,9 +2,9 @@
 import QPModerationPage from './client-page'
 
 export const metadata = {
-    title: 'Question Paper Moderation | AI Question Paper Quality Audit for Indian Universities',
+    title: { absolute: "AI Question Paper Moderation for Indian Universities" },
     description:
-        "Automated 10-point AI audit for question papers: Bloom's Taxonomy balance, ambiguity detection, out-of-syllabus checker, OR-choice parity, and IQAC-ready moderation reports. Built for Indian universities.",
+        "Audit question papers with AI for Bloom's balance, ambiguity, syllabus coverage and OR-choice parity, and get moderation reports ready for your IQAC.",
     alternates: {
         canonical: 'https://bigchalkbox.com/products/qp-moderation',
     },

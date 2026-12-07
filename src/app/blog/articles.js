@@ -2,6 +2,8 @@ export const articles = [
     {
         "slug": "ai-grading-handwritten-exams",
         "title": "How to Grade Handwritten Exams Faster (AI Benchmark)",
+        "metaTitle": "How to Grade Handwritten Exams Faster with AI",
+        "metaDescription": "Grade handwritten exams faster with AI. BigChalkBox scores each answer sheet against your rubric while faculty review and approve every single mark.",
         "description": "Grading handwritten exams takes weeks. Answer Sheet Evaluation by BigChalkBox processes a 500-student batch in under 15 minutes while faculty retain full approval control.",
         "category": "Technology",
         "tags": [
@@ -257,6 +259,7 @@ export const articles = [
         "slug": "gradescope-alternative-india",
         "isHtml": true,
         "title": "Best Gradescope Alternative in India for Universities",
+        "metaTitle": "Gradescope Alternative in India for Universities",
         "description": "Looking for an education assessment software built for Indian exams? Answer Sheet Evaluation handles handwritten OR-questions and NAAC compliance.",
         "category": "Comparisons",
         "tags": [
@@ -419,6 +422,8 @@ export const articles = [
         "slug": "exam-checking-software-for-universities",
         "isHtml": true,
         "title": "Exam Checking Software for Universities (2026 Guide)",
+        "metaTitle": "Exam Checking Software for Universities: 2026 Guide",
+        "metaDescription": "Check university answer sheets faster with BigChalkBox: AI evaluation against your rubric, faculty review of every score, and quicker exam results.",
         "description": "Stop delaying results. Answer Sheet Evaluation by BigChalkBox processes thousands of scripts in hours, turning exam checking into a streamlined, faculty-approved digital process.",
         "category": "Technology",
         "tags": [
@@ -585,6 +590,7 @@ export const articles = [
         "slug": "how-does-ai-exam-grading-work",
         "isHtml": true,
         "title": "How Does AI Exam Grading Work? A Technical Breakdown",
+        "metaTitle": "How Does AI Exam Grading Work? | 3-Step AI Pipeline",
         "description": "Curious about the technology? See the 3-step pipeline: handwriting extraction, semantic mapping, and rubric-based scoring.",
         "category": "Technology",
         "tags": [
@@ -666,6 +672,7 @@ export const articles = [
         "slug": "automated-exam-evaluation-software-india",
         "isHtml": true,
         "title": "Automated Exam Evaluation Software for Indian Colleges",
+        "metaTitle": "Automated Exam Evaluation Software for Indian Colleges",
         "description": "Looking for automated evaluation? Answer Sheet Evaluation handles handwritten OR-questions, providing the scale Indian colleges demand.",
         "category": "Technology",
         "tags": [
@@ -746,6 +753,7 @@ export const articles = [
         "slug": "best-exam-grading-software-india-2026",
         "isHtml": true,
         "title": "Best Exam Grading Software in India (2026 Comparison)",
+        "metaTitle": "Best Exam Grading Software in India: 2026 Comparison",
         "description": "Comparing the top exam grading tools. Discover why Answer Sheet Evaluation is the choice for descriptive handwritten exams.",
         "category": "Comparisons",
         "tags": [
@@ -908,6 +916,7 @@ export const articles = [
         "slug": "how-to-evaluate-or-question-exams",
         "isHtml": true,
         "title": "How to Evaluate 'OR' Choice Questions with AI Software",
+        "metaTitle": "Evaluate OR Choice Questions with AI Software | BigChalkBox",
         "description": "Indian exams use complex OR-choices. Answer Sheet Evaluation automatically detects which question the student attempted and applies the correct rubric.",
         "category": "Technology",
         "tags": [
@@ -1070,6 +1079,7 @@ export const articles = [
         "slug": "how-to-ensure-exam-paper-quality-naac",
         "isHtml": true,
         "title": "How to Ensure Exam Paper Quality for NAAC Compliance",
+        "metaTitle": "Exam Paper Quality for NAAC Compliance | BigChalkBox",
         "description": "Stop guessing on paper quality. Question Paper Moderation audits your exams for ambiguity, syllabus alignment, and cognitive depth.",
         "category": "Compliance",
         "tags": [
@@ -1232,6 +1242,7 @@ export const articles = [
         "slug": "how-to-generate-university-question-papers-automatically",
         "isHtml": true,
         "title": "How to Generate University Question Papers Automatically",
+        "metaTitle": "Generate University Question Papers Automatically",
         "description": "Stop drafting exams manually. Learn how Question Paper Generation creates syllabus-perfect, Bloom's-balanced, anti-repeat exam papers in seconds.",
         "category": "Technology",
         "tags": [
@@ -1313,6 +1324,7 @@ export const articles = [
         "slug": "how-to-create-lesson-plans-from-syllabus",
         "isHtml": true,
         "title": "How to Create Lesson Plans from a University Syllabus",
+        "metaTitle": "How to Create Lesson Plans from a University Syllabus",
         "description": "Convert your raw syllabus into daily lesson plans instantly. See how Teacher Notes by BigChalkBox generates structured teaching materials automatically.",
         "category": "Tutorial",
         "tags": [
@@ -1394,6 +1406,7 @@ export const articles = [
         "slug": "how-to-create-personalized-student-revision-plans",
         "isHtml": true,
         "title": "How to Create Personalized Student Revision Plans at Scale",
+        "metaTitle": "Personalized Student Revision Plans at Scale | BigChalkBox",
         "description": "Stop using one-size-fits-all study guides. Exam Prep by BigChalkBox generates bespoke revision plans using data from Answer Sheet Evaluation.",
         "category": "Technology",
         "tags": [
@@ -1475,6 +1488,7 @@ export const articles = [
         "slug": "how-to-map-exam-questions-to-blooms-taxonomy",
         "isHtml": true,
         "title": "How to Map Exam Questions to Bloom's Taxonomy for NAAC",
+        "metaTitle": "Map Exam Questions to Bloom's Taxonomy for NAAC",
         "description": "Struggling with Criterion 2.6? Learn how Question Paper Moderation automatically maps drafted exams to Bloom's Taxonomy for instant NAAC compliance.",
         "category": "Tutorial",
         "tags": [
@@ -1556,6 +1570,7 @@ export const articles = [
         "slug": "how-to-prevent-question-repetition-university-exams",
         "isHtml": true,
         "title": "How to Prevent Question Repetition in University Exams",
+        "metaTitle": "Prevent Question Repetition in University Exams | BigChalkBox",
         "description": "Stop repeating the same questions every semester. See how Question Paper Generation's Anti-Repeat Engine cross-references 5 years of historical data.",
         "category": "Technology",
         "tags": [
@@ -1637,6 +1652,8 @@ export const articles = [
         "slug": "how-to-create-accurate-answer-key-university-exams",
         "isHtml": true,
         "title": "How to Create an Accurate Answer Key for University Exams",
+        "metaTitle": "How to Create an Accurate Answer Key for University Exams",
+        "metaDescription": "Learn how to create accurate answer keys for university exams with clear rubrics, partial marks, acceptable alternatives, and fair evaluation.",
         "description": "An accurate answer key is not just a list of correct answers. For a university exam, it is the document that turns a question paper into a fair, consistent, auditable evaluation process.",
         "category": "Tutorial",
         "tags": [
@@ -1714,6 +1731,8 @@ export const articles = [
     "slug": "how-to-build-better-test-papers-for-fair-student-assessment",
     "isHtml": true,
     "title": "How to Build Better Test Papers for Fair Student Assessment",
+    "metaTitle": "How to Build Better Test Papers for Fair Assessment",
+    "metaDescription": "Learn how to build fair test papers that align learning outcomes, balance difficulty and improve grading consistency across university evaluators.",
     "description": "Better test papers measure the right learning outcomes and make grading more consistent across evaluators.",
     "category": "Guide",
     "tags": [

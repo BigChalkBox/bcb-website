@@ -2,9 +2,9 @@
 import QPGenerationPage from './client-page'
 
 export const metadata = {
-    title: 'Question Paper Generation | AI Question Paper Generator for Indian Universities',
+    title: { absolute: "AI Question Paper Generator for Universities | BigChalkBox" },
     description:
-        "Generate syllabus-perfect, Bloom's-balanced, anti-repeat question papers in seconds. BigChalkBox's QP Generator creates curriculum-aligned exam papers with difficulty control and export-ready formatting.",
+        "Generate syllabus-perfect, Bloom's-balanced question papers with difficulty control, anti-repeat rules, and export-ready formatting using BigChalkBox.",
     alternates: {
         canonical: 'https://bigchalkbox.com/products/qp-generation',
     },

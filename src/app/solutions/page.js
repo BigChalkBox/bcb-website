@@ -2,9 +2,9 @@ import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import SolutionsPage from '../../components/solutions/SolutionsPage'
 
 export const metadata = {
-    title: 'Solutions | AI Exam Grading, Rubric Generation & Automated Assessment',
+    title: { absolute: "AI Exam Automation & Grading Solutions | BigChalkBox" },
     description:
-        'Automate your entire exam workflow: question paper creation, AI rubric generation, handwritten answer evaluation at 98% accuracy, and detailed student feedback reports. Grade 500 sheets in parallel.',
+        "Automate exam workflows with AI question paper generation, rubric creation, handwritten answer evaluation, parallel grading, and detailed student feedback.",
     alternates: {
         canonical: 'https://bigchalkbox.com/solutions',
     },

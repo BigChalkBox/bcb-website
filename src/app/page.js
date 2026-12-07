@@ -1,9 +1,9 @@
 import LandingPage from '../components/landing/LandingPage'
 
 export const metadata = {
-    title: 'BigChalkBox | AI Examination Suite for Indian Universities — Answer Sheet Evaluation, Question Paper Moderation & More',
+    title: { absolute: "BigChalkBox AI Examination Suite for Indian Universities" },
     description:
-        'BigChalkBox automates answer sheet grading, question paper moderation, and exam content creation for Indian universities. Grade 500 sheets in 15 minutes. Book a Free Demo.',
+        "BigChalkBox automates answer sheet evaluation, question paper moderation, and exam content creation for Indian universities. Book a free demo.",
     alternates: {
         canonical: 'https://bigchalkbox.com',
     },
