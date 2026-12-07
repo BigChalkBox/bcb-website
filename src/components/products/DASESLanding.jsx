@@ -402,6 +402,9 @@ export default function DASESLanding() {
                                     )
                                 })}
                             </div>
+                            <p className="lp-faq-subtitle" style={{ textAlign: 'center', marginTop: '1.5rem' }}>
+                                Reports include CO and CO-PO mapping built from your own outcomes and matrix. See a <Link href="/blog/co-po-attainment-calculation">worked example of CO-PO attainment calculation</Link>.
+                            </p>
                         </FadeIn>
                     </section >
 
