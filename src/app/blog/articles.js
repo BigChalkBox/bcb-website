@@ -418,92 +418,6 @@ export const articles = [
         ]
     },
     {
-        "slug": "how-to-improve-naac-score-examinations",
-        "isHtml": true,
-        "title": "How to Improve NAAC Score Through Digital Exams",
-        "description": "Struggling with NAAC Criterion 2.6? Question Paper Moderation generates instant Bloom's Taxonomy mapping reports for every examination.",
-        "category": "Compliance",
-        "tags": [
-            "NAAC",
-            "Bloom's Taxonomy",
-            "IQAC",
-            "education assessment software",
-            "university assessment platform"
-        ],
-        "publishedAt": "2026-03-24",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
-        "author": {
-            "name": "Dr. Priya Venkataraman",
-            "credentials": "12 years in Indian higher education administration."
-        },
-        "heroAnswer": "<p>Improving NAAC scores for examinations requires documented evidence of cognitive evaluation standards, not just basic marking. The <a href=\"https://bigchalkbox.com/products/question-paper-moderation\">Question Paper Moderation</a> module by BigChalkBox automatically maps every exam question to Bloom's Taxonomy levels during the drafting phase, giving your IQAC team instant, verifiable compliance reports without relying on manual faculty paperwork.</p>",
-        "sections": [
-            {
-                "heading": "NAAC compliance is a data problem, not just an academic one",
-                "content": "<p>When preparing for a NAAC peer team visit, universities often scramble to prove that their examination systems evaluate higher-order thinking skills. Criterion 2.6 specifically demands that institutions map their evaluation mechanisms to Course Outcomes (COs) and cognitive levels. Historically, universities have tried to solve this by forcing faculty to fill out massive spreadsheets at the end of the semester.</p>\n<p>In Indian higher education, Internal Quality Assurance Cells (IQAC) spend months chasing faculty for these retroactive mappings. Because the mapping happens after the exam has already been conducted, the data is often inaccurate or hastily assembled just to satisfy the auditors. This \"paperwork compliance\" fails to actually improve the quality of the assessments.</p>\n<p>To secure top accreditation grades, institutions need a university assessment platform that generates this documentation automatically as a byproduct of the actual examination drafting process.</p>"
-            },
-            {
-                "heading": "The cognitive gap in manual exam drafting",
-                "content": "<p>A robust education assessment software analyzes the linguistic structure of an exam before it reaches the students. Here is how a traditional manual audit compares to a digital moderation pipeline.</p>\n<table>\n<thead>\n<tr>\n<th>Audit Metric</th>\n<th>Manual Faculty Audit</th>\n<th>BigChalkBox Automated Audit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bloom's Taxonomy Mapping</td>\n<td>Retroactive estimation on spreadsheets</td>\n<td>Real-time parsing of question verbs</td>\n</tr>\n<tr>\n<td>Syllabus Coverage</td>\n<td>Visual estimation by Head of Department</td>\n<td>Strict percentage breakdown across modules</td>\n</tr>\n<tr>\n<td>Difficulty Distribution</td>\n<td>Subjective \"feel\" of the paper</td>\n<td>Calculated cognitive load metric</td>\n</tr>\n<tr>\n<td>IQAC Documentation</td>\n<td>Compiled manually months later</td>\n<td>Generated instantly as a downloadable PDF</td>\n</tr>\n</tbody>\n</table>\n<p>Automating the audit removes the friction between the IQAC cell and the teaching faculty, guaranteeing that every paper is compliant before printing.</p>"
-            },
-            {
-                "heading": "A fully worked example: Auditing a poorly drafted question",
-                "content": "<p>Consider a junior faculty member drafting a mid-term exam for a networking course. They write: \"What is a router?\" (5 Marks). Here is how the systems handle this draft.</p>\n<table>\n<thead>\n<tr>\n<th>Moderation Step</th>\n<th>Traditional Process</th>\n<th>BigChalkBox Process</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Draft Submission</td>\n<td>Faculty emails a Word document to the HOD.</td>\n<td>Faculty types the question into the moderation portal.</td>\n</tr>\n<tr>\n<td>2. Cognitive Audit</td>\n<td>HOD skims the paper and approves it.</td>\n<td>AI flags the question: \"Low cognitive demand for 5 marks (L1: Remember)\".</td>\n</tr>\n<tr>\n<td>3. Remediation</td>\n<td>None. The flawed question goes to students.</td>\n<td>System suggests: \"Explain how a router determines path selection (L4: Analyze)\".</td>\n</tr>\n<tr>\n<td>4. Update</td>\n<td>N/A</td>\n<td>Faculty accepts the AI suggestion and updates the draft.</td>\n</tr>\n<tr>\n<td>5. Final Report</td>\n<td>Faculty manually marks \"Analyze\" on a spreadsheet later.</td>\n<td>System locks the paper and generates a certified Bloom's distribution report.</td>\n</tr>\n</tbody>\n</table>\n<p>This pre-emptive moderation ensures that the university consistently evaluates higher-order thinking skills, exactly as NAAC mandates.</p>"
-            },
-            {
-                "heading": "Empowering the Head of Department",
-                "content": "<p>Automated moderation is designed to assist academic leaders, not bypass them. While the AI is excellent at parsing verbs and checking syllabus coverage, the final academic authority must always rest with the department leadership.</p>\n<p>With BigChalkBox, the AI generates a comprehensive 10-point audit report for every submitted draft, highlighting potential imbalances in difficulty or missing syllabus modules. However, the system cannot finalize the paper. The Head of Department (HOD) must log in, review the AI's flagged warnings, and either mandate revisions from the faculty or explicitly override the warnings.</p>\n<p>The paper is only finalized and sent to the examination branch when the human HOD clicks \"Approve\".</p>"
-            },
-            {
-                "heading": "Common mistakes during IQAC digital transitions",
-                "content": "<p>When transitioning from manual spreadsheets to automated moderation platforms, IQAC coordinators often face structural challenges. Avoid these critical mistakes:</p>\n<ul>\n<li>Waiting until the end of the semester to implement the software; roll it out during the mid-term drafting phase to train faculty early.</li>\n<li>Ignoring the AI's syllabus coverage warnings, resulting in question papers that heavily favor only the first two modules of a course.</li>\n<li>Failing to explicitly map Course Outcomes (COs) to the platform before faculty begin drafting their questions.</li>\n<li>Assuming the AI replaces the HOD's review phase, leading to highly complex questions that technically fit the syllabus but are inappropriate for the students' actual level.</li>\n</ul>\n<p>Successful transitions happen when the technology is used to enforce existing university policies, not circumvent them.</p>"
-            },
-            {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before an IQAC cell commits to digitizing their examination moderation, they should verify their institutional readiness against this matrix:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Course Outcomes (COs) are clearly defined and approved by the academic council</td>\n<td></td>\n</tr>\n<tr>\n<td>Faculty are trained on the fundamentals of Bloom's Taxonomy verbs</td>\n<td></td>\n</tr>\n<tr>\n<td>The HOD has designated time blocked out for reviewing AI audit reports</td>\n<td></td>\n</tr>\n<tr>\n<td>The examination branch accepts digitally verified papers instead of physical signatures</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Meeting these prerequisites ensures that the digital audit reports will be accepted by both internal management and external NAAC peers.</p>"
-            },
-            {
-                "heading": "Automate compliance and elevate academic standards",
-                "content": "<p>Securing a high NAAC grade requires undeniable proof of rigorous, standardized evaluation. By automating the moderation and mapping process, universities eliminate retroactive paperwork and guarantee that every examination meets the highest cognitive standards.</p>\n<p>To see how your current question papers score on an automated Bloom's Taxonomy audit, <a href=\"https://bigchalkbox.com\">schedule a specialized demo</a> or explore the features of <a href=\"https://bigchalkbox.com/products/question-paper-moderation\">Question Paper Moderation</a> today.</p>"
-            }
-        ],
-        "faqItems": [
-            {
-                "question": "Does BigChalkBox generate reports acceptable for NAAC Criterion 2.6?",
-                "answer": "Yes. BigChalkBox's Question Paper Moderation automatically generates detailed cognitive mapping reports that directly fulfill the documentation requirements for NAAC Criterion 2.6 regarding student evaluation."
-            },
-            {
-                "question": "Can the AI rewrite poorly structured exam questions?",
-                "answer": "Yes. If the AI detects a question that is too simplistic for the assigned marks (e.g., a simple 'Define' question for 10 marks), it will flag the issue and suggest a higher-order alternative for the faculty to consider."
-            },
-            {
-                "question": "Does BigChalkBox replace the Head of Department's review?",
-                "answer": "No. The system acts as a high-speed auditor. It generates a 10-point quality report, but the HOD must review the report and explicitly approve the paper before it is finalized for printing."
-            },
-            {
-                "question": "How does BigChalkBox ensure syllabus coverage?",
-                "answer": "Faculty input the syllabus breakdown beforehand. When a paper is drafted, the AI maps the questions against the modules and flags the HOD if any module is over-represented or entirely ignored."
-            },
-            {
-                "question": "Is it difficult for faculty to learn this new platform?",
-                "answer": "Not at all. The interface is designed to mimic standard word processors. Faculty simply type their questions, and the AI handles all the complex Bloom's Taxonomy and CO mapping in the background seamlessly."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/qpm-blooms-taxonomy-map.png",
-                "alt": "Question Paper Moderation showing Bloom's Taxonomy mapping for NAAC",
-                "caption": "Bloom's Taxonomy analysis generated automatically. Used directly for NAAC Criterion 2.6 documentation."
-            },
-            {
-                "src": "/blog-images/qpm-moderation-report.png",
-                "alt": "Question Paper Moderation's 10-point audit report",
-                "caption": "The 10-point quality audit. Each flagged cognitive issue includes a suggested rewrite from the AI."
-            }
-        ]
-    },
-    {
         "slug": "how-does-ai-exam-grading-work",
         "isHtml": true,
         "title": "How Does AI Exam Grading Work? A Technical Breakdown",
@@ -831,88 +745,6 @@ export const articles = [
         ]
     },
     {
-        "slug": "how-to-ensure-exam-paper-quality-naac",
-        "isHtml": true,
-        "title": "How to Ensure Exam Paper Quality for NAAC Compliance",
-        "metaTitle": "Exam Paper Quality for NAAC Compliance | BigChalkBox",
-        "description": "Stop guessing on paper quality. Question Paper Moderation audits your exams for ambiguity, syllabus alignment, and cognitive depth.",
-        "category": "Compliance",
-        "tags": [
-            "NAAC",
-            "quality assurance",
-            "exam moderation",
-            "education assessment software",
-            "university assessment platform"
-        ],
-        "publishedAt": "2026-04-10",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
-        "author": {
-            "name": "Dr. Priya Venkataraman",
-            "credentials": "12 years in Indian higher education administration."
-        },
-        "heroAnswer": "<p>Institutions struggle to objectively prove exam quality to accreditors. To ensure exam paper quality for NAAC compliance, universities use Question Paper Moderation by BigChalkBox, an advanced <a href=\"https://bigchalkbox.com/products/question-paper-moderation\">education assessment software</a>. It runs a 10-point audit on drafted papers, flagging out-of-syllabus questions and ambiguous phrasing with AI-suggested rewrites, which human faculty then review and approve.</p>",
-        "sections": [
-            {
-                "heading": "The pressure of NAAC accreditation",
-                "content": "<p>For Indian universities, the National Assessment and Accreditation Council (NAAC) grade dictates funding, reputation, and autonomy. NAAC places heavy emphasis on the quality of student assessment. However, proving that thousands of internal exam papers meet high cognitive standards is notoriously difficult.</p>\n<p>Traditionally, exam moderation is a subjective, closed-door process. Senior faculty glance through papers drafted by juniors, often missing subtle ambiguities or failing to map questions to specific Course Outcomes (COs). This lack of documented, objective quality control results in poor NAAC scores.</p>\n<p>By digitizing the moderation process with a university assessment platform, institutions generate an irrefutable, digital audit trail proving that every single question was rigorously evaluated before the exam was administered.</p>"
-            },
-            {
-                "heading": "Standardizing the moderation audit",
-                "content": "<p>An AI-assisted moderation tool removes subjectivity by evaluating every drafted question paper against a strict, multi-point rubric.</p>\n<table>\n<thead>\n<tr>\n<th>Audit Parameter</th>\n<th>Manual Moderation Limit</th>\n<th>BigChalkBox AI Capability</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Syllabus Alignment</td>\n<td>Relies on the moderator's memory.</td>\n<td>Cross-references every question against the exact uploaded syllabus document.</td>\n</tr>\n<tr>\n<td>Bloom's Taxonomy</td>\n<td>Often ignored or mapped incorrectly.</td>\n<td>Analyzes verbs and phrasing to accurately classify cognitive depth.</td>\n</tr>\n<tr>\n<td>Language Clarity</td>\n<td>Subjective grammar checks.</td>\n<td>Flags complex sentence structures that might confuse ESL students.</td>\n</tr>\n<tr>\n<td>Difficulty Balance</td>\n<td>Eyeballed estimation.</td>\n<td>Mathematically analyzes historical data to project the paper's overall difficulty.</td>\n</tr>\n</tbody>\n</table>\n<p>By surfacing these objective metrics instantly, the AI allows human moderators to focus their expertise on high-level academic refinement rather than basic proofreading.</p>"
-            },
-            {
-                "heading": "A fully worked example: Fixing an ambiguous question",
-                "content": "<p>Consider a junior faculty member submitting a drafted question for a 3rd-year Economics paper: \"Discuss inflation and how it affects things in India.\"</p>\n<table>\n<thead>\n<tr>\n<th>Moderation Phase</th>\n<th>System Action</th>\n<th>Faculty Review</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Draft Submission</td>\n<td>AI ingests the drafted question paper.</td>\n<td>Moderator opens the digital review dashboard.</td>\n</tr>\n<tr>\n<td>2. Quality Audit</td>\n<td>AI flags the question as \"Ambiguous/Vague\" and \"Low Cognitive Depth\".</td>\n<td>Moderator views the specific flags triggered.</td>\n</tr>\n<tr>\n<td>3. Rewrite Suggestion</td>\n<td>AI suggests: \"Analyze the impact of rising inflation rates on the purchasing power of the Indian middle class.\"</td>\n<td>Moderator evaluates the AI's suggestion.</td>\n</tr>\n<tr>\n<td>4. Human Decision</td>\n<td>System waits for authorization.</td>\n<td>Moderator clicks \"Accept Suggestion\" to update the draft.</td>\n</tr>\n<tr>\n<td>5. Audit Logging</td>\n<td>System logs the original draft, the AI flag, and the moderator's final decision.</td>\n<td>University now has proof of active quality assurance for NAAC.</td>\n</tr>\n</tbody>\n</table>\n<p>This collaborative workflow ensures that exams are consistently rigorous and clearly phrased, eliminating student confusion in the examination hall.</p>"
-            },
-            {
-                "heading": "Retaining academic authority",
-                "content": "<p>While AI is excellent at enforcing structural rules and flagging grammatical ambiguity, it lacks the contextual nuance of a tenured professor. The AI does not understand the specific pedagogical goals of a unique departmental course.</p>\n<p>For this reason, BigChalkBox's architecture relies on the \"Human-in-the-loop\" principle. The AI performs the initial 10-point audit and generates suggestions, but it cannot alter the exam paper independently. The moderation report is purely advisory.</p>\n<p>A designated faculty moderator must review the AI's flags. If the AI suggests a rewrite that alters the academic intent of the question, the faculty member simply rejects the suggestion. The human expert always retains the final say on what appears on the exam.</p>"
-            },
-            {
-                "heading": "Common mistakes in exam moderation",
-                "content": "<p>When universities attempt to standardize their exam moderation processes, they often fall into administrative traps. Avoid these critical mistakes:</p>\n<ul>\n<li>Relying solely on paper-based moderation trails, which are easily lost and impossible to compile efficiently during a NAAC peer team visit.</li>\n<li>Failing to map questions to Bloom's Taxonomy levels during the drafting phase, forcing faculty to reverse-engineer the mapping later.</li>\n<li>Ignoring the difficulty imbalance between \"OR\" choices, leading to statistically skewed student outcomes.</li>\n<li>Implementing software that forces automatic rewrites without requiring explicit human faculty approval.</li>\n</ul>\n<p>Effective quality assurance requires digital tools that support, rather than bypass, human academic judgment.</p>"
-            },
-            {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before a university attempts to digitize its moderation workflow for NAAC compliance, it should verify its readiness against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Syllabus documents are digitized and ready to be fed into the mapping engine</td>\n<td></td>\n</tr>\n<tr>\n<td>Course Outcomes (COs) are clearly defined for every subject</td>\n<td></td>\n</tr>\n<tr>\n<td>The moderation platform generates downloadable audit logs for accreditation proof</td>\n<td></td>\n</tr>\n<tr>\n<td>The system mandates human review before any drafted question is finalized</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these prerequisites ensures that the transition to digital moderation will directly yield the evidence required by accreditation bodies.</p>"
-            },
-            {
-                "heading": "Prove your academic rigor objectively",
-                "content": "<p>Securing a top NAAC grade requires more than just claiming high standards; it requires proving them through documented workflows. By deploying an AI-assisted moderation platform, universities can guarantee that every examination administered meets the highest cognitive and structural benchmarks.</p>\n<p>To see the 10-point quality audit identify flaws in a drafted exam paper in real-time, <a href=\"https://bigchalkbox.com\">schedule a specialized technical demo</a> or explore the compliance features of <a href=\"https://bigchalkbox.com/products/question-paper-moderation\">Question Paper Moderation</a> today.</p>"
-            }
-        ],
-        "faqItems": [
-            {
-                "question": "What does a 10-point exam audit include?",
-                "answer": "Question Paper Moderation's 10-point audit checks for syllabus alignment, grammatical clarity, appropriate cognitive depth (Bloom's Taxonomy), balanced difficulty across OR-choices, time-to-completion estimates, and proper mark distribution, ensuring a standard, fair examination."
-            },
-            {
-                "question": "How does the software help with NAAC compliance?",
-                "answer": "NAAC requires evidence of robust assessment quality. BigChalkBox generates an immutable digital audit log for every exam paper, proving exactly how the draft was evaluated, what changes were suggested, and who approved the final version."
-            },
-            {
-                "question": "Can the AI rewrite bad questions automatically?",
-                "answer": "No. The AI will flag poorly constructed questions and suggest academically sound rewrites, but it cannot apply those changes automatically. A designated human moderator must review the suggestion and click to approve it."
-            },
-            {
-                "question": "Does it check if questions are out of syllabus?",
-                "answer": "Yes. The platform cross-references the drafted questions against the specific, uploaded syllabus document for that course. If a question addresses concepts outside the defined scope, the system flags it as 'Out of Syllabus' for the moderator."
-            },
-            {
-                "question": "Can it analyze Bloom's Taxonomy levels?",
-                "answer": "Yes. The NLP engine analyzes the verbs and structural complexity of each question to automatically classify it into the appropriate Bloom's Taxonomy level (e.g., Remember, Understand, Apply, Analyze), helping faculty ensure appropriate cognitive depth."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/qpm-moderation-report.png",
-                "alt": "Question Paper Moderation's 10-point audit report",
-                "caption": "The digital review dashboard showing the 10-point quality audit. Each flagged issue includes a suggested rewrite for the human moderator to review."
-            }
-        ]
-    },
-    {
         "slug": "how-to-manage-answer-sheet-evaluation",
         "isHtml": true,
         "title": "How to Manage Answer Sheet Evaluation at Scale",
@@ -1234,88 +1066,6 @@ export const articles = [
         ]
     },
     {
-        "slug": "how-to-prevent-question-repetition-university-exams",
-        "isHtml": true,
-        "title": "How to Prevent Question Repetition in University Exams",
-        "metaTitle": "Prevent Question Repetition in University Exams | BigChalkBox",
-        "description": "Stop repeating the same questions every semester. See how Question Paper Generation's Anti-Repeat Engine cross-references 5 years of historical data.",
-        "category": "Technology",
-        "tags": [
-            "question repetition",
-            "exam security",
-            "Question Paper Generation",
-            "education assessment software",
-            "university assessment platform"
-        ],
-        "publishedAt": "2026-04-30",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
-        "author": {
-            "name": "Arjun Mehta",
-            "credentials": "7 years in NLP and educational AI."
-        },
-        "heroAnswer": "<p>When faculty rush to draft exams, they frequently reuse questions. Universities prevent question repetition across semesters by using an <a href=\"https://bigchalkbox.com/products/question-paper-generation\">education assessment software</a> like Question Paper Generation by BigChalkBox. The system cross-references the proposed draft against the last 5 years of historical exam data, automatically flagging repeated questions and suggesting syllabus-aligned alternatives, allowing faculty to finalize a truly unique paper.</p>",
-        "sections": [
-            {
-                "heading": "The predictability problem in higher education",
-                "content": "<p>In Indian universities, students often joke that if you study the last five years of exam papers, you are guaranteed to pass. This predictability degrades the academic integrity of the institution's evaluation process.</p>\n<p>When drafting new exams, faculty members are typically working under severe time constraints. Relying on memory, they inadvertently pull questions from recent semesters. Sometimes, they attempt to change the question slightly by altering a few words, but the core cognitive demand remains identical.</p>\n<p>To combat this, leading institutions are deploying a centralized university assessment platform with semantic search capabilities, mathematically ensuring that the upcoming exam is both fresh and unpredictable.</p>"
-            },
-            {
-                "heading": "Detecting repetition beyond simple keywords",
-                "content": "<p>Automated anti-repeat tools do not just look for identical strings of text; they analyze the underlying meaning of the question.</p>\n<table>\n<thead>\n<tr>\n<th>Detection Method</th>\n<th>Manual Faculty Check</th>\n<th>BigChalkBox Anti-Repeat Engine</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Memory recall</td>\n<td>\"I don't think I asked this last year.\"</td>\n<td>Cross-references 10,000+ historical questions instantly.</td>\n</tr>\n<tr>\n<td>Paraphrase detection</td>\n<td>Easily fooled by changed vocabulary.</td>\n<td>Semantic AI identifies identical concepts regardless of phrasing.</td>\n</tr>\n<tr>\n<td>Numerical variations</td>\n<td>Changing '5' to '10' in a math problem.</td>\n<td>Flags identical problem structures despite different numbers.</td>\n</tr>\n<tr>\n<td>Replacement speed</td>\n<td>Hours spent finding a new question.</td>\n<td>Suggests an immediate, syllabus-aligned alternative in seconds.</td>\n</tr>\n</tbody>\n</table>\n<p>This engine forces the creation of genuinely new assessments, driving students to study the syllabus rather than past papers.</p>"
-            },
-            {
-                "heading": "A fully worked example: Cross-referencing an Economics draft",
-                "content": "<p>Consider an Economics professor drafting the final exam for Macroeconomics. They have proposed 10 long-answer questions.</p>\n<table>\n<thead>\n<tr>\n<th>Verification Step</th>\n<th>System Action</th>\n<th>Faculty Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Draft Upload</td>\n<td>System ingests the proposed 10-question draft.</td>\n<td>Faculty uploads the Word document to the portal.</td>\n</tr>\n<tr>\n<td>2. Historical Scan</td>\n<td>AI scans the university's database back to 2021.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>3. Repetition Flag</td>\n<td>System flags Q3 as 95% similar to a question from Fall 2023.</td>\n<td>Faculty reviews the side-by-side comparison.</td>\n</tr>\n<tr>\n<td>4. Question Replacement</td>\n<td>System suggests three unused questions from the same syllabus unit.</td>\n<td>Faculty selects a fresh question on 'Fiscal Deficit'.</td>\n</tr>\n<tr>\n<td>5. Final Approval</td>\n<td>System logs the paper as 100% unique for the current year.</td>\n<td>Faculty submits the finalized draft for printing.</td>\n</tr>\n</tbody>\n</table>\n<p>This instant feedback loop prevents embarrassing repetitions before the paper ever reaches the student desks.</p>"
-            },
-            {
-                "heading": "AI as the detective, human as the judge",
-                "content": "<p>While semantic AI is incredibly powerful at finding similar questions, it can occasionally be overzealous. Two questions might share 90% semantic similarity but ask for completely different analytical conclusions based on the same foundational concept.</p>\n<p>BigChalkBox enforces a \"Human-in-the-loop\" review process. The Anti-Repeat Engine acts as a detective, surfacing evidence of past usage and highlighting the exact semester the similar question appeared.</p>\n<p>The human faculty member acts as the judge. They review the AI's evidence. If they determine the questions are genuinely testing different skills, they can override the warning and keep the question. The AI provides the historical data, but the faculty retains academic judgment.</p>"
-            },
-            {
-                "heading": "Common mistakes when attempting to prevent repetition",
-                "content": "<p>When universities try to fix predictable exams manually, they often adopt flawed policies. Avoid these critical mistakes:</p>\n<ul>\n<li>Banning faculty from using any question bank, forcing them to write everything from scratch, which drastically lowers the overall quality of the paper.</li>\n<li>Relying on basic \"Ctrl+F\" keyword searches, which completely fail to detect paraphrased or slightly modified repeated questions.</li>\n<li>Failing to digitize the university's historical exam archive, meaning the AI has no baseline data to compare new drafts against.</li>\n<li>Deploying software that auto-deletes flagged questions without giving the faculty member a chance to review the decision.</li>\n</ul>\n<p>A successful anti-repeat strategy relies on a comprehensive digital archive and sophisticated semantic analysis.</p>"
-            },
-            {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before a university mandates anti-repeat scanning, they should verify their infrastructure against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The past 3-5 years of exam papers have been digitized and uploaded</td>\n<td></td>\n</tr>\n<tr>\n<td>The university possesses a vetted bank of unused questions for replacements</td>\n<td></td>\n</tr>\n<tr>\n<td>Faculty understand how semantic similarity differs from exact text matches</td>\n<td></td>\n</tr>\n<tr>\n<td>The platform allows faculty to override the AI and retain a flagged question</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these prerequisites ensures that the anti-repeat policy will enhance exam quality rather than frustrate the drafting faculty.</p>"
-            },
-            {
-                "heading": "Restore unpredictability to your exams",
-                "content": "<p>The era of students effortlessly guessing the final exam based on historical patterns is over. By implementing an automated Anti-Repeat Engine, universities can guarantee that every examination is a rigorous, unique assessment of student knowledge.</p>\n<p>To see how a drafted paper is cross-referenced against 5 years of history in seconds, <a href=\"https://bigchalkbox.com\">schedule a strategic consultation</a> or explore the features of <a href=\"https://bigchalkbox.com/products/question-paper-generation\">Question Paper Generation</a> today.</p>"
-            }
-        ],
-        "faqItems": [
-            {
-                "question": "Does the Anti-Repeat Engine catch paraphrased questions?",
-                "answer": "Yes. The Anti-Repeat Engine uses semantic AI, meaning it doesn't just look for exact word matches. It understands the underlying concept being tested and will flag a question even if the professor has paraphrased it from a previous year's exam."
-            },
-            {
-                "question": "How far back does the system check for repetition?",
-                "answer": "The system can check as far back as the university has digitized records. Typically, institutions configure the engine to cross-reference the last 3 to 5 years of historical exam data."
-            },
-            {
-                "question": "Can faculty override the AI if they want to keep a question?",
-                "answer": "Yes. BigChalkBox utilizes a human-in-the-loop workflow. The AI flags the potential repetition, but the faculty member can review the warning and choose to override it if they believe the question is necessary for the current exam."
-            },
-            {
-                "question": "What happens if a question is flagged as a repeat?",
-                "answer": "If a question is flagged and the faculty decides to replace it, the system immediately suggests several unused, syllabus-aligned alternatives from the university's approved question bank to instantly swap in."
-            },
-            {
-                "question": "Does the system catch numerical changes in math problems?",
-                "answer": "Yes. The semantic engine recognizes the underlying structure of a calculation problem. If a professor merely changes a '5' to a '10' in a physics equation from last year, the system will still flag it as a repeated conceptual test."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/qp-generation-anti-repeat.png",
-                "alt": "Question Paper Generation Anti-Repeat Engine flagging a duplicate",
-                "caption": "The Anti-Repeat Engine interface. The system flags a semantically identical question used in the Fall 2024 exam and suggests approved alternatives."
-            }
-        ]
-    },
-    {
         "slug": "how-to-create-accurate-answer-key-university-exams",
         "isHtml": true,
         "title": "How to Create an Accurate Answer Key for University Exams",
@@ -1538,7 +1288,7 @@ export const articles = [
             },
             {
                 "heading": "Where do the marks come from, and how do I stop this being a spreadsheet exercise every semester?",
-                "content": "<p>The pain is rarely the formula. It is gathering marks that are tagged to COs, per student, per question, for every course.</p>\n<p>Three habits make it manageable:</p>\n<ul>\n<li><strong>Tag questions to COs when the paper is set,</strong> not afterwards.</li>\n<li><strong>Record marks per question,</strong> not just totals. A total cannot be split into COs after the fact.</li>\n<li><strong>Keep one marks sheet per course in a fixed layout,</strong> so the same formulas work every semester.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, and those reports show attainment figures: per-CO and per-PO levels. This article does not describe how the reports compute them.</p>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/how-to-improve-naac-score-examinations\">How to improve your NAAC score through examinations</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">Exam paper quality for NAAC</a></p>\n"
+                "content": "<p>The pain is rarely the formula. It is gathering marks that are tagged to COs, per student, per question, for every course.</p>\n<p>Three habits make it manageable:</p>\n<ul>\n<li><strong>Tag questions to COs when the paper is set,</strong> not afterwards.</li>\n<li><strong>Record marks per question,</strong> not just totals. A total cannot be split into COs after the fact.</li>\n<li><strong>Keep one marks sheet per course in a fixed layout,</strong> so the same formulas work every semester.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, and those reports show attainment figures: per-CO and per-PO levels. This article does not describe how the reports compute them.</p>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a></p>\n"
             },
             {
                 "heading": "What should I keep on file for each course?",
@@ -1641,7 +1391,7 @@ export const articles = [
             },
             {
                 "heading": "Sources",
-                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.12, 14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to build better test papers for fair student assessment</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">How to ensure exam paper quality for NAAC</a></p>"
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.12, 14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to build better test papers for fair student assessment</a></p>"
             }
         ],
         "faqItems": [
