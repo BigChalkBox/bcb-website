@@ -1805,7 +1805,98 @@ export const articles = [
             "answer": "Yes, AI can assist with syllabus-aware paper generation, Bloom&#39;s Taxonomy mapping, moderation and consistency checks. Final academic approval should remain with qualified faculty."
         }
     ]
-}
+},
+    {
+        "slug": "co-po-attainment-calculation",
+        "isHtml": true,
+        "title": "CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example",
+        "description": "How to calculate CO attainment and PO attainment: the formula, direct and indirect blending, a CO-PO matrix and a fully worked illustrative example.",
+        "category": "Guide",
+        "tags": [
+            "CO-PO attainment",
+            "CO attainment calculation",
+            "PO attainment",
+            "outcome-based education",
+            "NBA",
+            "NAAC"
+        ],
+        "publishedAt": "2026-12-07",
+        "updatedAt": "2026-12-07",
+        "readTime": "9 min read",
+        "author": {
+            "name": "BigChalkBox Team (BCBX Innovations)",
+            "type": "Organization"
+        },
+        "heroAnswer": "<p>CO attainment is the share of students who reach a target score on the assessments mapped to a course outcome. Direct attainment (exam and assignment marks) can be blended with indirect attainment (surveys) using a weighting you choose, for example 80:20. PO attainment is the weighted average of the CO attainments mapped to each programme outcome. Choose your weights and document them.</p>",
+        "sections": [
+            {
+                "heading": "What is CO-PO attainment, and who asks for it?",
+                "content": "<p>A <strong>Course Outcome (CO)</strong> is what a student should be able to do after one course. A <strong>Programme Outcome (PO)</strong> is what a graduate should be able to do after the whole programme. <strong>Attainment</strong> is the evidence that students actually reached those outcomes, not just that the syllabus was taught.</p>\n<p>A workable way to split the work between three roles:</p>\n<ul>\n<li>The <strong>faculty member</strong> runs the numbers for each course.</li>\n<li>The <strong>Controller of Examinations</strong> owns the marks data that feeds direct attainment.</li>\n<li>The <strong>IQAC coordinator</strong> (Internal Quality Assurance Cell) and <strong>HOD</strong> assemble it into the file that accreditation reviewers read.</li>\n</ul>\n<p>The National Board of Accreditation (NBA) has made it mandatory for engineering institutions to adopt the outcome-based education framework for curriculum design, delivery and assessment, and AICTE&#39;s Examination Reform Policy notes that attainment cannot be measured reliably without proper mapping between POs and assessment tools (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.12; see Sources). That policy dates from 2018, so check the current NBA and AICTE documents for your programme.</p>\n<p>This article does not state a formula that any accreditation body requires. The method below is a worked example; check the current documents of the body you report to, and record the targets and weights you adopt.</p>\n"
+            },
+            {
+                "heading": "How do I calculate CO attainment step by step?",
+                "content": "<ol>\n<li><strong>Map every assessment item to a CO.</strong> Each exam question, assignment or lab task gets one CO tag (or a stated split).</li>\n<li><strong>Sum the marks available per CO.</strong> Add up the maximum marks of all items tagged to that CO.</li>\n<li><strong>Sum each student&#39;s marks per CO.</strong> Same grouping, using the student&#39;s scores.</li>\n<li><strong>Set a student-level threshold.</strong> A student &quot;attains&quot; a CO if their marks on it are at or above the threshold, for example 60% of the CO&#39;s maximum marks.</li>\n<li><strong>Count the students who attain it.</strong> CO result = students at or above threshold ÷ students assessed × 100.</li>\n<li><strong>Convert the percentage to a level.</strong> Use your institution&#39;s bands (example below).</li>\n<li><strong>Blend direct and indirect.</strong> See the next section.</li>\n</ol>\n<p><strong>Formula (direct, per CO):</strong></p>\n<p><code>Direct CO attainment % = (students scoring ≥ threshold on CO) ÷ (students assessed on CO) × 100</code></p>\n<h3>Worked example, step 1 to 3: the question-to-CO marks map</h3>\n<p><em>Illustrative, not real data.</em> One 50-mark internal paper, one student&#39;s scores.</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Max marks</th>\n<th>CO tag</th>\n<th>Student&#39;s marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Q1</td>\n<td>5</td>\n<td>CO1</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Q2</td>\n<td>5</td>\n<td>CO1</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Q3</td>\n<td>10</td>\n<td>CO2</td>\n<td>7</td>\n</tr>\n<tr>\n<td>Q4</td>\n<td>10</td>\n<td>CO2</td>\n<td>6</td>\n</tr>\n<tr>\n<td>Q5</td>\n<td>10</td>\n<td>CO3</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Q6</td>\n<td>10</td>\n<td>CO4</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n<td></td>\n<td><strong>33</strong></td>\n</tr>\n</tbody></table>\n<p>Per CO for this student: CO1 = 7/10 (70%), CO2 = 13/20 (65%), CO3 = 5/10 (50%), CO4 = 8/10 (80%).</p>\n<p>With a 60% threshold, this student attains CO1, CO2 and CO4, but not CO3.</p>\n<p>Repeat for all 40 students. Suppose the counts come out as follows (illustrative):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Students at or above 60%</th>\n<th>Of</th>\n<th>Direct attainment %</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>34</td>\n<td>40</td>\n<td>85%</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>30</td>\n<td>40</td>\n<td>75%</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>22</td>\n<td>40</td>\n<td>55%</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>28</td>\n<td>40</td>\n<td>70%</td>\n</tr>\n</tbody></table>\n<h3>Step 6: CO attainment level</h3>\n<p>One way to report the result is to turn the percentage into a 0 to 3 level. <strong>These bands are examples for this walk-through. Set and document your own.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Students at or above threshold</th>\n<th>Level</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>70% or more</td>\n<td>3</td>\n</tr>\n<tr>\n<td>60% to 69%</td>\n<td>2</td>\n</tr>\n<tr>\n<td>50% to 59%</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Below 50%</td>\n<td>0</td>\n</tr>\n</tbody></table>\n<p>Applied to the example: CO1 = 3, CO2 = 3, CO3 = 1, CO4 = 3 (CO4 at exactly 70% falls in level 3).</p>\n"
+            },
+            {
+                "heading": "What is direct vs indirect attainment, and what weights should I use?",
+                "content": "<ul>\n<li><strong>Direct attainment</strong> comes from student performance: internal tests, end-semester exam, assignments, labs.</li>\n<li><strong>Indirect attainment</strong> comes from opinion: course-exit surveys, alumni or employer feedback. Convert survey results to the same 0 to 3 scale before blending.</li>\n</ul>\n<p><strong>Blend formula:</strong></p>\n<p><code>CO attainment = (w_d × direct level) + (w_i × indirect level)</code>, where <code>w_d + w_i = 1</code></p>\n<p>The example below shows 80:20 and 50:50 side by side. Pick a ratio, record it, and apply it every year so results are comparable.</p>\n<p>Same example, with illustrative indirect levels from a course-exit survey (CO1 = 3, CO2 = 2, CO3 = 2, CO4 = 3):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Blend 80:20</th>\n<th>Blend 50:50</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>3</td>\n<td>2</td>\n<td>2.80</td>\n<td>2.50</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>1</td>\n<td>2</td>\n<td>1.20</td>\n<td>1.50</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n</tbody></table>\n<p>Note how CO3, the weak outcome, looks better the more weight the survey gets. That is the reason to fix the ratio in advance and not after seeing the results.</p>\n"
+            },
+            {
+                "heading": "How do I calculate PO attainment from CO attainment?",
+                "content": "<p>Each CO is mapped to the POs it supports with a weight. One consultant tool shows the strength of each link as Low, Medium or High (see Sources); to do arithmetic, code them as 1, 2, 3, as this example does. The PO result for a course is the weighted average of the CO attainments mapped to it:</p>\n<p><code>PO attainment = Σ (weight × CO attainment) ÷ Σ weight</code>, summed over the COs mapped to that PO</p>\n<h3>Worked example: CO-PO matrix (illustrative)</h3>\n<p>Using the 80:20 blended CO attainments (CO1 = 3.00, CO2 = 2.80, CO3 = 1.20, CO4 = 3.00):</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO3</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1 (3.00)</td>\n<td>3</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>CO2 (2.80)</td>\n<td>2</td>\n<td>-</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO3 (1.20)</td>\n<td>-</td>\n<td>1</td>\n<td>2</td>\n</tr>\n<tr>\n<td>CO4 (3.00)</td>\n<td>1</td>\n<td>-</td>\n<td>3</td>\n</tr>\n</tbody></table>\n<ul>\n<li><strong>PO1</strong> = (3×3.00 + 2×2.80 + 1×3.00) ÷ (3+2+1) = 17.6 ÷ 6 = <strong>2.93</strong></li>\n<li><strong>PO2</strong> = (2×3.00 + 1×1.20) ÷ (2+1) = 7.2 ÷ 3 = <strong>2.40</strong></li>\n<li><strong>PO3</strong> = (3×2.80 + 2×1.20 + 3×3.00) ÷ (3+2+3) = 19.8 ÷ 8 = <strong>2.48</strong> (2.475 rounded)</li>\n</ul>\n<p>This is one course&#39;s contribution to each PO. Combining several courses into a programme-level PO figure is a separate step that this article does not cover.</p>\n<p>This example uses three POs for brevity. Use the PO and PSO list from the framework your programme follows.</p>\n"
+            },
+            {
+                "heading": "How do I set target levels and thresholds?",
+                "content": "<p>Two targets are involved, and you need to fix both:</p>\n<ol>\n<li>The <strong>student threshold</strong> (for example, 60% of marks on a CO) that decides whether one student attains the CO.</li>\n<li>The <strong>attainment target</strong> (for example, a level of 2 or 3, or a percentage of students) that decides whether the CO counts as attained.</li>\n</ol>\n<p>Whichever you pick, write it into the course file with the date it was approved, and keep it fixed across cohorts. The values used in this article (60%, level 3 at 70%) are illustrations only.</p>\n<p>If a CO misses the target, record what you will change (teaching, assessment or resources) and re-measure the next time the course runs.</p>\n"
+            },
+            {
+                "heading": "Where do the marks come from, and how do I stop this being a spreadsheet exercise every semester?",
+                "content": "<p>The pain is rarely the formula. It is gathering marks that are tagged to COs, per student, per question, for every course.</p>\n<p>Three habits make it manageable:</p>\n<ul>\n<li><strong>Tag questions to COs when the paper is set,</strong> not afterwards.</li>\n<li><strong>Record marks per question,</strong> not just totals. A total cannot be split into COs after the fact.</li>\n<li><strong>Keep one marks sheet per course in a fixed layout,</strong> so the same formulas work every semester.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, and those reports show attainment figures: per-CO and per-PO levels. This article does not describe how the reports compute them.</p>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/how-to-improve-naac-score-examinations\">How to improve your NAAC score through examinations</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">Exam paper quality for NAAC</a></p>\n"
+            },
+            {
+                "heading": "What should I keep on file for each course?",
+                "content": "<p>This article does not say what a given accreditation body requires. As practice, keep for each course: (a) the CO list, (b) the question-to-CO mapping, (c) the marks used, (d) the thresholds and weights with the approval date, (e) the result and any action taken. Check the current manual of your accreditation body for what it asks to see.</p>\n"
+            },
+            {
+                "heading": "Common mistakes",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Only total marks stored, not per question</td>\n<td>CO split is impossible or guessed</td>\n<td>Record marks per question</td>\n</tr>\n<tr>\n<td>Changing threshold or blend after seeing results</td>\n<td>Weak COs look attained; not auditable</td>\n<td>Fix and document both before the exam</td>\n</tr>\n<tr>\n<td>Counting absent students as zero</td>\n<td>Understates attainment</td>\n<td>State the rule (exclude or count) and apply it consistently</td>\n</tr>\n<tr>\n<td>One question tagged to many COs with no split</td>\n<td>Double-counting</td>\n<td>Tag one CO, or split marks and record the split</td>\n</tr>\n<tr>\n<td>Mapping weights set to 3 everywhere</td>\n<td>PO result becomes meaningless</td>\n<td>Use 1, 2, 3 to show real emphasis</td>\n</tr>\n<tr>\n<td>Survey result not converted to the 0 to 3 scale</td>\n<td>Blend mixes units</td>\n<td>Convert before blending</td>\n</tr>\n</tbody></table>\n"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, p.12 (also pp.13-14): <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>.</li>\n<li>Paradigm Consultants, Course Outcome Studio (secondary, practice only): <a href=\"https://www.paradigmconsultants.in/tools/course-outcome-studio/\">https://www.paradigmconsultants.in/tools/course-outcome-studio/</a> (S7).</li>\n<li>BigChalkBox team statement on the CO-PO reports.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom's Taxonomy</a> · <a href=\"/blog/how-to-improve-naac-score-examinations\">How to improve your NAAC score through examinations</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">Exam paper quality for NAAC</a></p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "Which attainment formula does NBA mandate?",
+                "answer": "This article does not claim that NBA mandates a particular formula. Check the current NBA document for your programme and record the target and weights you adopt."
+            },
+            {
+                "question": "Should the target be 60% or 70% of students?",
+                "answer": "This article does not give a recommended figure. Choose, document the approval date, and keep it fixed across cohorts. The example uses 60% for the student threshold and 70% for level 3 only as illustrations."
+            },
+            {
+                "question": "Do I need indirect attainment at all? Is a survey enough?",
+                "answer": "A survey measures opinion, not performance, so it tells you something different from marks. This article blends the two as an example; whether your framework requires both is something to confirm in its document."
+            },
+            {
+                "question": "Our COs are tagged per question, not per mark. How do we split marks?",
+                "answer": "If a question covers two COs, either split its marks in the paper (for example 6 + 4) and record the split, or tag it to its main CO. Record the rule and apply it to every student."
+            },
+            {
+                "question": "How many POs and PSOs do I map?",
+                "answer": "Use the PO and PSO list from the framework your programme follows. This article states no count."
+            },
+            {
+                "question": "How do we handle students who were absent?",
+                "answer": "Pick one rule (exclude them from the denominator, or count them as not attaining), write it down and apply it to every student."
+            },
+            {
+                "question": "Does BigChalkBox offer CO-PO reports?",
+                "answer": "Yes. BigChalkBox provides CO-PO reports, and the reports show attainment figures: per-CO and per-PO levels. This article does not describe how they are computed."
+            }
+        ]
+    }
 ];
 
 
