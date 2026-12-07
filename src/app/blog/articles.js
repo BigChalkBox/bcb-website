@@ -1863,7 +1863,7 @@ export const articles = [
             },
             {
                 "heading": "Sources",
-                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, p.12 (also pp.13-14): <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>.</li>\n<li>Paradigm Consultants, Course Outcome Studio (secondary, practice only): <a href=\"https://www.paradigmconsultants.in/tools/course-outcome-studio/\">https://www.paradigmconsultants.in/tools/course-outcome-studio/</a> (S7).</li>\n<li>BigChalkBox team statement on the CO-PO reports.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom's Taxonomy</a> · <a href=\"/blog/how-to-improve-naac-score-examinations\">How to improve your NAAC score through examinations</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">Exam paper quality for NAAC</a></p>"
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, p.12 (also pp.13-14): <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>.</li>\n<li>Paradigm Consultants, Course Outcome Studio (secondary, practice only): <a href=\"https://www.paradigmconsultants.in/tools/course-outcome-studio/\">https://www.paradigmconsultants.in/tools/course-outcome-studio/</a></li>\n<li>BigChalkBox team statement on the CO-PO reports.</li>\n</ol>\n"
             }
         ],
         "faqItems": [
