@@ -227,6 +227,9 @@ export default function QPModerationPage() {
               </div>
             </Reveal>
           ))}
+          <p style={{ marginTop: '1.5rem', color: 'var(--color-ink-soft)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 500 }}>
+            Preparing for a moderation meeting? Read our <Link href="/blog/question-paper-moderation-checklist" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>question paper moderation checklist</Link>.
+          </p>
         </div>
       </section>
 
