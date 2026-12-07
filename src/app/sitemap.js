@@ -1,10 +1,9 @@
 export const dynamic = 'force-static';
 
-import { getAllSlugs } from './blog/articles'
+import { articles } from './blog/articles'
 
 export default function sitemap() {
     const baseUrl = 'https://bigchalkbox.com'
-    const blogSlugs = getAllSlugs()
 
     return [
         {
@@ -62,9 +61,10 @@ export default function sitemap() {
             changeFrequency: 'weekly',
             priority: 0.8,
         },
-        ...blogSlugs.map(slug => ({
-            url: `${baseUrl}/blog/${slug}`,
-            lastModified: new Date(),
+        // Each post's own updatedAt, so lastmod changes only when the post does
+        ...articles.map(a => ({
+            url: `${baseUrl}/blog/${a.slug}`,
+            lastModified: new Date(a.updatedAt || a.publishedAt),
             changeFrequency: 'monthly',
             priority: 0.7,
         })),
