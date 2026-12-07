@@ -1829,6 +1829,7 @@ export const articles = [
         "slug": "co-po-attainment-calculation",
         "isHtml": true,
         "title": "CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example",
+        "metaTitle": "CO-PO Attainment Calculation with a Worked Example | BigChalkBox",
         "description": "How to calculate CO attainment and PO attainment: the formula, direct and indirect blending, a CO-PO matrix and a fully worked illustrative example.",
         "category": "Guide",
         "tags": [
@@ -1920,6 +1921,7 @@ export const articles = [
         "slug": "question-paper-moderation-checklist",
         "isHtml": true,
         "title": "Question Paper Moderation Checklist: What to Check Before You Approve a Paper",
+        "metaTitle": "Question Paper Moderation Checklist: What to Check | BigChalkBox",
         "description": "A practical question paper moderation checklist: syllabus coverage, CO mapping, Bloom's balance, OR-choice parity, marks, and how to record the sign-off.",
         "category": "Guide",
         "tags": [
