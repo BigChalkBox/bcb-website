@@ -76,7 +76,7 @@
     max-width: 22rem;
 }
 
-.ft-newsletter h4 {
+.ft-newsletter .ft-col-title {
     font-size: 0.85rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -133,7 +133,7 @@
 }
 
 /* Link Columns */
-.ft-links-col h4 {
+.ft-links-col .ft-col-title {
     font-size: 0.85rem;
     font-weight: 700;
     text-transform: uppercase;

@@ -85,12 +85,12 @@ const faqs = [
           {/* Header */}
           <div className={styles.header}>
             <p className={styles.subtitle}>FAQs</p>
-            <h1 className={styles.title}>
+            <h2 className={styles.title}>
               <span className={styles.titlePrimary}>Got any questions?</span>
               <br />
               <span className={styles.titlePrimary}>We have </span>
               <span className={styles.titleAccent}>got answers</span>
-            </h1>
+            </h2>
             <p className={styles.description}>
               Find quick and clear answers to the most common questions about BigChalkBox
               <br />
