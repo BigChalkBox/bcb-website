@@ -1241,82 +1241,75 @@ export const articles = [
     {
         "slug": "how-to-generate-university-question-papers-automatically",
         "isHtml": true,
-        "title": "How to Generate University Question Papers Automatically",
-        "metaTitle": "Generate University Question Papers Automatically",
-        "description": "Stop drafting exams manually. Learn how Question Paper Generation creates syllabus-perfect, Bloom's-balanced, anti-repeat exam papers in seconds.",
+        "title": "How to Generate University Question Papers From a Syllabus",
+        "metaTitle": "Generate University Question Papers From a Syllabus | BigChalkBox",
+        "description": "Build a question paper from a syllabus with a blueprint: difficulty split, Bloom's levels and unit shares. Steps, a worked example and how to avoid repeated questions.",
         "category": "Technology",
         "tags": [
             "question paper generation",
-            "exam automation",
-            "Bloom's taxonomy",
-            "education assessment software",
-            "university assessment platform"
+            "blueprint",
+            "Set A Set B",
+            "question bank",
+            "repeated questions"
         ],
         "publishedAt": "2026-04-10",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
+        "updatedAt": "2026-12-07",
+        "readTime": "4 min read",
         "author": {
-            "name": "Arjun Mehta",
-            "credentials": "7 years in NLP and educational AI."
+            "name": "BigChalkBox Team",
+            "type": "Organization"
         },
-        "heroAnswer": "<p>Drafting exams manually is prone to errors and syllabus coverage gaps. Universities can generate syllabus-perfect, Bloom's-balanced question papers automatically using an <a href=\"https://bigchalkbox.com/products/question-paper-generation\">education assessment software</a> like Question Paper Generation by BigChalkBox. Faculty define the syllabus and difficulty curve, and the AI outputs a formatted, anti-repeat exam paper in seconds, which human faculty then review and finalize.</p>",
+        "heroAnswer": "To generate a question paper from a syllabus, upload the syllabus, set a blueprint (easy, medium and hard split, Bloom's levels and a share per unit, each totalling 100%), review the per-question table, and approve each question. A paper can also be produced as Set A and Set B.",
         "sections": [
             {
-                "heading": "The burden of manual exam drafting",
-                "content": "<p>In Indian universities, drafting the end-semester question paper is a highly secretive, labor-intensive process. A senior faculty member must lock themselves in a room for days, armed with the syllabus, past 5 years of exam papers, and textbooks.</p>\n<p>They must ensure every unit of the syllabus is covered proportionally. They must map questions to specific Course Outcomes (COs) and Bloom's Taxonomy levels to satisfy accreditation bodies. Crucially, they must guarantee they are not accidentally repeating too many questions from last year's exam.</p>\n<p>This manual arithmetic often fails, resulting in unbalanced papers that are either far too easy or devastatingly difficult. Automating this generation process using a sophisticated university assessment platform eliminates human calculation errors entirely.</p>"
+                "heading": "What are the steps?",
+                "content": "<ol>\n<li><strong>Upload the syllabus.</strong> The units and course outcomes are read from it.</li>\n<li><strong>Set the blueprint:</strong> the split between easy, medium and hard questions, the Bloom&#39;s levels, and the share of marks per unit. Each of the three splits must total 100%.</li>\n<li><strong>Review the per-question table:</strong> marks, time, unit, difficulty, format and Bloom&#39;s level for every question.</li>\n<li><strong>Review and approve each question.</strong></li>\n<li><strong>Produce the paper,</strong> with Set A and Set B if you need two versions.</li>\n</ol>"
             },
             {
-                "heading": "Parameter-driven exam generation",
-                "content": "<p>Instead of drafting questions one by one, faculty act as architects, defining the structural parameters of the exam while the AI builds it.</p>\n<table>\n<thead>\n<tr>\n<th>Generation Parameter</th>\n<th>Manual Drafting Method</th>\n<th>BigChalkBox Automated Generation</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Syllabus Coverage</td>\n<td>Eyeballed estimation of topic weightage.</td>\n<td>Mathematically guarantees equal distribution across all units.</td>\n</tr>\n<tr>\n<td>Difficulty Curve</td>\n<td>Subjective \"feel\" of the questions.</td>\n<td>Strictly adheres to set ratios (e.g., 20% Easy, 50% Medium, 30% Hard).</td>\n</tr>\n<tr>\n<td>Anti-Repetition</td>\n<td>Relying on memory of past exams.</td>\n<td>Cross-references the university's 5-year historical question bank.</td>\n</tr>\n<tr>\n<td>Formatting</td>\n<td>Manual copy-pasting into Word templates.</td>\n<td>Instant generation into the university's official branded PDF format.</td>\n</tr>\n</tbody>\n</table>\n<p>By defining the rules mathematically, the university ensures every examination paper administered is structurally flawless.</p>"
+                "heading": "What is a blueprint?",
+                "content": "<p>A blueprint is the plan for the paper before any question is chosen. It answers three questions: how hard, at what cognitive level, and from which units. Writing it down first makes the paper easier to defend later, because the questions are checked against a plan.</p>\n<p>Illustrative blueprint for a 100-mark paper (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Split</th>\n<th>Share</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Easy</td>\n<td>30%</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>50%</td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>20%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Share of marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>25%</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>25%</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>15%</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>15%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody></table>\n<p>Bloom&#39;s levels get their own split in the same way, also totalling 100%. For how to assign levels, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a>.</p>"
             },
             {
-                "heading": "A fully worked example: Generating an end-semester paper",
-                "content": "<p>Consider a professor tasked with generating a 100-mark Computer Networks exam. They need 10 short-answer questions and 5 long-answer \"OR\" choices.</p>\n<table>\n<thead>\n<tr>\n<th>Generation Step</th>\n<th>System Action</th>\n<th>Faculty Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Blueprint Definition</td>\n<td>System loads the Computer Networks syllabus.</td>\n<td>Faculty sets difficulty: 30% Easy, 40% Medium, 30% Hard.</td>\n</tr>\n<tr>\n<td>2. AI Generation</td>\n<td>AI builds a 100-mark paper from the question bank in 4 seconds.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>3. Draft Review</td>\n<td>System flags that Q4 appeared in 2024.</td>\n<td>Faculty clicks \"Regenerate Q4\" to get a fresh alternative.</td>\n</tr>\n<tr>\n<td>4. Human Refinement</td>\n<td>System updates the Bloom's balance metrics instantly.</td>\n<td>Faculty manually edits Q7 to make it slightly more challenging.</td>\n</tr>\n<tr>\n<td>5. Final Export</td>\n<td>System generates the secure, encrypted PDF.</td>\n<td>Faculty submits the finalized draft to the Controller of Exams.</td>\n</tr>\n</tbody>\n</table>\n<p>This process reduces a 3-day drafting chore into a 15-minute review session, producing a demonstrably superior examination paper.</p>"
+                "heading": "Worked example: a 100-mark paper",
+                "content": "<p><em>Illustrative, not real data.</em> A professor needs a 100-mark Computer Networks paper with 10 short-answer questions of 4 marks and 5 long-answer questions of 12 marks.</p>\n<table>\n<thead>\n<tr>\n<th>Part</th>\n<th>Questions</th>\n<th>Marks each</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Short answer</td>\n<td>10</td>\n<td>4</td>\n<td>40</td>\n</tr>\n<tr>\n<td>Long answer</td>\n<td>5</td>\n<td>12</td>\n<td>60</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>15</strong></td>\n<td></td>\n<td><strong>100</strong></td>\n</tr>\n</tbody></table>\n<p>With the blueprint above, the marks per unit follow from the shares (Unit 1 = 25 marks, Unit 3 = 20 marks, and so on). The per-question table then shows each question&#39;s unit, difficulty, format and Bloom&#39;s level, so the professor can check that the paper matches the plan before approving each question.</p>"
             },
             {
-                "heading": "AI as the drafter, human as the editor",
-                "content": "<p>It is dangerous to let AI generate high-stakes examinations without human oversight. An AI might generate a question that perfectly matches the syllabus keywords but is nonsensical in a real-world engineering context.</p>\n<p>BigChalkBox enforces a \"Human-in-the-loop\" workflow. The AI generates the initial draft based on the parameters, but it never automatically publishes the paper to the examination hall. The generated draft is treated as a highly structured first iteration.</p>\n<p>The human subject matter expert must review the draft. They have the absolute authority to edit the phrasing of any question, swap out questions they don't like, or override the AI's difficulty estimation. The AI assists, but the human expert retains final academic control.</p>"
+                "heading": "How do I avoid repeating questions from earlier papers?",
+                "content": "<p>Repeats slip in when the setter cannot easily check what was asked before. A few practices help:</p>\n<ul>\n<li><strong>Keep an organised bank</strong> of past papers and approved questions, so you can look up what was used.</li>\n<li><strong>Check each new question against the bank</strong> before it goes into the paper.</li>\n<li><strong>Do not reword a question and call it new</strong> if the thinking it asks for is the same.</li>\n</ul>\n<p>BigChalkBox&#39;s question bank learns the pattern from previous papers and catches duplicates, and faculty review and approve each question. This article does not state how far back it looks or how it matches questions.</p>"
             },
             {
-                "heading": "Common mistakes when automating question papers",
-                "content": "<p>When universities try to speed up paper generation, they often use basic randomization scripts that cause academic disasters. Avoid these critical mistakes:</p>\n<ul>\n<li>Using simple randomizers that accidentally pull 5 questions from Unit 1 and zero questions from Unit 4.</li>\n<li>Failing to integrate the generation tool with a historical exam bank, leading to the exact same paper being generated two years in a row.</li>\n<li>Relying on generic AI models (like ChatGPT) that hallucinate fake concepts rather than pulling from an approved, university-vetted question bank.</li>\n<li>Deploying software that does not allow faculty to manually edit or swap out specific questions they dislike.</li>\n</ul>\n<p>A true generation platform must combine random selection with strict, multi-variable constraints to ensure a balanced paper.</p>"
+                "heading": "What does the finished paper include?",
+                "content": "<p>The printable paper shows marks, and the course outcome where one is mapped. Tables and drawn diagrams can be included where a question needs them. Papers can be produced in ten question formats. Exam Vault keeps papers encrypted, with an approval trail and time-locked release.</p>"
             },
             {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before a university shifts to automated paper generation, they should verify their infrastructure against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The university possesses a digitized, vetted bank of course questions</td>\n<td></td>\n</tr>\n<tr>\n<td>Historical exam papers have been uploaded to power the Anti-Repeat Engine</td>\n<td></td>\n</tr>\n<tr>\n<td>Faculty are trained to define difficulty curves and Bloom's ratios</td>\n<td></td>\n</tr>\n<tr>\n<td>The platform allows for manual human editing of the final generated draft</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these prerequisites ensures that the generated papers will meet the strict quality standards expected by accreditation bodies.</p>"
+                "heading": "Mistakes to avoid",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Random selection with no blueprint</td>\n<td>Units are over- or under-represented</td>\n<td>Set the unit shares first</td>\n</tr>\n<tr>\n<td>Shares that do not total 100%</td>\n<td>Marks do not add up</td>\n<td>Check each split totals 100%</td>\n</tr>\n<tr>\n<td>Accepting every question as drafted</td>\n<td>A poor question reaches students</td>\n<td>Review and approve each question</td>\n</tr>\n<tr>\n<td>No bank of past questions</td>\n<td>Repeats go unnoticed</td>\n<td>Keep the bank and check against it</td>\n</tr>\n<tr>\n<td>Using one set for a large hall</td>\n<td>Copying is easier</td>\n<td>Prepare Set A and Set B</td>\n</tr>\n</tbody></table>"
             },
             {
-                "heading": "Generate flawless exams in seconds",
-                "content": "<p>The era of faculty spending their weekends manually balancing syllabus coverage and cross-referencing past papers is over. By implementing an automated, parameter-driven generation tool, universities can guarantee structurally perfect exams while saving thousands of faculty hours.</p>\n<p>To see the Anti-Repeat Engine construct a balanced, 100-mark paper in under 5 seconds, <a href=\"https://bigchalkbox.com\">schedule a specialized technical demo</a> or explore the generation features of <a href=\"https://bigchalkbox.com/products/question-paper-generation\">Question Paper Generation</a> today.</p>"
+                "heading": "How does BigChalkBox fit in?",
+                "content": "<p>BigChalkBox&#39;s question paper generation follows the steps above: syllabus upload, blueprint, per-question table, Set A and Set B, with faculty approving each question. See the <a href=\"/products/qp-generation\">QP Generation page</a> and the <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a> for the review that follows.</p>"
             }
         ],
         "faqItems": [
             {
-                "question": "Can faculty edit the AI-generated question paper?",
-                "answer": "Yes. Question Paper Generation allows for human-in-the-loop editing. Faculty can review the generated draft, manually edit the phrasing, swap out individual questions, or ask the AI to regenerate specific sections before exporting the final paper."
+                "question": "Do faculty review the generated paper?",
+                "answer": "Faculty review and approve each question before the paper is final."
             },
             {
-                "question": "How do you prevent question repetition in exams?",
-                "answer": "The platform features a proprietary Anti-Repeat Engine. It continuously cross-references the proposed draft against the university's historical exam bank (usually spanning the last 5 years). Any repeated questions are instantly flagged for the faculty's attention."
+                "question": "What does the blueprint control?",
+                "answer": "The easy, medium and hard split, the Bloom's levels, and the share of marks per unit. Each totals 100%."
             },
             {
-                "question": "Does the system ensure full syllabus coverage?",
-                "answer": "Yes. When defining the blueprint, faculty input the specific syllabus units. The AI mathematically guarantees that questions are pulled proportionally from all designated units, preventing unbalanced examinations."
+                "question": "Can I make two versions of a paper?",
+                "answer": "Yes. BigChalkBox can produce Set A and Set B."
             },
             {
-                "question": "Where does the AI get the questions from?",
-                "answer": "The AI does not hallucinate new questions from the open internet. It strictly pulls from the university's secure, pre-approved internal question bank, ensuring all content is academically vetted and appropriate for the specific curriculum."
+                "question": "What material can the question bank use?",
+                "answer": "PDF, Word, PowerPoint, plain text, and images or scans."
             },
             {
-                "question": "Can it format the final paper automatically?",
-                "answer": "Absolutely. Once the faculty member approves the drafted questions, the system automatically exports a secure PDF that is perfectly formatted to the university's official branded template, complete with instructions and mark allocations."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/qp-generation-dashboard.png",
-                "alt": "Question Paper Generation dashboard showing difficulty curve settings",
-                "caption": "The generation blueprint dashboard. Faculty define exact difficulty curves and Bloom's Taxonomy ratios before the AI constructs the paper."
+                "question": "How do I stop questions repeating between years?",
+                "answer": "Keep a bank of past questions and check each new question against it. BigChalkBox's question bank learns the pattern from previous papers and catches duplicates."
             }
         ]
     },
@@ -1487,82 +1480,83 @@ export const articles = [
     {
         "slug": "how-to-map-exam-questions-to-blooms-taxonomy",
         "isHtml": true,
-        "title": "How to Map Exam Questions to Bloom's Taxonomy for NAAC",
-        "metaTitle": "Map Exam Questions to Bloom's Taxonomy for NAAC",
-        "description": "Struggling with Criterion 2.6? Learn how Question Paper Moderation automatically maps drafted exams to Bloom's Taxonomy for instant NAAC compliance.",
+        "title": "How to Map Exam Questions to Bloom's Taxonomy",
+        "metaTitle": "How to Map Exam Questions to Bloom's Taxonomy | BigChalkBox",
+        "description": "Map each exam question to one of the six Bloom's levels, tag it with a course outcome, and check the balance of the whole paper. Steps and a worked example.",
         "category": "Tutorial",
         "tags": [
             "Bloom's taxonomy",
-            "NAAC",
-            "Question Paper Moderation",
-            "education assessment software",
-            "university assessment platform"
+            "exam questions",
+            "question paper",
+            "course outcomes",
+            "question mapping"
         ],
         "publishedAt": "2026-04-25",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
+        "updatedAt": "2026-12-07",
+        "readTime": "5 min read",
         "author": {
-            "name": "Dr. Priya Venkataraman",
-            "credentials": "12 years in Indian higher education administration."
+            "name": "BigChalkBox Team",
+            "type": "Organization"
         },
-        "heroAnswer": "<p>Manually mapping exam questions to Bloom's Taxonomy is a subjective and time-consuming process. The fastest way to map exam questions is using an <a href=\"https://bigchalkbox.com/products/question-paper-moderation\">education assessment software</a> like Question Paper Moderation by BigChalkBox. The AI analyzes the linguistic structure of drafted questions and automatically maps them to the correct cognitive level, generating verifiable documentation for NAAC Criterion 2.6, which faculty then review and finalize.</p>",
+        "heroAnswer": "To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create), and tag the question. Then add up the marks per level to see whether the paper leans too far on recall. Tag at drafting time, not after the exam.",
         "sections": [
             {
-                "heading": "The challenge of NAAC Criterion 2.6",
-                "content": "<p>NAAC Criterion 2.6 requires Indian universities to prove they are evaluating higher-order thinking skills, not just rote memorization. Institutions must meticulously document the cognitive complexity of every question in their end-semester examinations.</p>\n<p>Currently, faculty members manually tag their drafted questions against the six levels of Bloom's Taxonomy. Because verbs like \"Describe\" can imply mere recall in one context but deep understanding in another, this manual tagging is highly subjective. During a NAAC peer team visit, a poorly tagged question paper can easily result in lost accreditation points.</p>\n<p>By leveraging a modern university assessment platform, institutions can standardize this mapping process using natural language processing, entirely removing human subjectivity from the compliance documentation.</p>"
+                "heading": "What are the six levels, and what do they ask a student to do?",
+                "content": "<p>AICTE&#39;s Examination Reform Policy uses the revised Bloom&#39;s Taxonomy, levels 1 to 6, to design and balance exam questions (AICTE, <em>Examination Reform Policy</em>, Nov 2018, pp.21-24). The verbs below are typical examples, not a fixed list.</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Name</th>\n<th>What the student does</th>\n<th>Example verbs</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Remember</td>\n<td>Recalls facts</td>\n<td>define, list, state</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Understand</td>\n<td>Explains ideas</td>\n<td>explain, summarise, describe</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Apply</td>\n<td>Uses a method on a new case</td>\n<td>solve, calculate, demonstrate</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Analyse</td>\n<td>Breaks a problem into parts</td>\n<td>break down, classify, infer</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Evaluate</td>\n<td>Judges with reasons</td>\n<td>justify, critique, assess</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Create</td>\n<td>Produces something new</td>\n<td>design, propose, construct</td>\n</tr>\n</tbody></table>"
             },
             {
-                "heading": "Automating cognitive assessment mapping",
-                "content": "<p>Automated moderation platforms analyze the semantic intent of the question, not just the starting verb.</p>\n<table>\n<thead>\n<tr>\n<th>Mapping Criteria</th>\n<th>Manual Faculty Estimation</th>\n<th>BigChalkBox Automated Analysis</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Verb Identification</td>\n<td>Ctrl+F for keywords (e.g., \"Analyze\").</td>\n<td>Contextual NLP analysis of the entire sentence structure.</td>\n</tr>\n<tr>\n<td>Level Assignment</td>\n<td>Subjective \"best guess\".</td>\n<td>Strict assignment to Remember, Understand, Apply, etc.</td>\n</tr>\n<tr>\n<td>Report Generation</td>\n<td>Manual data entry into Excel.</td>\n<td>Instant export of NAAC-ready compliance PDFs.</td>\n</tr>\n<tr>\n<td>Overall Balance</td>\n<td>Eyeballed estimation of the paper.</td>\n<td>Mathematical calculation of the exam's cognitive weightage.</td>\n</tr>\n</tbody>\n</table>\n<p>This automated rigor ensures that the university always has indisputable proof of their assessment quality.</p>"
+                "heading": "How do I map a question, step by step?",
+                "content": "<ol>\n<li><strong>Read the whole question,</strong> not just the first word.</li>\n<li><strong>Ask what the student must produce:</strong> a fact, an explanation, a worked answer, a comparison, a judgement or a design.</li>\n<li><strong>Pick the highest level that the answer really needs.</strong> If a correct answer could be copied from the textbook, it is lower than it looks.</li>\n<li><strong>Record the level next to the question,</strong> with its marks and the course outcome (CO) it assesses.</li>\n<li><strong>Total the marks per level</strong> for the paper and compare with the split you planned.</li>\n</ol>"
             },
             {
-                "heading": "A fully worked example: Auditing a Physics paper",
-                "content": "<p>Consider a moderation committee reviewing a drafted Physics question paper submitted by a junior faculty member.</p>\n<table>\n<thead>\n<tr>\n<th>Audit Step</th>\n<th>System Action</th>\n<th>Committee Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Draft Upload</td>\n<td>System reads the drafted Word document.</td>\n<td>Committee uploads the junior faculty's draft.</td>\n</tr>\n<tr>\n<td>2. AI Analysis</td>\n<td>AI maps the 20 questions in 3 seconds.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>3. Discrepancy Alert</td>\n<td>System flags Q4: Tagged \"Evaluate\" by faculty, but AI detects it is merely \"Remember\".</td>\n<td>Committee reviews Q4 and agrees with the AI assessment.</td>\n</tr>\n<tr>\n<td>4. Paper Re-balancing</td>\n<td>System shows the paper is 80% rote memorization.</td>\n<td>Committee asks the AI to suggest higher-order alternatives for Section B.</td>\n</tr>\n<tr>\n<td>5. Final Export</td>\n<td>System locks the revised paper and generates the NAAC report.</td>\n<td>Committee approves the final, compliant examination paper.</td>\n</tr>\n</tbody>\n</table>\n<p>This transforms a contentious, hours-long moderation meeting into a swift, data-driven approval process.</p>"
+                "heading": "Why is the verb alone not enough?",
+                "content": "<p>&quot;Describe&quot; can ask for recall in one question and for understanding in another. &quot;Describe the stages of the water cycle&quot; asks the student to repeat a known sequence. &quot;Describe why the stages would change on a high-altitude plateau&quot; asks for reasoning. The same verb sits at two different levels, so read the demand of the whole sentence.</p>"
             },
             {
-                "heading": "AI as the auditor, human as the moderator",
-                "content": "<p>While AI is excellent at linguistic analysis, it does not hold the academic mandate of the university. The AI might flag a question as being too simple, but the moderation committee might know that the specific cohort of students needs a gentle introduction to the topic.</p>\n<p>BigChalkBox enforces a \"Human-in-the-loop\" moderation workflow. The AI acts as a tireless, objective auditor, flagging potential issues and suggesting taxonomy classifications across hundreds of papers simultaneously.</p>\n<p>The human moderation committee retains absolute authority. They review the AI's audit report, and they can choose to ignore the warnings, override the taxonomy mappings, or manually rewrite the questions themselves. The AI advises, but the human committee decides.</p>"
+                "heading": "Worked example: mapping a small paper",
+                "content": "<p><em>Illustrative, not real data.</em> A moderator maps a 5-question paper for a networking course.</p>\n<table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Question (short)</th>\n<th>Marks</th>\n<th>Level</th>\n<th>CO</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Define a router</td>\n<td>5</td>\n<td>1 Remember</td>\n<td>CO1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Explain how a router decides where to send a packet</td>\n<td>10</td>\n<td>2 Understand</td>\n<td>CO1</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Calculate the subnet mask for a given network</td>\n<td>10</td>\n<td>3 Apply</td>\n<td>CO2</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Compare two routing approaches for a given campus network</td>\n<td>15</td>\n<td>4 Analyse</td>\n<td>CO3</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Justify a design choice for a new branch network</td>\n<td>10</td>\n<td>5 Evaluate</td>\n<td>CO3</td>\n</tr>\n</tbody></table>\n<p>Marks per level: 5 + 10 + 10 + 15 + 10 = 50. Recall carries 5 of 50 marks (10%). Now consider a first draft that had only Q1 and nothing above Level 2: the moderator would see that almost all marks sat on recall, and send it back. A question such as &quot;What is a router?&quot; worth 5 marks is a fair Level 1 item, but a whole paper of such items does not assess the course outcomes it is tagged to.</p>"
             },
             {
-                "heading": "Common mistakes when automating taxonomy mapping",
-                "content": "<p>When universities try to automate their NAAC compliance, they often rely on simplistic tools. Avoid these critical mistakes:</p>\n<ul>\n<li>Using basic keyword scanners that map every question starting with \"Discuss\" to the exact same Bloom's level, regardless of context.</li>\n<li>Failing to link the taxonomy mapping tool directly to the question paper generation process, creating disjointed workflows.</li>\n<li>Deploying software that auto-corrects questions without leaving an audit trail, destroying the original faculty member's intent.</li>\n<li>Assuming that AI mapping alone guarantees NAAC points without having human experts review and sign off on the final documentation.</li>\n</ul>\n<p>A reliable moderation platform must provide sophisticated semantic analysis while strictly preserving the human approval chain.</p>"
+                "heading": "How do I check the balance across the whole paper?",
+                "content": "<p>Compare the marks-per-level total with the split you decided on before the paper was set. This article does not prescribe a split; decide it with the course team and write it down. AICTE&#39;s policy notes that the levels normally assessed in written exams are the lower ones (levels 1 to 3, sometimes 4, p.23). Decide where Levels 5 and 6 will be assessed (for example in assignments) rather than leaving them out by accident.</p>\n<p>A balance check is only useful if the tags were made while drafting. Tagging after the exam means reverse-engineering the mapping from the paper, which is slow and easy to get wrong.</p>"
             },
             {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before a moderation committee adopts automated Bloom's mapping, they should verify their infrastructure against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The university has a standardized format for drafted question papers</td>\n<td></td>\n</tr>\n<tr>\n<td>Faculty submit their drafts digitally rather than handwritten</td>\n<td></td>\n</tr>\n<tr>\n<td>The moderation committee is trained on the NAAC 2.6 requirements</td>\n<td></td>\n</tr>\n<tr>\n<td>The platform allows committee members to override AI tags</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these prerequisites ensures that the AI can seamlessly integrate into the university's existing quality assurance processes.</p>"
+                "heading": "How do I link Bloom's levels to course outcomes?",
+                "content": "<p>Give every question both a Bloom&#39;s level and a CO tag. AICTE&#39;s model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42), and the policy describes linking assessment questions to performance indicators (p.14). With both tags, you can answer two moderator questions at once: is each CO assessed, and at what depth?</p>"
             },
             {
-                "heading": "Automate your NAAC compliance today",
-                "content": "<p>The era of subjective arguments over Bloom's Taxonomy in moderation meetings is over. By adopting an AI-powered moderation tool, universities can guarantee the cognitive rigor of their exams and generate flawless compliance reports instantly.</p>\n<p>To see how a drafted exam is audited and mapped in under 5 seconds, <a href=\"https://bigchalkbox.com\">schedule a strategic consultation</a> or explore the features of <a href=\"https://bigchalkbox.com/products/question-paper-moderation\">Question Paper Moderation</a> today.</p>"
+                "heading": "Mistakes to avoid when mapping",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Mapping on the first verb only</td>\n<td>&quot;Describe&quot; and &quot;discuss&quot; all land at one level</td>\n<td>Read the demand of the whole question</td>\n</tr>\n<tr>\n<td>Tagging after the exam</td>\n<td>Mapping is reconstructed and inconsistent</td>\n<td>Tag while the paper is drafted</td>\n</tr>\n<tr>\n<td>One level for a multi-part question</td>\n<td>Marks are credited to the wrong level</td>\n<td>Tag each part, or split the marks</td>\n</tr>\n<tr>\n<td>No CO tag</td>\n<td>The CO cannot be shown as assessed</td>\n<td>Tag level and CO together</td>\n</tr>\n<tr>\n<td>Moderator never checks the tags</td>\n<td>Setter&#39;s tags stay unreviewed</td>\n<td>Have a second person check the mapping</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How does BigChalkBox fit in?",
+                "content": "<p>BigChalkBox&#39;s question bank shows a Bloom&#39;s level and difficulty for each question, and its paper blueprint sets a Bloom&#39;s split and a share per unit, each totalling 100%. Faculty review and approve each question. BigChalkBox also provides CO-PO reports, built from the outcomes and the matrix your institution supplies. See <a href=\"/blog/how-to-generate-university-question-papers-automatically\">How to generate university question papers automatically</a> and the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>"
             }
         ],
         "faqItems": [
             {
-                "question": "Does the system automatically map the questions?",
-                "answer": "Yes. Upon uploading a drafted paper, the AI analyzes the linguistic phrasing and conceptual demand of each question, accurately tagging it across the six levels of Bloom's Taxonomy automatically."
+                "question": "Can one question have two Bloom's levels?",
+                "answer": "Tag it with the highest level the answer needs. If a question has parts at different levels, tag each part or split the marks, and record the split."
             },
             {
-                "question": "Can the moderation committee override the AI mapping?",
-                "answer": "Yes. BigChalkBox utilizes a human-in-the-loop workflow. If the committee disagrees with the AI's classification of a specific question, they can manually override the tag before generating the final NAAC report."
+                "question": "Should every paper cover all six levels?",
+                "answer": "This article does not say so. Decide the split with the course team; levels 1 to 3, and sometimes 4, are the ones AICTE's policy describes as normally assessed in written exams."
             },
             {
-                "question": "Can the AI rewrite poorly phrased exam questions?",
-                "answer": "Yes. If Question Paper Moderation detects an ambiguously phrased question, it flags the issue and offers multiple AI-suggested rewrites that clarify the intent without changing the underlying academic difficulty."
+                "question": "Who should check the mapping?",
+                "answer": "Someone other than the setter. See the question paper moderation checklist."
             },
             {
-                "question": "Does this tool generate the reports required for NAAC?",
-                "answer": "Absolutely. Once the paper is finalized, the system exports a ready-to-file compliance report that visually breaks down the cognitive weightage of the exam, specifically designed for NAAC Criterion 2.6 documentation."
+                "question": "Do I need course outcome tags as well?",
+                "answer": "It is good practice: AICTE's model question papers tag Bloom's level, CO and PO per question. This article does not claim a rule requires it."
             },
             {
-                "question": "Will this tool catch questions that are out of syllabus?",
-                "answer": "Yes. Beyond taxonomy mapping, the AI cross-references the drafted questions against the uploaded course syllabus, immediately flagging any topics that were not part of the official curriculum."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/qpm-blooms-taxonomy-map.png",
-                "alt": "Question Paper Moderation showing the 10-point quality audit",
-                "caption": "The Question Paper Moderation dashboard. The 10-point audit flags ambiguous questions and maps the entire paper to Bloom's Taxonomy automatically."
+                "question": "Does a Bloom's mapping show that a paper is good?",
+                "answer": "No. It shows the balance of cognitive demand. Clarity, syllabus coverage and correct marks still need checking."
             }
         ]
     },
@@ -1923,63 +1917,58 @@ export const articles = [
         "title": "Question Paper Moderation Checklist: What to Check Before You Approve a Paper",
         "metaTitle": "Question Paper Moderation Checklist: What to Check | BigChalkBox",
         "description": "A practical question paper moderation checklist: syllabus coverage, CO mapping, Bloom's balance, OR-choice parity, marks, and how to record the sign-off.",
-        "category": "Guide",
-        "tags": [
-            "question paper moderation",
-            "moderation checklist",
-            "exam paper review",
-            "Bloom's taxonomy",
-            "CO mapping",
-            "OR choice"
-        ],
         "publishedAt": "2026-12-07",
         "updatedAt": "2026-12-07",
-        "readTime": "8 min read",
+        "readTime": "10 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "<p>A question paper moderation checklist covers eight checks before approval, including syllabus coverage, course outcome (CO) mapping, Bloom's level balance, clear wording, equal difficulty across OR choices, and correct mark totals. A moderator signs each item, records changes, and files the result. The checklist below is a practical template, not a regulator-mandated form.</p>",
+        "heroAnswer": "A question paper moderation checklist covers eight checks before approval, including syllabus coverage, course outcome (CO) mapping, Bloom's level balance, clear wording, equal difficulty across OR choices, and correct mark totals. A moderator signs each item, records changes, and files the result. The checklist below is a practical template, not a regulator-mandated form.",
         "sections": [
             {
                 "heading": "What is question paper moderation, and who does it?",
-                "content": "<p>Moderation is a review of a finished question paper by someone other than the person who set it, before the paper is approved for the exam. The reviewer checks that the paper is fair, clear, within the syllabus and arithmetically correct, and records what was changed.</p>\n<p>This checklist assumes three roles: a <strong>setter</strong> who writes the paper, a <strong>moderator</strong> (for example a Head of Department or senior faculty member) who reviews it, and an <strong>approver</strong> (for example the Controller of Examinations) who releases it. Your institution may name or combine these roles differently, and the IQAC coordinator (Internal Quality Assurance Cell) may need the record afterwards. Use the names your process already uses.</p>\n"
+                "content": "<p>Moderation is a review of a finished question paper by someone other than the person who set it, before the paper is approved for the exam. The reviewer checks that the paper is fair, clear, within the syllabus and arithmetically correct, and records what was changed.</p>\n<p>This checklist assumes three roles: a <strong>setter</strong> who writes the paper, a <strong>moderator</strong> (for example a Head of Department or senior faculty member) who reviews it, and an <strong>approver</strong> (for example the Controller of Examinations) who releases it. Your institution may name or combine these roles differently, and the IQAC coordinator (Internal Quality Assurance Cell) may need the record afterwards. Use the names your process already uses.</p>"
             },
             {
                 "heading": "What should a moderator check in a question paper?",
-                "content": "<p>Eight items. Tick each one, write what you found, and keep the evidence.</p>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Item</th>\n<th>What to look for</th>\n<th>Pass condition</th>\n<th>Evidence to keep</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Syllabus coverage</td>\n<td>Every question maps to a unit in the approved syllabus; marks are spread across units</td>\n<td>No out-of-syllabus question; no unit left out without a reason</td>\n<td>Marks-per-unit table</td>\n</tr>\n<tr>\n<td>2</td>\n<td>CO mapping</td>\n<td>Each question carries a CO tag; every CO of the course is assessed at least once</td>\n<td>Every question tagged; no CO untested</td>\n<td>Question-to-CO table</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Bloom&#39;s level balance</td>\n<td>Each question has a level (1 to 6); the mix fits the course</td>\n<td>Mix matches the split agreed for the course</td>\n<td>Marks-per-level table</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Clear wording</td>\n<td>One reading only; no ambiguous terms, double questions or missing data</td>\n<td>A student can tell exactly what is asked</td>\n<td>Marked-up paper</td>\n</tr>\n<tr>\n<td>5</td>\n<td>OR-choice parity</td>\n<td>The two options of an OR pair test the same CO at the same level for the same marks</td>\n<td>Options are comparable in CO, level, marks and expected answer length</td>\n<td>Side-by-side comparison</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Marks and totals</td>\n<td>Sub-part marks add up to the question marks; question marks add up to the paper total</td>\n<td>Totals match the stated maximum</td>\n<td>Arithmetic check</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Marking scheme and answer key</td>\n<td>A scheme exists for every question; the key is correct; partial marks are defined</td>\n<td>Another evaluator would award the same marks</td>\n<td>Scheme and key, signed</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Paper details</td>\n<td>Course name, code, time, maximum marks and student instructions are correct</td>\n<td>No missing or contradictory detail</td>\n<td>Final paper copy</td>\n</tr>\n</tbody></table>\n"
+                "content": "<p>Eight items. Tick each one, write what you found, and keep the evidence.</p>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Item</th>\n<th>What to look for</th>\n<th>Pass condition</th>\n<th>Evidence to keep</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Syllabus coverage</td>\n<td>Every question maps to a unit in the approved syllabus; marks are spread across units</td>\n<td>No out-of-syllabus question; no unit left out without a reason</td>\n<td>Marks-per-unit table</td>\n</tr>\n<tr>\n<td>2</td>\n<td>CO mapping</td>\n<td>Each question carries a CO tag; every CO of the course is assessed at least once</td>\n<td>Every question tagged; no CO untested</td>\n<td>Question-to-CO table</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Bloom&#39;s level balance</td>\n<td>Each question has a level (1 to 6); the mix fits the course</td>\n<td>Mix matches the split agreed for the course</td>\n<td>Marks-per-level table</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Clear wording</td>\n<td>One reading only; no ambiguous terms, double questions or missing data</td>\n<td>A student can tell exactly what is asked</td>\n<td>Marked-up paper</td>\n</tr>\n<tr>\n<td>5</td>\n<td>OR-choice parity</td>\n<td>The two options of an OR pair test the same CO at the same level for the same marks</td>\n<td>Options are comparable in CO, level, marks and expected answer length</td>\n<td>Side-by-side comparison</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Marks and totals</td>\n<td>Sub-part marks add up to the question marks; question marks add up to the paper total</td>\n<td>Totals match the stated maximum</td>\n<td>Arithmetic check</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Marking scheme and answer key</td>\n<td>A scheme exists for every question; the key is correct; partial marks are defined</td>\n<td>Another evaluator would award the same marks</td>\n<td>Scheme and key, signed</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Paper details</td>\n<td>Course name, code, time, maximum marks and student instructions are correct</td>\n<td>No missing or contradictory detail</td>\n<td>Final paper copy</td>\n</tr>\n</tbody></table>"
             },
             {
                 "heading": "How do I check syllabus coverage and CO mapping?",
-                "content": "<ol>\n<li><strong>List the units</strong> from the approved syllabus for the course.</li>\n<li><strong>Assign each question to a unit</strong> and add up the marks per unit.</li>\n<li><strong>Flag anything with no unit.</strong> A question you cannot place is a candidate for removal or rewriting.</li>\n<li><strong>Check each question&#39;s CO tag,</strong> then check that every CO of the course appears at least once.</li>\n</ol>\n<p>Illustrative marks-per-unit table (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Why check CO tags at moderation and not later: AICTE&#39;s Examination Reform Policy says that without proper mapping between programme outcomes and assessment tools, attainment cannot be measured reliably (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.12), and it describes designing the assessment of COs by linking assessment questions to performance indicators (p.14). Its model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42). This article does not claim that any rule requires you to tag questions this way, only that tagging gives the moderator something concrete to check. The policy dates from 2018, so check the current AICTE and NBA documents for your programme.</p>\n<p>For how to assign Bloom&#39;s levels in the first place, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a>.</p>\n"
+                "content": "<ol>\n<li><strong>List the units</strong> from the approved syllabus for the course.</li>\n<li><strong>Assign each question to a unit</strong> and add up the marks per unit.</li>\n<li><strong>Flag anything with no unit.</strong> A question you cannot place is a candidate for removal or rewriting.</li>\n<li><strong>Check each question&#39;s CO tag,</strong> then check that every CO of the course appears at least once.</li>\n</ol>\n<p>Illustrative marks-per-unit table (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Why check CO tags at moderation and not later: AICTE&#39;s Examination Reform Policy says that without proper mapping between programme outcomes and assessment tools, attainment cannot be measured reliably (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.12), and it describes designing the assessment of COs by linking assessment questions to performance indicators (p.14). Its model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42). This article does not claim that any rule requires you to tag questions this way, only that tagging gives the moderator something concrete to check. The policy dates from 2018, so check the current AICTE and NBA documents for your programme.</p>\n<p>For how to assign Bloom&#39;s levels in the first place, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a>.</p>"
             },
             {
                 "heading": "How do I check Bloom's level balance?",
-                "content": "<p>AICTE&#39;s policy uses the revised Bloom&#39;s Taxonomy, levels 1 to 6, to design and balance exam questions (pp.21-24). The six levels are Remember, Understand, Apply, Analyse, Evaluate and Create.</p>\n<p>For each question, note its level, then add up the marks per level. Compare the result with the split agreed for the course.</p>\n<p>Illustrative split for one 50-mark paper (<em>illustrative, not real data; this article does not give a required split</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Bloom&#39;s level</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>10</td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>10</td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>15</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>10</td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>5</td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Decide the target split with the course team before the paper is set, and write it down. A paper that is all Level 1 recall, or all Level 5 and 6, is a signal to send it back whatever the target is.</p>\n"
+                "content": "<p>AICTE&#39;s policy uses the revised Bloom&#39;s Taxonomy, levels 1 to 6, to design and balance exam questions (pp.21-24). The six levels are Remember, Understand, Apply, Analyse, Evaluate and Create.</p>\n<p>For each question, note its level, then add up the marks per level. Compare the result with the split agreed for the course.</p>\n<p>Illustrative split for one 50-mark paper (<em>illustrative, not real data; this article does not give a required split</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Bloom&#39;s level</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>10</td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>10</td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>15</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>10</td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>5</td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Decide the target split with the course team before the paper is set, and write it down. A paper that is all Level 1 recall, or all Level 5 and 6, is a signal to send it back whatever the target is.</p>"
             },
             {
                 "heading": "How do I check that OR choices are equally difficult?",
-                "content": "<p>When a question offers &quot;(a) or (b)&quot;, a student who picks (a) should not face an easier or harder task than one who picks (b). Put the two options side by side and compare four things: the CO, the Bloom&#39;s level, the marks, and the expected length of a full answer.</p>\n<p>Illustrative comparison (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Q3 (a)</th>\n<th>Q3 (b)</th>\n<th>Q4 (a)</th>\n<th>Q4 (b)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO</td>\n<td>CO2</td>\n<td>CO2</td>\n<td>CO3</td>\n<td>CO3</td>\n</tr>\n<tr>\n<td>Bloom&#39;s level</td>\n<td>3 Apply</td>\n<td>3 Apply</td>\n<td>2 Understand</td>\n<td>5 Evaluate</td>\n</tr>\n<tr>\n<td>Marks</td>\n<td>10</td>\n<td>10</td>\n<td>10</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Expected answer</td>\n<td>One page</td>\n<td>One page</td>\n<td>Half a page</td>\n<td>Two pages</td>\n</tr>\n<tr>\n<td>Parity</td>\n<td>Pass</td>\n<td>Pass</td>\n<td><strong>Fail</strong></td>\n<td><strong>Fail</strong></td>\n</tr>\n</tbody></table>\n<p>Q4 fails: option (a) asks for an explanation (Level 2), option (b) asks for evaluation, for the same marks. The fix is to rewrite one option so both sit at the same level, or to change the marks if the setter intends different weight.</p>\n"
+                "content": "<p>When a question offers &quot;(a) or (b)&quot;, a student who picks (a) should not face an easier or harder task than one who picks (b). Put the two options side by side and compare four things: the CO, the Bloom&#39;s level, the marks, and the expected length of a full answer.</p>\n<p>Illustrative comparison (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Q3 (a)</th>\n<th>Q3 (b)</th>\n<th>Q4 (a)</th>\n<th>Q4 (b)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO</td>\n<td>CO2</td>\n<td>CO2</td>\n<td>CO3</td>\n<td>CO3</td>\n</tr>\n<tr>\n<td>Bloom&#39;s level</td>\n<td>3 Apply</td>\n<td>3 Apply</td>\n<td>2 Understand</td>\n<td>5 Evaluate</td>\n</tr>\n<tr>\n<td>Marks</td>\n<td>10</td>\n<td>10</td>\n<td>10</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Expected answer</td>\n<td>One page</td>\n<td>One page</td>\n<td>Half a page</td>\n<td>Two pages</td>\n</tr>\n<tr>\n<td>Parity</td>\n<td>Pass</td>\n<td>Pass</td>\n<td><strong>Fail</strong></td>\n<td><strong>Fail</strong></td>\n</tr>\n</tbody></table>\n<p>Q4 fails: option (a) asks for an explanation (Level 2), option (b) asks for evaluation, for the same marks. The fix is to rewrite one option so both sit at the same level, or to change the marks if the setter intends different weight.</p>"
             },
             {
                 "heading": "How do I check marks, scheme and answer key?",
-                "content": "<ul>\n<li><strong>Add up the marks twice,</strong> by sub-part and by question, and compare with the stated maximum.</li>\n<li><strong>Read the marking scheme as an evaluator would.</strong> Could two evaluators award different marks for the same answer? If yes, define the steps or points that earn each mark.</li>\n<li><strong>Check the key.</strong> Where practical, work at least a sample of the problems yourself and compare with the key. A wrong key is the hardest error to fix after the exam.</li>\n<li><strong>Check partial marks</strong> for multi-step questions.</li>\n</ul>\n"
+                "content": "<ul>\n<li><strong>Add up the marks twice,</strong> by sub-part and by question, and compare with the stated maximum.</li>\n<li><strong>Read the marking scheme as an evaluator would.</strong> Could two evaluators award different marks for the same answer? If yes, define the steps or points that earn each mark.</li>\n<li><strong>Check the key.</strong> Where practical, work at least a sample of the problems yourself and compare with the key. A wrong key is the hardest error to fix after the exam.</li>\n<li><strong>Check partial marks</strong> for multi-step questions.</li>\n</ul>"
             },
             {
                 "heading": "How do I record moderation so it can be shown later?",
-                "content": "<p>A paper that was moderated but left no trace is hard to defend afterwards. Keep one record per paper:</p>\n<table>\n<thead>\n<tr>\n<th>Paper code</th>\n<th>Moderator</th>\n<th>Issue found</th>\n<th>Change made</th>\n<th>Date</th>\n<th>Sign-off</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>EX-101 (illustrative)</td>\n<td>Moderator A</td>\n<td>Q4 OR options differ in level (2 vs 5)</td>\n<td>Q4 (b) rewritten to Level 2</td>\n<td>dd/mm/yyyy</td>\n<td>Initials</td>\n</tr>\n<tr>\n<td>EX-101 (illustrative)</td>\n<td>Moderator A</td>\n<td>Section B total 28, stated 30</td>\n<td>Q7 marks corrected to 10</td>\n<td>dd/mm/yyyy</td>\n<td>Initials</td>\n</tr>\n</tbody></table>\n<p>Three habits help: sign every item, not just the paper; record the change as well as the issue; and file the record with the final paper, so the version that was used is the version that was moderated. Where moderator and setter disagree, write both positions in the record and refer the point to the approver named in your process.</p>\n"
+                "content": "<p>A paper that was moderated but left no trace is hard to defend afterwards. Keep one record per paper:</p>\n<table>\n<thead>\n<tr>\n<th>Paper code</th>\n<th>Moderator</th>\n<th>Issue found</th>\n<th>Change made</th>\n<th>Date</th>\n<th>Sign-off</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>EX-101 (illustrative)</td>\n<td>Moderator A</td>\n<td>Q4 OR options differ in level (2 vs 5)</td>\n<td>Q4 (b) rewritten to Level 2</td>\n<td>[date]</td>\n<td>Initials</td>\n</tr>\n<tr>\n<td>EX-101 (illustrative)</td>\n<td>Moderator A</td>\n<td>Section B total 28, stated 30</td>\n<td>Q7 marks corrected to 10</td>\n<td>[date]</td>\n<td>Initials</td>\n</tr>\n</tbody></table>\n<p>Three habits help: sign every item, not just the paper; record the change as well as the issue; and file the record with the final paper, so the version that was used is the version that was moderated. Where moderator and setter disagree, write both positions in the record and refer the point to the approver named in your process.</p>"
+            },
+            {
+                "heading": "Worked example: fixing an ambiguous question",
+                "content": "<p><em>Illustrative, not a real paper.</em> A setter drafts this question for a third-year Economics paper: &quot;Discuss inflation and how it affects things in India.&quot; (10 marks). The moderator works through the checklist items.</p>\n<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>Finding</th>\n<th>Change</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>4 Clear wording</td>\n<td>&quot;Things&quot; is undefined; &quot;discuss&quot; gives no scope</td>\n<td>Name what is affected</td>\n</tr>\n<tr>\n<td>3 Bloom&#39;s level</td>\n<td>Reads as Level 2, but 10 marks suggests more</td>\n<td>Ask for analysis</td>\n</tr>\n<tr>\n<td>2 CO mapping</td>\n<td>No CO tag</td>\n<td>Tag to the relevant CO</td>\n</tr>\n<tr>\n<td>7 Marking scheme</td>\n<td>Nothing to mark against</td>\n<td>Add 4 scheme points</td>\n</tr>\n</tbody></table>\n<p>Rewritten: &quot;Analyse the impact of rising inflation on the purchasing power of the Indian middle class. (10 marks, CO2, Level 4).&quot; The moderator records the original wording, the issues found, the rewrite and the sign-off in the moderation record, so the reason for the change can be shown later.</p>"
             },
             {
                 "heading": "Mistakes to catch before sign-off",
-                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Checking only the total marks</td>\n<td>Sub-part errors survive</td>\n<td>Add up by sub-part and by question</td>\n</tr>\n<tr>\n<td>No CO tag on a question</td>\n<td>The CO cannot be shown as assessed</td>\n<td>Tag every question; reject untagged ones</td>\n</tr>\n<tr>\n<td>OR options at different levels</td>\n<td>Students are marked on unequal tasks</td>\n<td>Compare CO, level, marks and answer length</td>\n</tr>\n<tr>\n<td>Moderating without the marking scheme</td>\n<td>Ambiguity shows up only during evaluation</td>\n<td>Review the paper, scheme and key together</td>\n</tr>\n<tr>\n<td>Moderator and setter are the same person</td>\n<td>No independent check</td>\n<td>Assign a different reviewer</td>\n</tr>\n<tr>\n<td>Changes made but not recorded</td>\n<td>The change cannot be explained later</td>\n<td>Log issue, change, date and sign-off</td>\n</tr>\n</tbody></table>\n"
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Checking only the total marks</td>\n<td>Sub-part errors survive</td>\n<td>Add up by sub-part and by question</td>\n</tr>\n<tr>\n<td>No CO tag on a question</td>\n<td>The CO cannot be shown as assessed</td>\n<td>Tag every question; reject untagged ones</td>\n</tr>\n<tr>\n<td>OR options at different levels</td>\n<td>Students are marked on unequal tasks</td>\n<td>Compare CO, level, marks and answer length</td>\n</tr>\n<tr>\n<td>Moderating without the marking scheme</td>\n<td>Ambiguity shows up only during evaluation</td>\n<td>Review the paper, scheme and key together</td>\n</tr>\n<tr>\n<td>Moderator and setter are the same person</td>\n<td>No independent check</td>\n<td>Assign a different reviewer</td>\n</tr>\n<tr>\n<td>Changes made but not recorded</td>\n<td>The change cannot be explained later</td>\n<td>Log issue, change, date and sign-off</td>\n</tr>\n</tbody></table>"
             },
             {
                 "heading": "How can software help with this?",
-                "content": "<p>Software can take over some of the record-keeping around moderation, but the moderator still owns the decision and the sign-off. BigChalkBox&#39;s question paper tools show a Bloom&#39;s level and difficulty for each question and build papers from a blueprint, and faculty review and approve each question. An audit log tracks paper and question edits, and Exam Vault keeps papers encrypted with an approval trail. BigChalkBox also provides CO-PO reports; see the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>\n"
+                "content": "<p>Software can take over some of the record-keeping around moderation, but the moderator still owns the decision and the sign-off. BigChalkBox&#39;s question paper tools show a Bloom&#39;s level and difficulty for each question and build papers from a blueprint, and faculty review and approve each question. An audit log tracks paper and question edits, and Exam Vault keeps papers encrypted with an approval trail. BigChalkBox also provides CO-PO reports; see the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>"
             },
             {
                 "heading": "Sources",
-                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.12, 14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to build better test papers for fair student assessment</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">How to ensure exam paper quality for NAAC</a></p>\n"
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.12, 14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to build better test papers for fair student assessment</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">How to ensure exam paper quality for NAAC</a></p>"
             }
         ],
         "faqItems": [
@@ -2007,6 +1996,15 @@ export const articles = [
                 "question": "Does moderation need CO mapping?",
                 "answer": "AICTE's model question papers tag each question with a Bloom's level, a CO and a PO (Appendix C, e.g. p.42), and the policy links assessment questions to performance indicators (p.14). Checking those tags is therefore a sensible moderation item. This article does not claim a rule requires it."
             }
+        ],
+        "category": "Guide",
+        "tags": [
+            "question paper moderation",
+            "moderation checklist",
+            "exam paper review",
+            "Bloom's taxonomy",
+            "CO mapping",
+            "OR choice"
         ]
     }
 ];
