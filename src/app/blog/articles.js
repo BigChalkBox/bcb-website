@@ -1896,6 +1896,97 @@ export const articles = [
                 "answer": "Yes. BigChalkBox provides CO-PO reports, and the reports show attainment figures: per-CO and per-PO levels. This article does not describe how they are computed."
             }
         ]
+    },
+    {
+        "slug": "question-paper-moderation-checklist",
+        "isHtml": true,
+        "title": "Question Paper Moderation Checklist: What to Check Before You Approve a Paper",
+        "description": "A practical question paper moderation checklist: syllabus coverage, CO mapping, Bloom's balance, OR-choice parity, marks, and how to record the sign-off.",
+        "category": "Guide",
+        "tags": [
+            "question paper moderation",
+            "moderation checklist",
+            "exam paper review",
+            "Bloom's taxonomy",
+            "CO mapping",
+            "OR choice"
+        ],
+        "publishedAt": "2026-12-07",
+        "updatedAt": "2026-12-07",
+        "readTime": "8 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "<p>A question paper moderation checklist covers eight checks before approval, including syllabus coverage, course outcome (CO) mapping, Bloom's level balance, clear wording, equal difficulty across OR choices, and correct mark totals. A moderator signs each item, records changes, and files the result. The checklist below is a practical template, not a regulator-mandated form.</p>",
+        "sections": [
+            {
+                "heading": "What is question paper moderation, and who does it?",
+                "content": "<p>Moderation is a review of a finished question paper by someone other than the person who set it, before the paper is approved for the exam. The reviewer checks that the paper is fair, clear, within the syllabus and arithmetically correct, and records what was changed.</p>\n<p>This checklist assumes three roles: a <strong>setter</strong> who writes the paper, a <strong>moderator</strong> (for example a Head of Department or senior faculty member) who reviews it, and an <strong>approver</strong> (for example the Controller of Examinations) who releases it. Your institution may name or combine these roles differently, and the IQAC coordinator (Internal Quality Assurance Cell) may need the record afterwards. Use the names your process already uses.</p>\n"
+            },
+            {
+                "heading": "What should a moderator check in a question paper?",
+                "content": "<p>Eight items. Tick each one, write what you found, and keep the evidence.</p>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Item</th>\n<th>What to look for</th>\n<th>Pass condition</th>\n<th>Evidence to keep</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Syllabus coverage</td>\n<td>Every question maps to a unit in the approved syllabus; marks are spread across units</td>\n<td>No out-of-syllabus question; no unit left out without a reason</td>\n<td>Marks-per-unit table</td>\n</tr>\n<tr>\n<td>2</td>\n<td>CO mapping</td>\n<td>Each question carries a CO tag; every CO of the course is assessed at least once</td>\n<td>Every question tagged; no CO untested</td>\n<td>Question-to-CO table</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Bloom&#39;s level balance</td>\n<td>Each question has a level (1 to 6); the mix fits the course</td>\n<td>Mix matches the split agreed for the course</td>\n<td>Marks-per-level table</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Clear wording</td>\n<td>One reading only; no ambiguous terms, double questions or missing data</td>\n<td>A student can tell exactly what is asked</td>\n<td>Marked-up paper</td>\n</tr>\n<tr>\n<td>5</td>\n<td>OR-choice parity</td>\n<td>The two options of an OR pair test the same CO at the same level for the same marks</td>\n<td>Options are comparable in CO, level, marks and expected answer length</td>\n<td>Side-by-side comparison</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Marks and totals</td>\n<td>Sub-part marks add up to the question marks; question marks add up to the paper total</td>\n<td>Totals match the stated maximum</td>\n<td>Arithmetic check</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Marking scheme and answer key</td>\n<td>A scheme exists for every question; the key is correct; partial marks are defined</td>\n<td>Another evaluator would award the same marks</td>\n<td>Scheme and key, signed</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Paper details</td>\n<td>Course name, code, time, maximum marks and student instructions are correct</td>\n<td>No missing or contradictory detail</td>\n<td>Final paper copy</td>\n</tr>\n</tbody></table>\n"
+            },
+            {
+                "heading": "How do I check syllabus coverage and CO mapping?",
+                "content": "<ol>\n<li><strong>List the units</strong> from the approved syllabus for the course.</li>\n<li><strong>Assign each question to a unit</strong> and add up the marks per unit.</li>\n<li><strong>Flag anything with no unit.</strong> A question you cannot place is a candidate for removal or rewriting.</li>\n<li><strong>Check each question&#39;s CO tag,</strong> then check that every CO of the course appears at least once.</li>\n</ol>\n<p>Illustrative marks-per-unit table (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Why check CO tags at moderation and not later: AICTE&#39;s Examination Reform Policy says that without proper mapping between programme outcomes and assessment tools, attainment cannot be measured reliably (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.12), and it describes designing the assessment of COs by linking assessment questions to performance indicators (p.14). Its model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42). This article does not claim that any rule requires you to tag questions this way, only that tagging gives the moderator something concrete to check. The policy dates from 2018, so check the current AICTE and NBA documents for your programme.</p>\n<p>For how to assign Bloom&#39;s levels in the first place, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a>.</p>\n"
+            },
+            {
+                "heading": "How do I check Bloom's level balance?",
+                "content": "<p>AICTE&#39;s policy uses the revised Bloom&#39;s Taxonomy, levels 1 to 6, to design and balance exam questions (pp.21-24). The six levels are Remember, Understand, Apply, Analyse, Evaluate and Create.</p>\n<p>For each question, note its level, then add up the marks per level. Compare the result with the split agreed for the course.</p>\n<p>Illustrative split for one 50-mark paper (<em>illustrative, not real data; this article does not give a required split</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Bloom&#39;s level</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>10</td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>10</td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>15</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>10</td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>5</td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Decide the target split with the course team before the paper is set, and write it down. A paper that is all Level 1 recall, or all Level 5 and 6, is a signal to send it back whatever the target is.</p>\n"
+            },
+            {
+                "heading": "How do I check that OR choices are equally difficult?",
+                "content": "<p>When a question offers &quot;(a) or (b)&quot;, a student who picks (a) should not face an easier or harder task than one who picks (b). Put the two options side by side and compare four things: the CO, the Bloom&#39;s level, the marks, and the expected length of a full answer.</p>\n<p>Illustrative comparison (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Q3 (a)</th>\n<th>Q3 (b)</th>\n<th>Q4 (a)</th>\n<th>Q4 (b)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO</td>\n<td>CO2</td>\n<td>CO2</td>\n<td>CO3</td>\n<td>CO3</td>\n</tr>\n<tr>\n<td>Bloom&#39;s level</td>\n<td>3 Apply</td>\n<td>3 Apply</td>\n<td>2 Understand</td>\n<td>5 Evaluate</td>\n</tr>\n<tr>\n<td>Marks</td>\n<td>10</td>\n<td>10</td>\n<td>10</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Expected answer</td>\n<td>One page</td>\n<td>One page</td>\n<td>Half a page</td>\n<td>Two pages</td>\n</tr>\n<tr>\n<td>Parity</td>\n<td>Pass</td>\n<td>Pass</td>\n<td><strong>Fail</strong></td>\n<td><strong>Fail</strong></td>\n</tr>\n</tbody></table>\n<p>Q4 fails: option (a) asks for an explanation (Level 2), option (b) asks for evaluation, for the same marks. The fix is to rewrite one option so both sit at the same level, or to change the marks if the setter intends different weight.</p>\n"
+            },
+            {
+                "heading": "How do I check marks, scheme and answer key?",
+                "content": "<ul>\n<li><strong>Add up the marks twice,</strong> by sub-part and by question, and compare with the stated maximum.</li>\n<li><strong>Read the marking scheme as an evaluator would.</strong> Could two evaluators award different marks for the same answer? If yes, define the steps or points that earn each mark.</li>\n<li><strong>Check the key.</strong> Where practical, work at least a sample of the problems yourself and compare with the key. A wrong key is the hardest error to fix after the exam.</li>\n<li><strong>Check partial marks</strong> for multi-step questions.</li>\n</ul>\n"
+            },
+            {
+                "heading": "How do I record moderation so it can be shown later?",
+                "content": "<p>A paper that was moderated but left no trace is hard to defend afterwards. Keep one record per paper:</p>\n<table>\n<thead>\n<tr>\n<th>Paper code</th>\n<th>Moderator</th>\n<th>Issue found</th>\n<th>Change made</th>\n<th>Date</th>\n<th>Sign-off</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>EX-101 (illustrative)</td>\n<td>Moderator A</td>\n<td>Q4 OR options differ in level (2 vs 5)</td>\n<td>Q4 (b) rewritten to Level 2</td>\n<td>dd/mm/yyyy</td>\n<td>Initials</td>\n</tr>\n<tr>\n<td>EX-101 (illustrative)</td>\n<td>Moderator A</td>\n<td>Section B total 28, stated 30</td>\n<td>Q7 marks corrected to 10</td>\n<td>dd/mm/yyyy</td>\n<td>Initials</td>\n</tr>\n</tbody></table>\n<p>Three habits help: sign every item, not just the paper; record the change as well as the issue; and file the record with the final paper, so the version that was used is the version that was moderated. Where moderator and setter disagree, write both positions in the record and refer the point to the approver named in your process.</p>\n"
+            },
+            {
+                "heading": "Mistakes to catch before sign-off",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Checking only the total marks</td>\n<td>Sub-part errors survive</td>\n<td>Add up by sub-part and by question</td>\n</tr>\n<tr>\n<td>No CO tag on a question</td>\n<td>The CO cannot be shown as assessed</td>\n<td>Tag every question; reject untagged ones</td>\n</tr>\n<tr>\n<td>OR options at different levels</td>\n<td>Students are marked on unequal tasks</td>\n<td>Compare CO, level, marks and answer length</td>\n</tr>\n<tr>\n<td>Moderating without the marking scheme</td>\n<td>Ambiguity shows up only during evaluation</td>\n<td>Review the paper, scheme and key together</td>\n</tr>\n<tr>\n<td>Moderator and setter are the same person</td>\n<td>No independent check</td>\n<td>Assign a different reviewer</td>\n</tr>\n<tr>\n<td>Changes made but not recorded</td>\n<td>The change cannot be explained later</td>\n<td>Log issue, change, date and sign-off</td>\n</tr>\n</tbody></table>\n"
+            },
+            {
+                "heading": "How can software help with this?",
+                "content": "<p>Software can take over some of the record-keeping around moderation, but the moderator still owns the decision and the sign-off. BigChalkBox&#39;s question paper tools show a Bloom&#39;s level and difficulty for each question and build papers from a blueprint, and faculty review and approve each question. An audit log tracks paper and question edits, and Exam Vault keeps papers encrypted with an approval trail. BigChalkBox also provides CO-PO reports; see the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>\n"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.12, 14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to build better test papers for fair student assessment</a> · <a href=\"/blog/how-to-ensure-exam-paper-quality-naac\">How to ensure exam paper quality for NAAC</a></p>\n"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "Is there an official moderation checklist from NBA, NAAC, AICTE or UGC?",
+                "answer": "This article does not cite an official moderation form from any of them. Treat the checklist above as a template and adapt it to your institution's own format."
+            },
+            {
+                "question": "How many people should moderate a paper?",
+                "answer": "This article gives no number. Follow your institution's policy and record who moderated."
+            },
+            {
+                "question": "What if the moderator and the setter disagree?",
+                "answer": "Write both positions in the moderation record and refer the point to the approver named in your process."
+            },
+            {
+                "question": "Do we need to moderate internal tests, or only end-semester papers?",
+                "answer": "That is a matter for your institution's policy. The same checklist works for either."
+            },
+            {
+                "question": "How long should moderation take?",
+                "answer": "This article gives no time figure. Allow enough time to check the key and the OR pairs properly."
+            },
+            {
+                "question": "Does moderation need CO mapping?",
+                "answer": "AICTE's model question papers tag each question with a Bloom's level, a CO and a PO (Appendix C, e.g. p.42), and the policy links assessment questions to performance indicators (p.14). Checking those tags is therefore a sensible moderation item. This article does not claim a rule requires it."
+            }
+        ]
     }
 ];
 
