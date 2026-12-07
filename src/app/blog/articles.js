@@ -1963,7 +1963,7 @@ export const articles = [
             },
             {
                 "heading": "Why Are AI Rubrics Important?",
-                "content": "<p>Without a rubric, an AI model has to judge an answer as a whole, and it may reward fluent writing that misses the key concept or penalise a correct answer for poor grammar.</p>\n<p><strong>AI rubrics solve this by enforcing constraint.</strong> AI rubrics anchor the marking to the criteria the faculty set, and in BigChalkBox faculty keep the final say on every mark.</p>\n<p>With rubric-based evaluation, each mark can be traced to a criterion and checked by faculty.</p>"
+                "content": "<p>Without a rubric, an AI model has to judge an answer as a whole, and it may reward fluent writing that misses the key concept or penalise a correct answer for poor grammar.</p>\n<p><strong>AI rubrics solve this by enforcing constraint.</strong> AI rubrics anchor the marking to the criteria in the rubric, and in BigChalkBox faculty keep the final say on every mark.</p>\n<p>With rubric-based evaluation, each mark can be traced to a criterion and checked by faculty.</p>"
             }
         ],
         "faqItems": [
