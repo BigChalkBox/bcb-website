@@ -1,3 +1,4 @@
+import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import BlogArticle from '../../../components/blog/BlogArticle'
 import { articles, getArticleBySlug, getAllSlugs } from '../articles'
 import { notFound } from 'next/navigation'
@@ -18,6 +19,7 @@ export async function generateMetadata({ params }) {
             canonical: `https://bigchalkbox.com/blog/${article.slug}`,
         },
         openGraph: {
+            images: OG_IMAGES,
             title: article.title,
             description: article.description,
             url: `https://bigchalkbox.com/blog/${article.slug}`,
@@ -28,6 +30,8 @@ export async function generateMetadata({ params }) {
             tags: article.tags,
         },
         twitter: {
+            card: 'summary_large_image',
+            images: TWITTER_IMAGES,
             title: article.title,
             description: article.description,
         },
