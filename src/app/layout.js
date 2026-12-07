@@ -71,6 +71,11 @@ export const metadata = {
 };
 
 import SmoothScroll from '@/components/shared/SmoothScroll';
+import Script from 'next/script';
+
+// Google Analytics 4 (gtag.js). Production builds only; enhanced measurement is configured in GA4.
+const GA_ID = 'G-G5YYVW1G79';
+const isProd = process.env.NODE_ENV === 'production';
 
 export default function RootLayout({ children }) {
   return (
@@ -94,6 +99,14 @@ export default function RootLayout({ children }) {
         <SmoothScroll>
           {children}
         </SmoothScroll>
+        {isProd && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+            <Script id="ga4-init" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   );
