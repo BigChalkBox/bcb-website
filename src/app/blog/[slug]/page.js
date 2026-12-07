@@ -84,7 +84,11 @@ export default async function BlogArticlePage({ params }) {
                 speakable: speakableSpec,
                 // abstract maps heroAnswer — the direct, AI-citable factual summary
                 abstract: article.heroAnswer,
-                author: article.author ? {
+                author: article.author && article.author.type === 'Organization' ? {
+                    '@type': 'Organization',
+                    name: article.author.name,
+                    url: 'https://bigchalkbox.com',
+                } : article.author ? {
                     '@type': 'Person',
                     name: article.author.name,
                     jobTitle: article.author.credentials,
