@@ -11,15 +11,19 @@ export async function generateMetadata({ params }) {
     const article = getArticleBySlug(slug)
     if (!article) return {}
 
+    // metaTitle/metaDescription: SERP-length overrides; the on-page H1 keeps article.title
+    const metaTitle = article.metaTitle || article.title
+    const metaDescription = article.metaDescription || article.description
+
     return {
-        title: article.title,
-        description: article.description,
+        title: article.metaTitle ? { absolute: article.metaTitle } : article.title,
+        description: metaDescription,
         alternates: {
             canonical: `https://bigchalkbox.com/blog/${article.slug}`,
         },
         openGraph: {
-            title: article.title,
-            description: article.description,
+            title: metaTitle,
+            description: metaDescription,
             url: `https://bigchalkbox.com/blog/${article.slug}`,
             type: 'article',
             publishedTime: article.publishedAt,
@@ -28,8 +32,8 @@ export async function generateMetadata({ params }) {
             tags: article.tags,
         },
         twitter: {
-            title: article.title,
-            description: article.description,
+            title: metaTitle,
+            description: metaDescription,
         },
     }
 }

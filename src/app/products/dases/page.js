@@ -1,8 +1,8 @@
 import DASESLanding from '../../../components/products/DASESLanding'
 
 export const metadata = {
-    title: 'Answer Sheet Evaluation | AI-Powered Handwritten Answer Sheet Evaluation for Indian Universities',
-    description: 'Answer Sheet Evaluation by BigChalkBox reads handwritten student exams, scores against your rubric, and delivers detailed per-question feedback. 98% accuracy. 500 sheets in parallel. Built for India.',
+    title: { absolute: "AI Handwritten Answer Sheet Evaluation | BigChalkBox" },
+    description: "Evaluate handwritten exams with AI, rubric-based scoring, and per-question feedback. Faculty review every score before results go out. Book a free demo.",
     alternates: {
         canonical: 'https://bigchalkbox.com/products/dases',
     },

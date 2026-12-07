@@ -1,6 +1,6 @@
 export const metadata = {
     title: 'Careers at BCBX Innovations',
-    description: 'Open roles at BCBX Innovations Private Limited, the team behind BigChalkBox: AI engineering, full-stack, ML research and product design. Build AI tools for Indian universities.',
+    description: "Join BigChalkBox to build AI-powered education tools, solve hard EdTech problems, and shape the future of assessment with a high-talent team.",
     alternates: {
         canonical: 'https://bigchalkbox.com/careers',
     },

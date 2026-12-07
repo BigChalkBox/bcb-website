@@ -2,9 +2,9 @@ import BlogPage from '../../components/blog/BlogPage'
 import { articles } from './articles'
 
 export const metadata = {
-    title: 'Blog | AI Exam Grading Insights, Guides & Research | BigChalkBox',
+    title: { absolute: "AI Exam Grading Insights & Guides | BigChalkBox" },
     description:
-        'Expert insights on AI-powered exam grading, handwriting recognition, rubric-based evaluation, and automated descriptive answer checking. By the team at BigChalkBox.',
+        "Explore BigChalkBox insights on AI exam grading, handwriting recognition, rubric-based evaluation, and automated answer checking for universities.",
     alternates: {
         canonical: 'https://bigchalkbox.com/blog',
     },
