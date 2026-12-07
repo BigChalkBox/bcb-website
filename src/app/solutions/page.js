@@ -1,3 +1,4 @@
+import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import SolutionsPage from '../../components/solutions/SolutionsPage'
 
 export const metadata = {
@@ -8,6 +9,7 @@ export const metadata = {
         canonical: 'https://bigchalkbox.com/solutions',
     },
     openGraph: {
+        images: OG_IMAGES,
         title: 'Answer Sheet Evaluation Solutions | End-to-End AI Exam Automation',
         description:
             'From paper creation to evaluation reports: automate every step of the exam lifecycle with AI. 98% rubric accuracy on handwritten answers.',
@@ -15,6 +17,8 @@ export const metadata = {
         type: 'website',
     },
     twitter: {
+        card: 'summary_large_image',
+        images: TWITTER_IMAGES,
         title: 'Answer Sheet Evaluation Solutions | AI Exam Grading & Rubric Generation',
         description:
             'Paper creation → Rubric generation → AI evaluation → Reports. 500 sheets in 15 seconds each.',

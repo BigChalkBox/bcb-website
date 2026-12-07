@@ -1,3 +1,4 @@
+import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import PricingPage from '../../components/pricing/PricingPage'
 
 export const metadata = {
@@ -8,6 +9,7 @@ export const metadata = {
         canonical: 'https://bigchalkbox.com/pricing',
     },
     openGraph: {
+        images: OG_IMAGES,
         title: 'BigChalkBox Pricing | AI Evaluation Packages for Every Institution',
         description:
             'Modular pricing for question paper generation, moderation, and automated evaluation.',
@@ -15,6 +17,8 @@ export const metadata = {
         type: 'website',
     },
     twitter: {
+        card: 'summary_large_image',
+        images: TWITTER_IMAGES,
         title: 'BigChalkBox Pricing | AI Assessment Suite',
         description:
             'Transparent pricing for question paper generation, moderation, and AI evaluation.',

@@ -1,3 +1,4 @@
+import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import AboutPage from '../../components/about/AboutPage'
 
 export const metadata = {
@@ -5,6 +6,7 @@ export const metadata = {
     description:
         "Learn how BigChalkBox builds AI-powered EdTech solutions for universities, automating grading, moderation, and content generation across India.",
     openGraph: {
+        images: OG_IMAGES,
         type: 'website',
         locale: 'en_IN',
         url: 'https://bigchalkbox.com/about',
@@ -14,6 +16,7 @@ export const metadata = {
         siteName: 'BigChalkBox',
     },
     twitter: {
+        images: TWITTER_IMAGES,
         card: 'summary_large_image',
         title: 'About | BCBX Innovations Private Limited',
         description:

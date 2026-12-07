@@ -120,7 +120,7 @@ export default function PricingPage() {
                                 <FadeIn key={idx} delay={idx * 0.1}>
                                     <div className="pp-product-section">
                                         <div className="pp-product-left">
-                                            <h3 className="pp-product-name">{pkg.name}</h3>
+                                            <h2 className="pp-product-name">{pkg.name}</h2>
                                             <p className="pp-product-desc">{pkg.desc}</p>
                                             <Link href="/#contact">
                                                 <button className={`pp-product-cta ${pkg.ctaStyle}`}>
@@ -163,10 +163,10 @@ export default function PricingPage() {
                                             key={idx}
                                             onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
                                         >
-                                            <h4>
+                                            <h3>
                                                 {faq.question}
                                                 <span className="material-symbols-outlined">expand_more</span>
-                                            </h4>
+                                            </h3>
                                             <div className="pp-faq-answer">
                                                 <p>{faq.answer}</p>
                                             </div>

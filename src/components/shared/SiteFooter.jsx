@@ -71,7 +71,7 @@ export default function SiteFooter() {
                         </p>
                         
                         <div className="ft-newsletter">
-                            <h4>Stay Updated</h4>
+                            <p className="ft-col-title">Stay Updated</p>
                             <form className="ft-newsletter-form" onSubmit={handleSubscribe}>
                                 <input 
                                     type="email" 
@@ -104,7 +104,7 @@ export default function SiteFooter() {
                     
                     {/* Products Column */}
                     <div className="ft-links-col">
-                        <h4>Products</h4>
+                        <p className="ft-col-title">Products</p>
                         <ul>
                             <li>
                                 <Link href="/products/dases">
@@ -129,7 +129,7 @@ export default function SiteFooter() {
 
                     {/* Resources Column */}
                     <div className="ft-links-col">
-                        <h4>Resources</h4>
+                        <p className="ft-col-title">Resources</p>
                         <ul>
                             <li>
                                 <Link href="/api-docs" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>
@@ -141,7 +141,7 @@ export default function SiteFooter() {
                             <li><Link href="/pricing">Pricing</Link></li>
                             <li><Link href="/blog">Blog</Link></li>
                         </ul>
-                        <h4 style={{ marginTop: '1.5rem' }}>Find us online</h4>
+                        <p className="ft-col-title" style={{ marginTop: '1.5rem' }}>Find us online</p>
                         <ul>
                             <li>
                                 <a href="https://www.youtube.com/@bigchalkbox_ai" target="_blank" rel="noopener noreferrer">
@@ -153,7 +153,7 @@ export default function SiteFooter() {
 
                     {/* Company Column */}
                     <div className="ft-links-col">
-                        <h4>Company</h4>
+                        <p className="ft-col-title">Company</p>
                         <ul>
                             <li><Link href="/about">About Us</Link></li>
                             <li><Link href="/#contact">Contact</Link></li>
