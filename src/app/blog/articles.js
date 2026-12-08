@@ -1492,6 +1492,19 @@ export function getArticleBySlug(slug) {
     return articles.find(article => article.slug === slug) || null;
 }
 
+// Up to n other posts on the same topic: shared tags first, then same category, then newest.
+// Returns only the fields the related-posts cards show.
+export function getRelatedArticles(article, n = 3) {
+    const tags = new Set((article.tags || []).map(t => t.toLowerCase()))
+    const score = a => (a.tags || []).filter(t => tags.has(t.toLowerCase())).length * 2 + (a.category === article.category ? 1 : 0)
+    return articles
+        .filter(a => a.slug !== article.slug)
+        .map(a => ({ a, s: score(a), d: a.updatedAt || a.publishedAt || '' }))
+        .sort((x, y) => y.s - x.s || y.d.localeCompare(x.d))
+        .slice(0, n)
+        .map(({ a }) => ({ slug: a.slug, title: a.title, description: a.description, category: a.category }))
+}
+
 export function getAllSlugs() {
     return articles.map(article => article.slug);
 }
