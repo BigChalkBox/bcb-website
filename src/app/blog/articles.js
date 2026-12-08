@@ -420,82 +420,75 @@ export const articles = [
     {
         "slug": "how-does-ai-exam-grading-work",
         "isHtml": true,
-        "title": "How Does AI Exam Grading Work? A Technical Breakdown",
-        "metaTitle": "How Does AI Exam Grading Work? | 3-Step AI Pipeline",
-        "description": "Curious about the technology? See the 3-step pipeline: handwriting extraction, semantic mapping, and rubric-based scoring.",
+        "title": "How Does AI Exam Grading Work? The Steps From Scan to Final Mark",
+        "metaTitle": "How Does AI Exam Grading Work? From Scan to Mark | BigChalkBox",
+        "description": "How AI-assisted evaluation of handwritten answer sheets works step by step: scan, match to question, mark against the rubric, explain, and faculty review.",
         "category": "Technology",
         "tags": [
             "AI evaluation",
-            "technical",
-            "NLP",
-            "education assessment software",
-            "university assessment platform"
+            "handwritten answer sheets",
+            "rubric marking",
+            "faculty review",
+            "answer sheet evaluation"
         ],
         "publishedAt": "2026-03-26",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
+        "updatedAt": "2026-12-08",
+        "readTime": "4 min read",
         "author": {
-            "name": "Arjun Mehta",
-            "credentials": "7 years in NLP and educational AI."
+            "name": "BigChalkBox Team",
+            "type": "Organization"
         },
-        "heroAnswer": "<p>AI exam grading is not an opaque black box; it is a highly structured, three-step natural language processing pipeline. First, <a href=\"https://bigchalkbox.com/products/dases\">Answer Sheet Evaluation</a> by BigChalkBox extracts handwriting from scanned PDFs. Second, it maps the extracted text to semantic meaning. Third, it scores that meaning against a faculty-defined rubric. Faculty then review every score on a dashboard before results are finalized.</p>",
+        "heroAnswer": "AI-assisted grading of handwritten answers works in five steps: scan each sheet, read and match the answers to the questions, mark each answer against the rubric one criterion at a time, show the marks and reasons on the scan, and let faculty change any mark. BigChalkBox keeps the first AI mark on record, and faculty keep the final say on every mark.",
         "sections": [
             {
-                "heading": "Demystifying the evaluation black box",
-                "content": "<p>When university administrators first encounter an education assessment software that claims to read descriptive answers, the immediate reaction is skepticism. How can a machine understand the nuance of a 5-page essay or a complex engineering derivation? The answer lies in breaking down the problem.</p>\n<p>In Indian higher education, transparency is critical for both student trust and regulatory audits. An AI cannot simply output a final score of \"8/10\" without explaining its logic. If the system cannot demonstrate exactly which rubric criteria the student met, the platform is useless for academic applications.</p>\n<p>Modern university assessment platforms solve this by separating the optical character recognition (OCR) phase from the semantic evaluation phase, creating a verifiable audit trail at every step.</p>"
+                "heading": "What goes in: scanned answer sheets and a rubric",
+                "content": "<p>The input is a scanned handwritten answer sheet, one PDF per student, uploaded in a batch. Alongside it sits the question paper and the rubric for each question. The rubric matters most: marks can only be as clear as the criteria they are given.</p>"
             },
             {
-                "heading": "The three-step evaluation pipeline",
-                "content": "<p>A robust grading engine processes a raw, scanned PDF through three distinct layers before proposing a score to the faculty member.</p>\n<table>\n<thead>\n<tr>\n<th>Pipeline Stage</th>\n<th>Technical Process</th>\n<th>Output Provided to Faculty</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Extraction (Vision)</td>\n<td>Proprietary OCR tuned for regional handwriting styles</td>\n<td>A digital, searchable transcription of the student's text</td>\n</tr>\n<tr>\n<td>2. Comprehension (NLP)</td>\n<td>Semantic parsing of arguments, ignoring grammatical errors</td>\n<td>Identification of key concepts and logical flows</td>\n</tr>\n<tr>\n<td>3. Scoring (Logic)</td>\n<td>Mapping comprehended text against the strict rubric</td>\n<td>Proposed score breakdown with highlighted text evidence</td>\n</tr>\n</tbody>\n</table>\n<p>Because each step is distinct, faculty can easily identify if an error occurred due to messy handwriting (Step 1) or a poorly defined rubric (Step 3).</p>"
+                "heading": "What are the steps, in order?",
+                "content": "<ol>\n<li><strong>Scan and upload.</strong> One PDF per student, uploaded as a batch.</li>\n<li><strong>Read and match.</strong> The answers are read and matched to the question each one answers.</li>\n<li><strong>Mark against the rubric,</strong> criterion by criterion, not as one overall impression.</li>\n<li><strong>Annotate.</strong> The marks and the reasons for them appear on the scan itself.</li>\n<li><strong>Faculty review.</strong> Faculty can change any mark. The first AI mark stays on record, so the change is visible.</li>\n</ol>"
             },
             {
-                "heading": "A fully worked example: Tracking a sentence to a score",
-                "content": "<p>Consider a biology question worth 2 marks: \"Define Photosynthesis.\" The rubric requires two concepts: \"conversion of light to chemical energy\" (1 mark) and \"using chlorophyll\" (1 mark). A student with poor handwriting scribbles: \"plants use lite to make chem energy with clorofil.\"</p>\n<table>\n<thead>\n<tr>\n<th>Pipeline Step</th>\n<th>System Action</th>\n<th>System Output</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Raw Input</td>\n<td>Scan is uploaded as a 200 DPI JPEG.</td>\n<td>Image of handwritten scribble.</td>\n</tr>\n<tr>\n<td>Extraction</td>\n<td>Vision model corrects skew and identifies characters.</td>\n<td>\"plants use lite to make chem energy with clorofil.\"</td>\n</tr>\n<tr>\n<td>Comprehension</td>\n<td>NLP engine normalizes spelling and maps semantic intent.</td>\n<td>Intent: Light energy -> Chemical energy. Catalyst: Chlorophyll.</td>\n</tr>\n<tr>\n<td>Scoring</td>\n<td>Logic engine compares intent against the 2-point rubric.</td>\n<td>Award 1 mark for energy conversion. Award 1 mark for catalyst.</td>\n</tr>\n<tr>\n<td>Final Proposal</td>\n<td>System flags the response for faculty review.</td>\n<td>Proposes 2/2 marks, linking the specific student words to the rubric.</td>\n</tr>\n</tbody>\n</table>\n<p>The NLP engine's ability to ignore spelling mistakes (\"lite\", \"clorofil\") and focus on semantic meaning is what separates modern AI from outdated keyword-matching tools.</p>"
+                "heading": "Worked example: one answer, marked criterion by criterion",
+                "content": "<p><em>Illustrative, not real data.</em> Question: &quot;Define photosynthesis.&quot; (2 marks). The rubric has two criteria.</p>\n<table>\n<thead>\n<tr>\n<th>Rubric criterion</th>\n<th>Marks</th>\n<th>Found in the student&#39;s answer?</th>\n<th>Awarded</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Light energy is converted to chemical energy</td>\n<td>1</td>\n<td>Yes: &quot;plants use light to make chemical energy&quot;</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Chlorophyll is involved</td>\n<td>1</td>\n<td>No mention</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>2</strong></td>\n<td></td>\n<td><strong>1</strong></td>\n</tr>\n</tbody></table>\n<p>Because the mark is built criterion by criterion, a faculty member can see exactly where the mark was lost. The reason is written beside the answer on the scan. If the faculty member disagrees (perhaps the student wrote &quot;green pigment&quot; and meant chlorophyll), they change the second criterion to 1 mark. The first mark (1/2) stays on record, and the change is logged with its old and new total.</p>"
             },
             {
-                "heading": "The fail-safe: Human-in-the-loop architecture",
-                "content": "<p>Despite advances in natural language processing, AI is not flawless. Highly creative answers, illegible handwriting, or out-of-syllabus responses can confuse the models. This is why autonomous grading is strictly prohibited in serious academic deployments.</p>\n<p>With BigChalkBox, the system is designed with a \"Human-in-the-loop\" (HITL) architecture. If the AI encounters handwriting it cannot parse with 95% confidence, it stops evaluating and flags the answer for manual review. Even when the AI successfully scores a paper, the result is quarantined in a dashboard.</p>\n<p>Faculty must log in, review the AI's logic alongside the original scanned image, and click \"Approve\" or \"Override\". This ensures the technology assists the educator without overriding their authority.</p>"
+                "heading": "What can faculty change, and what is recorded?",
+                "content": "<p>Faculty can change any mark. Alongside the AI&#39;s first mark, BigChalkBox&#39;s audit log records every mark adjustment with the old and new total, as well as edits to papers, questions and rubrics, sheet uploads and deletions, and sign-ins and role changes. Roles (COE, HOD, Faculty) carry set permissions, and students see only their own results.</p>"
             },
             {
-                "heading": "Common mistakes in technical implementations",
-                "content": "<p>When IT departments deploy a new education assessment software, they often overlook the practical realities of the faculty workflow. Avoid these technical pitfalls:</p>\n<ul>\n<li>Deploying global OCR models that fail to read regional handwriting variations and cursive styles prevalent in Indian schools.</li>\n<li>Allowing faculty to write rubrics using highly subjective language (e.g., \"Good answer\"), which the NLP engine cannot quantify.</li>\n<li>Failing to provide a high-resolution scanning environment, resulting in blurry uploads that immediately crash the extraction phase.</li>\n<li>Skipping the integration phase with the university's central ERP, forcing clerks to manually download and upload CSV score files.</li>\n</ul>\n<p>Addressing these technical requirements prior to deployment ensures the pipeline operates at maximum efficiency.</p>"
+                "heading": "What makes the marks reliable?",
+                "content": "<p>The technology is one part. The other parts are people and process:</p>\n<ul>\n<li><strong>A rubric written as checkable criteria.</strong> &quot;Mentions two causes&quot; can be checked; &quot;good answer&quot; cannot.</li>\n<li><strong>A scan that is readable.</strong> If a page is unreadable to a person, treat it as a case for manual marking.</li>\n<li><strong>A faculty review pass</strong> before marks are published.</li>\n<li><strong>A record</strong> of what was changed and by whom.</li>\n</ul>\n<p>This article gives no accuracy or speed figure for BigChalkBox, and you should be cautious of any tool that quotes one without showing how it was measured.</p>"
             },
             {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before transitioning to an AI-driven evaluation pipeline, university IT administrators should verify their infrastructure against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The platform utilizes NLP for semantic meaning, not just keyword matching</td>\n<td></td>\n</tr>\n<tr>\n<td>The system provides a clear audit trail linking proposed scores to the rubric</td>\n<td></td>\n</tr>\n<tr>\n<td>The UI allows faculty to view the original scan side-by-side with the score</td>\n<td></td>\n</tr>\n<tr>\n<td>The platform vendor provides direct API endpoints for ERP integration</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these features ensures that the selected university assessment platform is technically sound and faculty-friendly.</p>"
+                "heading": "Mistakes to avoid",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Vague rubric language (&quot;good answer&quot;)</td>\n<td>Marks cannot be justified</td>\n<td>Write criteria that can be checked</td>\n</tr>\n<tr>\n<td>Treating the AI mark as final</td>\n<td>Errors reach students</td>\n<td>Review before marks are published</td>\n</tr>\n<tr>\n<td>Changing marks with no record</td>\n<td>Changes cannot be explained</td>\n<td>Keep the first mark and log each change</td>\n</tr>\n<tr>\n<td>Poor scans</td>\n<td>Answers cannot be read</td>\n<td>Rescan or mark that page by hand</td>\n</tr>\n<tr>\n<td>One rubric for a whole paper</td>\n<td>Different questions get the wrong criteria</td>\n<td>Write a rubric per question</td>\n</tr>\n</tbody></table>"
             },
             {
-                "heading": "Deploy transparent evaluation technology",
-                "content": "<p>Understanding the technical pipeline behind AI grading demystifies the process and builds trust among faculty. By separating extraction, comprehension, and scoring into distinct, verifiable steps, universities can achieve massive scale without sacrificing transparency.</p>\n<p>To see this three-step NLP pipeline evaluate your own past exam papers in real-time, <a href=\"https://bigchalkbox.com\">request a technical demonstration</a> or explore the architecture of <a href=\"https://bigchalkbox.com/products/dases\">Answer Sheet Evaluation</a> today.</p>"
+                "heading": "After marking: reports",
+                "content": "<p>BigChalkBox provides eight reports, including the student report with the marked sheet, question-wise analysis, class performance, CO and CO-PO mapping, the detailed paper-wise report, the marks sheet and evaluation status. The CO and CO-PO reports are built from the outcomes and matrix your institution supplies. See also <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric is</a> and <a href=\"/blog/automated-exam-evaluation-software-india\">automated exam evaluation software in India</a>.</p>"
             }
         ],
         "faqItems": [
             {
-                "question": "Does BigChalkBox use simple keyword matching to grade exams?",
-                "answer": "No. BigChalkBox uses advanced Natural Language Processing (NLP) to understand the semantic meaning of a student's answer. If a student uses synonyms or explains a concept in their own words, the AI still correctly maps it to the rubric."
+                "question": "Who has the final say on a mark?",
+                "answer": "Faculty. They can change any mark, and the first AI mark stays on record."
             },
             {
-                "question": "What happens if a student's handwriting is completely illegible?",
-                "answer": "If the optical extraction engine drops below a specific confidence threshold, BigChalkBox automatically halts scoring for that specific question and flags it on the dashboard for manual faculty evaluation."
+                "question": "What does the student sheet look like after marking?",
+                "answer": "Marks and the reasons for them are annotated on the scan, and the student report includes the marked sheet."
             },
             {
-                "question": "Can BigChalkBox grade diagrams and flowcharts?",
-                "answer": "Yes. The vision models within Answer Sheet Evaluation are trained to identify standard engineering diagrams, chemical structures, and flowcharts, evaluating them based on the presence of required labels and structural accuracy."
+                "question": "How is the file uploaded?",
+                "answer": "As scanned handwritten sheets, one PDF per student, in a batch."
             },
             {
-                "question": "Does BigChalkBox penalize students for spelling or grammatical errors?",
-                "answer": "Not unless the rubric explicitly demands it. By default, the NLP engine normalizes spelling mistakes so it can evaluate the student's core conceptual knowledge rather than their English proficiency."
+                "question": "Is every change recorded?",
+                "answer": "BigChalkBox's audit log records every mark adjustment with the old and new total."
             },
             {
-                "question": "How do faculty know why the AI gave a specific score?",
-                "answer": "BigChalkBox provides a completely transparent audit trail. When a faculty member clicks on a score, the system highlights the exact text in the student's answer and links it directly to the specific rubric criterion that was satisfied."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/ase-per-question-scoring.png",
-                "alt": "Answer Sheet Evaluation showing AI scoring an individual answer",
-                "caption": "The review dashboard. Faculty can see the original scan, the extracted text, and the rubric logic side-by-side."
+                "question": "Does the system mark against a rubric?",
+                "answer": "Yes, criterion by criterion, using the rubric for each question."
             }
         ]
     },
@@ -665,82 +658,71 @@ export const articles = [
     {
         "slug": "how-to-evaluate-or-question-exams",
         "isHtml": true,
-        "title": "How to Evaluate 'OR' Choice Questions with AI Software",
-        "metaTitle": "Evaluate OR Choice Questions with AI Software | BigChalkBox",
-        "description": "Indian exams use complex OR-choices. Answer Sheet Evaluation automatically detects which question the student attempted and applies the correct rubric.",
+        "title": "How to Evaluate 'OR' Choice Questions in Handwritten Exams",
+        "metaTitle": "How to Evaluate OR Choice Questions in Exams | BigChalkBox",
+        "description": "How to handle OR-choice and 'any N of M' questions when marking handwritten papers: rules to set in advance, a worked example and common mistakes.",
         "category": "Technology",
         "tags": [
-            "exam formats",
-            "OR choices",
-            "Indian universities",
-            "education assessment software",
-            "university assessment platform"
+            "OR choice questions",
+            "exam evaluation",
+            "handwritten exams",
+            "marking scheme",
+            "answer sheet evaluation"
         ],
         "publishedAt": "2026-04-05",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
+        "updatedAt": "2026-12-08",
+        "readTime": "4 min read",
         "author": {
-            "name": "Dr. Priya Venkataraman",
-            "credentials": "12 years in Indian higher education administration."
+            "name": "BigChalkBox Team",
+            "type": "Organization"
         },
-        "heroAnswer": "<p>Indian exam formats frequently feature complex 'attempt Q1 OR Q2' structures that break generic text parsers. An advanced <a href=\"https://bigchalkbox.com/products/dases\">university assessment platform</a> like Answer Sheet Evaluation by BigChalkBox automatically detects which option the student answered based on semantic context, applies the corresponding faculty-defined rubric, and routes the calculated score to the human faculty review panel.</p>",
+        "heroAnswer": "To evaluate OR-choice questions fairly, set the counting rule before marking (what counts when a student answers both options, or more than \"any N\"), read each answer against the question it actually answers, and apply the same rule to every student. BigChalkBox's evaluation handles OR-choice questions, and faculty keep the final say on every mark.",
         "sections": [
             {
-                "heading": "The structural complexity of Indian exams",
-                "content": "<p>When western developers build education assessment software, they assume a linear, predictable test structure. Student writes Answer 1 below Question 1, Answer 2 below Question 2, and so on. In Indian higher education, this assumption is completely false.</p>\n<p>Indian university examinations are built around choice. A standard engineering paper might require students to \"Attempt any 5 out of 8 questions in Part A\" and \"Answer Q9(a) OR Q9(b) in Part B.\" Students write these answers in a blank 30-page booklet, in whatever order they please, often forgetting to write the question number.</p>\n<p>Manual evaluators spend a significant portion of their time simply hunting through booklets to figure out which question the student actually attempted before they can even begin grading. An automated solution must perform this mapping intelligently.</p>"
+                "heading": "What kinds of choice appear in exam papers?",
+                "content": "<p>A paper can give the student a choice. Three patterns to plan for:</p>\n<table>\n<thead>\n<tr>\n<th>Pattern</th>\n<th>Example</th>\n<th>What the evaluator must decide</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Direct OR</td>\n<td>&quot;Answer Q9(a) OR Q9(b)&quot;</td>\n<td>Which option was attempted</td>\n</tr>\n<tr>\n<td>Any N of M</td>\n<td>&quot;Attempt any 5 of 8 in Part A&quot;</td>\n<td>Which answers count</td>\n</tr>\n<tr>\n<td>Optional extra</td>\n<td>Student writes more answers than asked</td>\n<td>Whether extra answers are marked</td>\n</tr>\n</tbody></table>\n<p>Students write in a blank booklet in any order, and sometimes forget the question number. Before marking, someone has to work out which question each answer belongs to.</p>"
             },
             {
-                "heading": "Semantic mapping over rigid templates",
-                "content": "<p>To solve the \"OR\" choice problem, a grading platform must abandon rigid zone-based scanning and instead use semantic intent mapping.</p>\n<table>\n<thead>\n<tr>\n<th>Choice Structure</th>\n<th>Traditional Scanning Approach</th>\n<th>BigChalkBox Semantic Approach</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Direct OR (Q1a vs Q1b)</td>\n<td>Fails if student writes in the wrong physical box on the page.</td>\n<td>Reads the text and maps it to the closest matching rubric.</td>\n</tr>\n<tr>\n<td>\"Best of\" (Any 5 of 8)</td>\n<td>Cannot tally subsets.</td>\n<td>Evaluates all attempted answers, automatically applies top 5 to total.</td>\n</tr>\n<tr>\n<td>Missing Question Numbers</td>\n<td>Assigns a \"0\" for the unmapped zone.</td>\n<td>Deduces the intended question based on the student's written concepts.</td>\n</tr>\n<tr>\n<td>Attempting Both Choices</td>\n<td>System crashes or adds both scores illegally.</td>\n<td>Scores both, flags the policy conflict for the human evaluator to resolve.</td>\n</tr>\n</tbody>\n</table>\n<p>By mapping answers based on what the student wrote rather than where they wrote it, the system accommodates the chaotic reality of handwritten examinations.</p>"
+                "heading": "Which rules should be decided before marking starts?",
+                "content": "<p>Write these down in the marking scheme and in the exam instructions, so every evaluator applies the same rule:</p>\n<ol>\n<li><strong>Both options of an OR attempted:</strong> mark both and count the higher, mark only the first, or refer to the examiner?</li>\n<li><strong>More than N answers in &quot;any N of M&quot;:</strong> count the first N, count the best N, or ignore the extras?</li>\n<li><strong>Missing question number:</strong> is the answer matched by content, or marked zero?</li>\n<li><strong>Unreadable or ambiguous page:</strong> who decides, and how is it recorded?</li>\n</ol>\n<p>This article does not say which rule is right. It is a policy for each institution to set, and it must be the same for every student in the cohort.</p>"
             },
             {
-                "heading": "A fully worked example: Handling a 'Best 5' scenario",
-                "content": "<p>Consider a chaotic submission where a student is asked to \"Attempt any 3 out of 5 short notes.\" The student actually writes 4 short notes, hoping the examiner will only count the highest scores.</p>\n<table>\n<thead>\n<tr>\n<th>Mapping Phase</th>\n<th>System Action</th>\n<th>Faculty Visibility</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Ingestion</td>\n<td>System identifies 4 distinct blocks of text on the page.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>2. Semantic Matching</td>\n<td>System maps Block 1 to Q2, Block 2 to Q3, Block 3 to Q4, and Block 4 to Q5.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>3. Evaluation</td>\n<td>Scores are calculated: Q2(2/5), Q3(4/5), Q4(3/5), Q5(5/5).</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>4. Logic Application</td>\n<td>System drops Q2 (the lowest score) based on the \"Best 3\" rule.</td>\n<td>Faculty sees Q3, Q4, Q5 highlighted as \"Counted\". Q2 is marked \"Struck out\".</td>\n</tr>\n<tr>\n<td>5. Final Review</td>\n<td>System calculates total: 12/15.</td>\n<td>Faculty reviews the logic, clicks \"Approve\", and finalizes the score.</td>\n</tr>\n</tbody>\n</table>\n<p>This automated logic application eliminates the manual arithmetic errors that trigger thousands of student re-evaluation requests every semester.</p>"
+                "heading": "Worked example: \"Attempt any 3 of 5\"",
+                "content": "<p><em>Illustrative, not real data.</em> A student writes four short notes in answer to &quot;Attempt any 3 of 5 short notes&quot; (5 marks each). The scheme says: count the best three.</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Marks scored (of 5)</th>\n<th>Counted?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Q2</td>\n<td>2</td>\n<td>No (lowest)</td>\n</tr>\n<tr>\n<td>Q3</td>\n<td>4</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Q4</td>\n<td>3</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Q5</td>\n<td>5</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td><strong>Total counted</strong></td>\n<td><strong>12 of 15</strong></td>\n<td></td>\n</tr>\n</tbody></table>\n<p>If the scheme had said &quot;count the first three answered&quot;, the result would be Q2 + Q3 + Q4 = 2 + 4 + 3 = 9 of 15. Same booklet, different rule, different result, which is why the rule must be fixed before marking begins.</p>"
             },
             {
-                "heading": "Retaining institutional policy control",
-                "content": "<p>While the AI can mathematically calculate the \"Best of\" scores, different universities have different disciplinary policies regarding over-attempting questions. Some institutions penalize the student, while others generously award the highest marks.</p>\n<p>BigChalkBox is designed to act as an enforcer of your specific institutional policy, not a replacement for it. If a student blatantly violates a structural rule (e.g., answering both Q1a AND Q1b when explicitly told to choose one), the AI evaluates both but quarantines the paper.</p>\n<p>When the authorized faculty member logs into the review dashboard, the system displays a glaring \"Policy Conflict\" warning. The human evaluator then decides whether to strike out the second answer or apply a penalty, ensuring the AI never makes an unauthorized disciplinary decision.</p>"
+                "heading": "Why is OR-parity part of moderation?",
+                "content": "<p>For an OR pair to be fair, both options should test the same CO at the same level for the same marks. If one option is easier, students who pick it gain. Check this when the paper is moderated; see the <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a>.</p>"
             },
             {
-                "heading": "Common mistakes when automating complex exams",
-                "content": "<p>When controllers of examinations attempt to digitize their workflows, they often purchase generic scanning tools that create more problems than they solve. Avoid these implementation errors:</p>\n<ul>\n<li>Forcing students to write their answers in tiny, predefined boxes on the page, which causes immense anxiety during high-stakes exams.</li>\n<li>Failing to configure the \"Best of\" rules in the software prior to evaluation, forcing clerks to manually recalculate totals later.</li>\n<li>Ignoring the AI's flagged policy conflicts, resulting in students receiving illegal extra marks for answering both \"OR\" options.</li>\n<li>Purchasing tools that require manual question-number tagging by the examiner, which defeats the purpose of automation.</li>\n</ul>\n<p>A true education assessment software handles the structural mapping invisibly, presenting the faculty with a clean, organized review interface.</p>"
+                "heading": "How does BigChalkBox fit in?",
+                "content": "<p>BigChalkBox&#39;s evaluation handles OR-choice questions. Scanned handwritten sheets (one PDF per student) are read and matched to the question, marked against the rubric criterion by criterion, and the marks and reasons are annotated on the scan. Faculty can change any mark, and the first AI mark stays on record. This article does not describe how any particular counting rule is applied; set the rule in your marking scheme and review the result. See <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>"
             },
             {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before a university shifts its complex, choice-heavy exams to a digital platform, they should verify their setup against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The software maps answers based on semantic content, not just page location</td>\n<td></td>\n</tr>\n<tr>\n<td>The platform automatically applies \"Best of\" calculation logic to the final tally</td>\n<td></td>\n</tr>\n<tr>\n<td>The system explicitly flags \"over-attempted\" policy violations for human review</td>\n<td></td>\n</tr>\n<tr>\n<td>The university's specific marking rules have been pre-configured in the platform</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these structural capabilities ensures the platform can handle the reality of the university's examination formats without manual intervention.</p>"
-            },
-            {
-                "heading": "Tame the chaos of subjective examinations",
-                "content": "<p>Indian universities do not need to abandon their rigorous, choice-based examination formats just to achieve digital efficiency. By leveraging semantic mapping, institutions can automate the tedious arithmetic of \"OR\" choices and \"Best of\" rules while keeping human educators firmly in control of the final academic judgment.</p>\n<p>To see how semantic mapping handles your most complex examination formats in real-time, <a href=\"https://bigchalkbox.com\">schedule a strategic consultation</a> or explore the structural logic capabilities of <a href=\"https://bigchalkbox.com/products/dases\">Answer Sheet Evaluation</a> today.</p>"
+                "heading": "Mistakes to avoid",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Counting rule not written down</td>\n<td>Evaluators apply different rules</td>\n<td>Write the rule in the scheme</td>\n</tr>\n<tr>\n<td>Marking only the first option attempted when the scheme says best</td>\n<td>Students lose marks</td>\n<td>Follow the written rule</td>\n</tr>\n<tr>\n<td>Changing the rule after marking starts</td>\n<td>Results are not comparable</td>\n<td>Fix the rule before the first sheet</td>\n</tr>\n<tr>\n<td>Unequal OR options</td>\n<td>Choice affects the mark</td>\n<td>Check parity at moderation</td>\n</tr>\n<tr>\n<td>No record of struck-out answers</td>\n<td>The total cannot be explained</td>\n<td>Record which answers counted</td>\n</tr>\n</tbody></table>"
             }
         ],
         "faqItems": [
             {
-                "question": "What happens if a student attempts both options in an OR question?",
-                "answer": "If a student attempts both Q1 and Q2 in an 'OR' scenario, Answer Sheet Evaluation evaluates both but immediately flags the structural conflict in the faculty review panel. The human faculty member then decides which score to accept based on the university's disciplinary policy."
+                "question": "What if a student answers both options of an OR?",
+                "answer": "Follow the rule in your marking scheme (for example, count the higher mark). This article does not prescribe one."
             },
             {
-                "question": "Can the software handle 'Attempt any 5 out of 8' formats?",
-                "answer": "Yes. BigChalkBox natively understands subset rules. It evaluates all the answers the student provides, automatically identifies the highest-scoring answers, and applies only those to the final total, crossing out the lower scores just like a human evaluator would."
+                "question": "What if a student writes more than the paper asks for?",
+                "answer": "Decide beforehand whether the extra answers are ignored or the best are counted, and apply it to every student."
             },
             {
-                "question": "What if a student forgets to write the question number?",
-                "answer": "Unlike rigid zone-based scanners, BigChalkBox uses semantic intent mapping. It reads the handwritten text, understands the concepts being discussed, and automatically maps the answer to the correct question in the syllabus."
+                "question": "What if a student forgets the question number?",
+                "answer": "Your scheme should say how to handle it. Faculty can change any mark before marks are final."
             },
             {
-                "question": "Do students need to write their answers in specific boxes?",
-                "answer": "No. Students can write freely in a standard blank university booklet. The AI's extraction models are designed to identify distinct blocks of text and map them logically, regardless of where they appear on the page."
+                "question": "Does BigChalkBox handle OR-choice questions?",
+                "answer": "Yes. Evaluation handles OR-choice questions, and faculty can change any mark."
             },
             {
-                "question": "Does BigChalkBox prevent totaling errors on the front page?",
-                "answer": "Yes. Because the system automatically tracks 'OR' choices and 'Best of' subsets, it completely eliminates the manual arithmetic required by clerks on the front page of the booklet, drastically reducing student re-evaluation requests."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/ase-faculty-review-panel.png",
-                "alt": "Answer Sheet Evaluation review panel handling an OR question",
-                "caption": "The review panel explicitly flags 'OR' conflicts. Faculty review the AI-generated scores and resolve the conflict with one click before results are published."
+                "question": "Who has the final say on a mark?",
+                "answer": "Faculty. The first AI mark stays on record."
             }
         ]
     },
