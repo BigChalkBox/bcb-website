@@ -23,6 +23,10 @@ export const articles = [
         "heroAnswer": "To grade handwritten exams faster without losing fairness, scan each sheet, write the rubric as markable criteria, mark each answer against it criterion by criterion, and have faculty review the marks. In BigChalkBox, faculty keep the final say on every mark.",
         "sections": [
             {
+                "heading": "",
+                "content": "<p>For universities with large cohorts and many affiliated colleges, faster grading cannot come at the cost of fairness. Grading handwritten papers is slow because each script is read in full, often by several evaluators with slightly different standards. The four steps below shorten the work without removing the human decision.</p>"
+            },
+            {
                 "heading": "What makes handwritten grading slow and uneven?",
                 "content": "<table>\n<thead>\n<tr>\n<th>Component</th>\n<th>What it involves</th>\n<th>What helps</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Digitisation</td>\n<td>Moving and sorting paper bundles</td>\n<td>Scanned sheets, one file per student</td>\n</tr>\n<tr>\n<td>Rubric</td>\n<td>Deciding what each mark is for</td>\n<td>Criteria written down before marking</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Reading every answer from scratch</td>\n<td>AI marking each answer against the rubric</td>\n</tr>\n<tr>\n<td>Review</td>\n<td>Checking and adjusting</td>\n<td>Faculty review of marks and reasons</td>\n</tr>\n<tr>\n<td>Tracking</td>\n<td>Knowing what is done</td>\n<td>A record of every mark change</td>\n</tr>\n</tbody></table>\n<p>Giving every evaluator the same criteria is what makes marks consistent from script to script.</p>"
             },
@@ -184,6 +188,10 @@ export const articles = [
         },
         "heroAnswer": "If you are looking for a Gradescope alternative for Indian university exams, check how a tool handles handwritten booklets, OR-choice questions, rubric-based marking, faculty control and reports. BigChalkBox's evaluation reads scanned handwritten sheets, handles OR-choice questions, marks against the rubric criterion by criterion, and lets faculty change any mark.",
         "sections": [
+            {
+                "heading": "",
+                "content": "<p>Indian university exams use handwritten booklets and OR-choice questions. <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a> is built for this: scanned handwritten sheets are read, matched to each question and marked against the rubric, criterion by criterion; OR-choice questions are handled; and faculty can change any mark.</p>"
+            },
             {
                 "heading": "How should you start the comparison?",
                 "content": "<p>Universities comparing grading platforms should start from how their own exams are structured, not from feature lists. Many Indian university papers use nested &quot;OR&quot; choices within sections (for example, &quot;Attempt Q1 OR Q2&quot;, where Q1 has sub-parts a, b and c). A tool that needs answers in fixed boxes or a fixed order will struggle when a student answers out of order or attempts extra questions. Test any tool with real booklets.</p>"
@@ -501,6 +509,10 @@ export const articles = [
         },
         "heroAnswer": "Automated exam evaluation software for Indian universities should read scanned handwritten sheets, match each answer to its question, mark it against the rubric criterion by criterion, handle OR-choice questions, and leave faculty the final say. BigChalkBox's evaluation works this way.",
         "sections": [
+            {
+                "heading": "",
+                "content": "<p>An automated evaluation tool built for Indian exams, such as <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>, reads scanned handwritten sheets, matches each answer to its question and marks it against the rubric, criterion by criterion. The same rubric is applied to every script, and faculty can change any mark; the first AI mark stays on record.</p>"
+            },
             {
                 "heading": "Why is volume the problem in Indian exams?",
                 "content": "<p>A single core subject might involve 5,000 students writing 20-page descriptive answer booklets. Tools built for short assignments or typed submissions are not always set up for long handwritten booklets or for &quot;OR&quot; formats such as &quot;Attempt any 5 out of 8&quot;, which are common in Indian papers. Automating parts of evaluation can help an exam branch keep to its results calendar.</p>"
@@ -1061,6 +1073,10 @@ export const articles = [
         },
         "heroAnswer": "An accurate answer key states the expected response, how marks are split across parts, which alternative answers are acceptable, and which misconceptions earn nothing. Written before marking begins, it lets two evaluators award nearly the same marks to the same answer.",
         "sections": [
+            {
+                "heading": "",
+                "content": "<p>For Indian universities with large cohorts, <a href=\"/products/dases\">handwritten answer evaluation</a> depends on an accurate, structured answer key. In BigChalkBox, each answer is marked against the rubric, criterion by criterion, and faculty can change any mark.</p>"
+            },
             {
                 "heading": "Why does the answer key matter?",
                 "content": "<p>An answer key should explain how marks are awarded, not just what the right answer is. For descriptive questions, a good key acts like a rubric. A written key also gives a record of how marks were meant to be awarded, which helps when a mark is questioned later.</p>"

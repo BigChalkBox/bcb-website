@@ -68,7 +68,7 @@ export default async function BlogArticlePage({ params }) {
                   name: article.title,
                   description: article.description,
                   totalTime: article.readTime ? `PT${parseInt(article.readTime)}M` : undefined,
-                  step: article.sections.map((section, index) => ({
+                  step: article.sections.filter((section) => section.heading).map((section, index) => ({
                       '@type': 'HowToStep',
                       position: index + 1,
                       name: section.heading,
