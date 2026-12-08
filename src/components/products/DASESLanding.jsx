@@ -405,6 +405,9 @@ export default function DASESLanding() {
                             <p className="lp-faq-subtitle" style={{ textAlign: 'center', marginTop: '1.5rem' }}>
                                 Reports include CO and CO-PO mapping built from your own outcomes and matrix. See a <Link href="/blog/co-po-attainment-calculation">worked example of CO-PO attainment calculation</Link>.
                             </p>
+                            <p className="lp-faq-subtitle" style={{ textAlign: 'center', marginTop: '0.75rem' }}>
+                                New to rubric-based marking? Read <Link href="/blog/what-is-a-rubric-in-ai">what a rubric in AI is</Link>, <Link href="/blog/how-does-ai-exam-grading-work">how AI exam grading works, step by step</Link>, and <Link href="/blog/how-to-evaluate-or-question-exams">how to evaluate OR choice questions</Link>.
+                            </p>
                         </FadeIn>
                     </section >
 
