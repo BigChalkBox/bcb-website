@@ -58,5 +58,4 @@
 - https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams — How to Evaluate 'OR' Choice Questions with AI Software
 - https://bigchalkbox.com/blog/how-to-manage-answer-sheet-evaluation — How to Manage Answer Sheet Evaluation at Scale
 - https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically — How to Generate University Question Papers Automatically
-- https://bigchalkbox.com/blog/how-to-create-personalized-student-revision-plans — How to Create Personalized Student Revision Plans at Scale
 - https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy — How to Map Exam Questions to Bloom's Taxonomy for NAAC
