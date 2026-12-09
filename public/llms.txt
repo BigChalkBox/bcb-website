@@ -1,38 +1,24 @@
-# BigChalkBox — AI Examination Suite for Indian Universities
+# BigChalkBox — Examination Suite for Universities and Colleges
 
-> BigChalkBox is an AI-powered platform built by BCBX Innovations Private Limited that automates the entire examination lifecycle for Indian universities and colleges: handwritten answer sheet evaluation, question paper moderation, AI question paper generation, and detailed student feedback.
+> BigChalkBox, built by BCBX Innovations Pvt. Ltd., is an examination suite for universities and colleges in four parts: Question Bank, question paper generation, evaluation of scanned handwritten answer sheets, and reports. Faculty keep the final say on every mark.
 
 ## Key Facts
 
-- Product Suite: BigChalkBox Academic Suite (Answer Sheet Evaluation, QP Moderation, QP Generation)
-- Company: BCBX Innovations Private Limited
+- Company: BCBX Innovations Pvt. Ltd.
 - Website: https://bigchalkbox.com
-- Category: Educational Technology / AI Examination Automation
 - Country: India
-- Founded: 2024
 
 ## Core Capabilities
 
-- Answer Sheet Evaluation: Reads and evaluates handwritten student answers with 98% rubric accuracy
-- Answer Sheet Evaluation: Processes up to 500 answer sheets in parallel — each in approximately 15 seconds
-- QP Moderation: 10-point AI audit of question papers (Bloom's, ambiguity, out-of-syllabus, OR parity)
-- QP Generation: Syllabus-aware, anti-repeat, Bloom's-balanced question paper generation in seconds
-- AI-generated rubrics from model answers
-- QuickPass™ paper quality analysis before exams
-- Downloadable branded PDF reports for students
-- Syllabus coverage tracking linked to course outcomes
-- Student portal for viewing evaluation reports
-
-## Who Uses BigChalkBox
-
-- Faculty and Teachers: Create papers, define rubrics, review AI grades
-- Students: View detailed evaluation reports and provide feedback
-- Department Heads and Administrators: Track activity and analytics
-- IQAC and NAAC Committees: Compliance reporting and Bloom's taxonomy documentation
+- Question Bank: Builds a question bank from course material (PDF, Word, PowerPoint, text, images or scans), reads syllabus units and outcomes, shows the Bloom's level and difficulty of each question, catches duplicates, and lets faculty review and approve each question.
+- Question paper generation: Generates a paper from the syllabus and a blueprint (easy/medium/hard split, Bloom's levels, share per unit), with a per-question table, Set A and Set B, ten question formats, and a printable paper showing marks and the mapped course outcome.
+- Evaluation: Reads scanned handwritten answer sheets (one PDF per student, uploaded in a batch), matches each answer to its question, and marks it against the rubric, criterion by criterion. Marks and reasons are annotated on the scan. Faculty can change any mark, and the first AI mark stays on record. OR-choice questions are handled.
+- Reports: Eight reports, including a student report with the marked sheet, question-wise analysis, class performance, and CO and CO-PO mapping built from the outcomes and matrix the institution supplies.
+- Security: An audit log of sign-ins, edits, sheet uploads and deletions, and every mark change with the old and new total; roles for COE, HOD and Faculty; students see only their own results.
 
 ## Contact
 
-- Email: admin.dasesai@gmail.com
+- Email: admin@bigchalkbox.com
 - Phone: +91 7529836117
 - Website: https://bigchalkbox.com
 - YouTube: https://youtube.com/@bigchalkbox_ai
@@ -44,18 +30,22 @@
 - Pricing: https://bigchalkbox.com/pricing
 - About: https://bigchalkbox.com/about
 
-## Blog Corpus (20 articles — https://bigchalkbox.com/blog)
+## Blog
 
-- https://bigchalkbox.com/blog/ai-grading-handwritten-exams — How to Grade Handwritten Exams Faster (AI Benchmark)
-- https://bigchalkbox.com/blog/what-is-a-rubric-in-ai — What is a Rubric in AI? Meaning & How It Works
-- https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading — AI Grading vs Manual Grading: A Real Benchmark
-- https://bigchalkbox.com/blog/gradescope-alternative-india — Best Gradescope Alternative in India for Universities
+- https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading — AI Grading vs Manual Grading: What Changes for Faculty
 - https://bigchalkbox.com/blog/lms-vs-ai-grading-software — LMS vs AI Grading Software: 4 Missing Features
-- https://bigchalkbox.com/blog/exam-checking-software-for-universities — Exam Checking Software for Universities (2026 Guide)
-- https://bigchalkbox.com/blog/how-does-ai-exam-grading-work — How Does AI Exam Grading Work? A Technical Breakdown
-- https://bigchalkbox.com/blog/automated-exam-evaluation-software-india — Automated Exam Evaluation Software for Indian Colleges
-- https://bigchalkbox.com/blog/best-exam-grading-software-india-2026 — Best Exam Grading Software in India (2026 Comparison)
-- https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams — How to Evaluate 'OR' Choice Questions with AI Software
+- https://bigchalkbox.com/blog/exam-checking-software-for-universities — Exam Checking Software for Universities: What to Look For
+- https://bigchalkbox.com/blog/best-exam-grading-software-india-2026 — Exam Grading Software in India: A 2026 Buyer's Checklist
 - https://bigchalkbox.com/blog/how-to-manage-answer-sheet-evaluation — How to Manage Answer Sheet Evaluation at Scale
-- https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically — How to Generate University Question Papers Automatically
-- https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy — How to Map Exam Questions to Bloom's Taxonomy for NAAC
+- https://bigchalkbox.com/blog/how-to-build-better-test-papers-for-fair-student-assessment — How to Build Better Test Papers for Fair Student Assessment
+- https://bigchalkbox.com/blog/ai-grading-handwritten-exams — How to Grade Handwritten Exams Faster Without Losing Fairness
+- https://bigchalkbox.com/blog/gradescope-alternative-india — Gradescope Alternative for Indian Universities: What to Check
+- https://bigchalkbox.com/blog/how-does-ai-exam-grading-work — How Does AI Exam Grading Work? The Steps From Scan to Final Mark
+- https://bigchalkbox.com/blog/automated-exam-evaluation-software-india — Automated Exam Evaluation Software in India: What to Look For
+- https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams — How to Evaluate 'OR' Choice Questions in Handwritten Exams
+- https://bigchalkbox.com/blog/how-to-create-accurate-answer-key-university-exams — How to Create an Accurate Answer Key for University Exams
+- https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically — How to Generate University Question Papers From a Syllabus
+- https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy — How to Map Exam Questions to Bloom's Taxonomy
+- https://bigchalkbox.com/blog/co-po-attainment-calculation — CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example
+- https://bigchalkbox.com/blog/question-paper-moderation-checklist — Question Paper Moderation Checklist: What to Check Before You Approve a Paper
+- https://bigchalkbox.com/blog/what-is-a-rubric-in-ai — What is a Rubric in AI? Meaning & How It Works
