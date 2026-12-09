@@ -94,7 +94,7 @@ export default function AboutPage() {
           <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '2rem' }}>
             <img
               src="/badges/nvidia-inception-program-badge.svg"
-              alt="NVIDIA Inception Program member"
+              alt="NVIDIA Inception program member"
               width="185"
               height="80"
               loading="lazy"

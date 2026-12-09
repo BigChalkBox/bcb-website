@@ -73,7 +73,7 @@ export default function SiteFooter() {
                         <img
                             className="ft-inception-badge"
                             src="/badges/nvidia-inception-program-badge.svg"
-                            alt="NVIDIA Inception Program member"
+                            alt="NVIDIA Inception program member"
                             width="139"
                             height="60"
                             loading="lazy"
