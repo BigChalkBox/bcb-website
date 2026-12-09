@@ -105,9 +105,11 @@ export default function BlogArticle({ article, allArticles }) {
                             {article.sections.map((section, idx) => (
                                 <Reveal key={idx}>
                                     <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-                                        <h2 style={{ fontFamily: 'var(--font-sans)', fontSize: '2rem', fontWeight: 700, letterSpacing: '-0.02em', margin: 0 }}>
-                                            {section.heading}
-                                        </h2>
+                                        {section.heading && (
+                                            <h2 style={{ fontFamily: 'var(--font-sans)', fontSize: '2rem', fontWeight: 700, letterSpacing: '-0.02em', margin: 0 }}>
+                                                {section.heading}
+                                            </h2>
+                                        )}
                                         {article.isHtml ? (
                                             <div 
                                                 className="blog-html-content"
