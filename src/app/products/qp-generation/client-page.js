@@ -191,6 +191,9 @@ export default function QPGenerationPage() {
               </div>
             </Reveal>
           ))}
+          <p style={{ marginTop: '1.5rem', color: 'var(--color-ink-soft)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 500 }}>
+            Planning a paper by hand first? See <Link href="/blog/how-to-generate-university-question-papers-automatically" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>how to generate a university question paper from a syllabus</Link> and how to <Link href="/blog/how-to-map-exam-questions-to-blooms-taxonomy" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>map exam questions to Bloom&apos;s Taxonomy</Link>.
+          </p>
         </div>
       </section>
 

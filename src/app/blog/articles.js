@@ -512,7 +512,7 @@ export const articles = [
             },
             {
                 "heading": "What should an evaluation tool do?",
-                "content": "<table>\n<thead>\n<tr>\n<th>Requirement</th>\n<th>What to look for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>OR-choice questions</td>\n<td>Evaluation handles OR-choice questions; set your counting rule in the marking scheme</td>\n</tr>\n<tr>\n<td>Reading answers</td>\n<td>Answers are read and matched to the question they answer</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Marked against the rubric, criterion by criterion</td>\n</tr>\n<tr>\n<td>Progress</td>\n<td>The evaluation status report shows progress</td>\n</tr>\n<tr>\n<td>Totals</td>\n<td>Marks are added up criterion by criterion, and each mark change is logged with the old and new total</td>\n</tr>\n</tbody></table>\n<p>This leaves more faculty time for academic review.</p>"
+                "content": "<table>\n<thead>\n<tr>\n<th>Requirement</th>\n<th>What to look for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>OR-choice questions</td>\n<td>Evaluation handles OR-choice questions; set your counting rule in the marking scheme</td>\n</tr>\n<tr>\n<td>Reading answers</td>\n<td>Answers are read and matched to the question they answer</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Marked against the rubric, criterion by criterion</td>\n</tr>\n<tr>\n<td>Progress</td>\n<td>The evaluation status report shows progress</td>\n</tr>\n<tr>\n<td>Totals</td>\n<td>Marks are added up criterion by criterion, and each mark change is logged with the old and new total</td>\n</tr>\n</tbody></table>\n<p>This leaves more faculty time for academic review.</p>\n<p>Choice questions need agreed rules before marking starts. See <a href=\"https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams\">how to evaluate OR choice questions in handwritten exams</a>.</p>"
             },
             {
                 "heading": "Worked example: the steps for one course",
@@ -520,7 +520,7 @@ export const articles = [
             },
             {
                 "heading": "Why faculty keep the final say",
-                "content": "<p>In BigChalkBox, each answer is marked against the rubric, criterion by criterion. Faculty see the marks and reasons annotated on the original scan and can change any mark. The first AI mark stays on record, and the audit log records every change with the old and new total. Faculty keep the final say on every mark.</p>"
+                "content": "<p>In BigChalkBox, each answer is marked against the rubric, criterion by criterion. Faculty see the marks and reasons annotated on the original scan and can change any mark. The first AI mark stays on record, and the audit log records every change with the old and new total. Faculty keep the final say on every mark.</p>\n<p>To see where faculty review fits in the marking sequence, read <a href=\"https://bigchalkbox.com/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>"
             },
             {
                 "heading": "Mistakes to avoid",
@@ -868,88 +868,6 @@ export const articles = [
         ]
     },
     {
-        "slug": "how-to-create-personalized-student-revision-plans",
-        "isHtml": true,
-        "title": "How to Create Personalized Student Revision Plans at Scale",
-        "metaTitle": "Personalized Student Revision Plans at Scale | BigChalkBox",
-        "description": "Stop using one-size-fits-all study guides. Exam Prep by BigChalkBox generates bespoke revision plans using data from Answer Sheet Evaluation.",
-        "category": "Technology",
-        "tags": [
-            "student revision",
-            "personalized learning",
-            "Exam Prep",
-            "education assessment software",
-            "university assessment platform"
-        ],
-        "publishedAt": "2026-04-20",
-        "updatedAt": "2026-08-04",
-        "readTime": "8 min read",
-        "author": {
-            "name": "Dr. Priya Venkataraman",
-            "credentials": "12 years in Indian higher education administration."
-        },
-        "heroAnswer": "<p>Generic study guides waste student time by forcing them to review material they already know. To create personalized student revision plans at scale, institutions use an <a href=\"https://bigchalkbox.com/products/exam-prep\">education assessment software</a> like Exam Prep by BigChalkBox. It analyzes past exam grading data to identify specific cognitive weak points, automatically generating a customized study schedule and linking targeted textbook chapters for every individual student, which faculty can review and distribute.</p>",
-        "sections": [
-            {
-                "heading": "The failure of generic study guides",
-                "content": "<p>In Indian universities, faculty often distribute a single, generalized study guide to a class of 500 students before final exams. This one-size-fits-all approach is deeply inefficient.</p>\n<p>A top-performing student might waste hours re-reading basic definitions they already mastered, while a struggling student might completely miss that their core weakness is in higher-order application questions. Faculty simply lack the time to manually analyze 500 individual exam histories and write 500 bespoke study plans.</p>\n<p>By deploying a centralized university assessment platform, institutions can automatically map historical student performance data directly to targeted revision materials, bridging the gap between assessment and actual learning.</p>"
-            },
-            {
-                "heading": "Data-driven revision strategies",
-                "content": "<p>Automated platforms transform static past performance into actionable future study plans.</p>\n<table>\n<thead>\n<tr>\n<th>Revision Strategy</th>\n<th>Traditional Method</th>\n<th>BigChalkBox Automated Strategy</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Topic Targeting</td>\n<td>\"Study Chapters 1-5.\"</td>\n<td>\"Review Chapter 3, specifically Section 3.2 on Thermodynamics.\"</td>\n</tr>\n<tr>\n<td>Cognitive Focus</td>\n<td>Generic textbook reading.</td>\n<td>Targets specific Bloom's levels (e.g., \"Practice Application questions\").</td>\n</tr>\n<tr>\n<td>Time Management</td>\n<td>Student guesses what to prioritize.</td>\n<td>AI weights study time based on the severity of the knowledge gap.</td>\n</tr>\n<tr>\n<td>Material Linking</td>\n<td>Student searches the library.</td>\n<td>Direct links to specific textbook PDFs and recorded lectures.</td>\n</tr>\n</tbody>\n</table>\n<p>This precision ensures that every minute a student spends studying is optimized to improve their specific weaknesses.</p>"
-            },
-            {
-                "heading": "A fully worked example: Generating a math revision plan",
-                "content": "<p>Consider a student who just scored 65% on their mid-semester Calculus exam. The system needs to prepare them for the finals.</p>\n<table>\n<thead>\n<tr>\n<th>Generation Step</th>\n<th>System Action</th>\n<th>Faculty/Student Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Data Ingestion</td>\n<td>System pulls rubric data from the Answer Sheet Evaluation module.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>2. Gap Analysis</td>\n<td>AI identifies the student lost 15 marks specifically on Integration.</td>\n<td>Faculty reviews the aggregated class analytics.</td>\n</tr>\n<tr>\n<td>3. Material Matching</td>\n<td>System links to Chapter 5 of the Calculus textbook.</td>\n<td>N/A (Background process).</td>\n</tr>\n<tr>\n<td>4. Plan Generation</td>\n<td>System generates a 2-week personalized study schedule PDF.</td>\n<td>Faculty clicks \"Approve and Distribute\" for the cohort.</td>\n</tr>\n<tr>\n<td>5. Student Action</td>\n<td>System emails the secure PDF to the student.</td>\n<td>Student logs in and follows the targeted daily schedule.</td>\n</tr>\n</tbody>\n</table>\n<p>This immediate, targeted feedback loop empowers the student to course-correct long before the final examinations begin.</p>"
-            },
-            {
-                "heading": "AI as the analyst, human as the mentor",
-                "content": "<p>While AI is incredibly efficient at finding patterns in grading data, it lacks empathy. Delivering a cold, automated report that highlights a student's failures can be demotivating if not handled correctly.</p>\n<p>BigChalkBox enforces a \"Human-in-the-loop\" distribution model. The AI acts as a data analyst, surfacing the weak points and structuring the raw study plan.</p>\n<p>The human educator acts as the mentor. They review the generated plans for struggling students, add encouraging personal notes, or manually adjust the study load if they know the student is facing external pressures. The AI provides the insight; the human provides the guidance.</p>"
-            },
-            {
-                "heading": "Common mistakes when automating student revision",
-                "content": "<p>When institutions attempt to personalize learning, they often implement poorly integrated tools. Avoid these critical mistakes:</p>\n<ul>\n<li>Using standalone study apps that do not integrate directly with the university's official grading data, resulting in inaccurate study recommendations.</li>\n<li>Failing to map the assessment questions to a detailed syllabus taxonomy, making it impossible for the AI to pinpoint specific topic weaknesses.</li>\n<li>Overwhelming students with an impossibly dense, 50-page automated study guide instead of a focused, realistic schedule.</li>\n<li>Deploying software that bypasses faculty entirely, preventing educators from contextualizing the study plans before distribution.</li>\n</ul>\n<p>A true personalized learning system must be directly tied to the institution's localized curriculum and assessment data.</p>"
-            },
-            {
-                "heading": "Final transition readiness checklist",
-                "content": "<p>Before a department rolls out personalized revision plans, they should verify their infrastructure against this checklist:</p>\n<table>\n<thead>\n<tr>\n<th>Readiness Check</th>\n<th>Yes or no</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The institution uses structured digital evaluation (like Answer Sheet Evaluation)</td>\n<td></td>\n</tr>\n<tr>\n<td>Exam questions are tagged with specific syllabus topics and Course Outcomes</td>\n<td></td>\n</tr>\n<tr>\n<td>Study materials (textbooks/notes) are digitized and indexed by the platform</td>\n<td></td>\n</tr>\n<tr>\n<td>Faculty are trained to review and distribute the personalized plans</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Confirming these prerequisites ensures the AI has the high-quality data necessary to generate accurate, actionable advice.</p>"
-            },
-            {
-                "heading": "Scale personalized mentorship today",
-                "content": "<p>The era of leaving students to guess their weaknesses is over. By leveraging their existing evaluation data, universities can provide every single student with a bespoke roadmap to academic success.</p>\n<p>To see how grading data is instantly transformed into targeted study schedules, <a href=\"https://bigchalkbox.com\">schedule a strategic consultation</a> or explore the features of <a href=\"https://bigchalkbox.com/products/exam-prep\">Exam Prep</a> today.</p>"
-            }
-        ],
-        "faqItems": [
-            {
-                "question": "How does the system know what the student needs to study?",
-                "answer": "Exam Prep integrates directly with the Answer Sheet Evaluation module. By analyzing exactly where the student lost marks on previous exams, the AI can mathematically pinpoint their specific knowledge gaps."
-            },
-            {
-                "question": "Does it just tell them they failed a topic?",
-                "answer": "No. The system generates a constructive, actionable plan. Instead of just highlighting a low score in 'Thermodynamics', it provides a specific schedule linking directly to the textbook chapters they need to re-read."
-            },
-            {
-                "question": "How are these revision plans distributed to students?",
-                "answer": "Once faculty review and approve the generated plans, Exam Prep can automatically email the secure PDFs directly to the students, or integrate seamlessly with your university's existing LMS portal."
-            },
-            {
-                "question": "Can faculty edit the revision plans before sending?",
-                "answer": "Yes. BigChalkBox utilizes a human-in-the-loop workflow. Faculty can review the AI-generated plans, add personal notes of encouragement, or manually adjust the recommended reading before final distribution."
-            },
-            {
-                "question": "Does this require manual data entry from faculty?",
-                "answer": "No. If the institution is using the Answer Sheet Evaluation module, the data flows automatically into Exam Prep, requiring zero manual data entry or spreadsheet manipulation from the educators."
-            }
-        ],
-        "screenshots": [
-            {
-                "src": "/blog-images/exam-prep-student-guide.png",
-                "alt": "Exam Prep displaying a personalized student revision schedule",
-                "caption": "The Exam Prep interface. The platform analyzes past evaluation grades to generate a targeted study schedule highlighting specific weak chapters."
-            }
-        ]
-    },
-    {
         "slug": "how-to-map-exam-questions-to-blooms-taxonomy",
         "isHtml": true,
         "title": "How to Map Exam Questions to Bloom's Taxonomy",
@@ -1065,7 +983,7 @@ export const articles = [
             },
             {
                 "heading": "What goes into an accurate key?",
-                "content": "<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>What to write</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Expected response</td>\n<td>The points a full-mark answer contains</td>\n</tr>\n<tr>\n<td>Mark distribution</td>\n<td>How the marks split across the points</td>\n</tr>\n<tr>\n<td>Acceptable alternatives</td>\n<td>Other valid ways to answer, and their marks</td>\n</tr>\n<tr>\n<td>Common misconceptions</td>\n<td>Wrong ideas that earn no marks</td>\n</tr>\n</tbody></table>\n<p>If two evaluators mark the same answer with this key, their final awarded marks should be nearly identical.</p>"
+                "content": "<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>What to write</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Expected response</td>\n<td>The points a full-mark answer contains</td>\n</tr>\n<tr>\n<td>Mark distribution</td>\n<td>How the marks split across the points</td>\n</tr>\n<tr>\n<td>Acceptable alternatives</td>\n<td>Other valid ways to answer, and their marks</td>\n</tr>\n<tr>\n<td>Common misconceptions</td>\n<td>Wrong ideas that earn no marks</td>\n</tr>\n</tbody></table>\n<p>If two evaluators mark the same answer with this key, their final awarded marks should be nearly identical.</p>\n<p>The answer key is one of the items a moderator checks before a paper is approved. See the <a href=\"https://bigchalkbox.com/blog/question-paper-moderation-checklist\">question paper moderation checklist</a>.</p>"
             },
             {
                 "heading": "Worked example: a 10-mark question",
@@ -1081,7 +999,7 @@ export const articles = [
             },
             {
                 "heading": "Readiness checklist",
-                "content": "<ul>\n<li>Every question has a written key with a mark split.</li>\n<li>Alternatives and misconceptions are listed.</li>\n<li>A second subject expert has reviewed the key.</li>\n<li>The key is final before marking starts.</li>\n</ul>"
+                "content": "<ul>\n<li>Every question has a written key with a mark split.</li>\n<li>Alternatives and misconceptions are listed.</li>\n<li>A second subject expert has reviewed the key.</li>\n<li>The key is final before marking starts.</li>\n</ul>\n<p>Setting the paper and the key together starts with a blueprint: see <a href=\"https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically\">how to generate university question papers from a syllabus</a>.</p>"
             },
             {
                 "heading": "Next step",
@@ -1143,7 +1061,7 @@ export const articles = [
         },
         {
             "heading": "Build a blueprint before writing the paper",
-            "content": "<p>A test paper blueprint is a planning document that controls coverage, marks, difficulty and cognitive demand. Without a blueprint, paper setting often becomes subjective. With a blueprint, departments can see whether the paper is balanced before students ever sit for the exam.</p>\n<table class=\"table table-bordered\">\n<thead>\n<tr><th>Blueprint element</th><th>What to define</th><th>How it improves fairness</th></tr>\n</thead>\n<tbody>\n<tr><td>Syllabus coverage</td><td>Units, modules or topics included</td><td>Prevents overrepresentation of one part of the course</td></tr><tr><td>Marks distribution</td><td>Marks assigned to each unit or outcome</td><td>Ensures assessment weight matches academic importance</td></tr><tr><td>Cognitive level</td><td>Recall, understanding, application, analysis or evaluation</td><td>Avoids papers that are too memory-heavy or unexpectedly difficult</td></tr><tr><td>Difficulty level</td><td>Easy, moderate and challenging questions</td><td>Supports a fair spread across student ability levels</td></tr><tr><td>Question type</td><td>Short answer, essay, problem, case, numerical or practical</td><td>Matches the question format to the skill being tested</td></tr><tr><td>Internal choice</td><td>Optional questions and alternative sets</td><td>Ensures choices are equivalent in difficulty and scope</td></tr><tr><td>Time requirement</td><td>Expected time per question</td><td>Prevents papers that are theoretically correct but practically impossible</td></tr>\n</tbody>\n</table>\n<p>A blueprint does not make assessment mechanical. It gives faculty a shared academic framework. Experienced educators still make judgment calls, but they do so within a structure that reduces accidental bias and imbalance.</p>"
+            "content": "<p>A test paper blueprint is a planning document that controls coverage, marks, difficulty and cognitive demand. Without a blueprint, paper setting often becomes subjective. With a blueprint, departments can see whether the paper is balanced before students ever sit for the exam.</p>\n<table class=\"table table-bordered\">\n<thead>\n<tr><th>Blueprint element</th><th>What to define</th><th>How it improves fairness</th></tr>\n</thead>\n<tbody>\n<tr><td>Syllabus coverage</td><td>Units, modules or topics included</td><td>Prevents overrepresentation of one part of the course</td></tr><tr><td>Marks distribution</td><td>Marks assigned to each unit or outcome</td><td>Ensures assessment weight matches academic importance</td></tr><tr><td>Cognitive level</td><td>Recall, understanding, application, analysis or evaluation</td><td>Avoids papers that are too memory-heavy or unexpectedly difficult</td></tr><tr><td>Difficulty level</td><td>Easy, moderate and challenging questions</td><td>Supports a fair spread across student ability levels</td></tr><tr><td>Question type</td><td>Short answer, essay, problem, case, numerical or practical</td><td>Matches the question format to the skill being tested</td></tr><tr><td>Internal choice</td><td>Optional questions and alternative sets</td><td>Ensures choices are equivalent in difficulty and scope</td></tr><tr><td>Time requirement</td><td>Expected time per question</td><td>Prevents papers that are theoretically correct but practically impossible</td></tr>\n</tbody>\n</table>\n<p>A blueprint does not make assessment mechanical. It gives faculty a shared academic framework. Experienced educators still make judgment calls, but they do so within a structure that reduces accidental bias and imbalance.</p>\n<p>For a worked 100-mark example of a blueprint turned into a paper, see <a href=\"https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically\">how to generate university question papers from a syllabus</a>.</p>"
         },
         {
             "heading": "Map questions to cognitive demand",

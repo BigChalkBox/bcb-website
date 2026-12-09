@@ -228,7 +228,7 @@ export default function QPModerationPage() {
             </Reveal>
           ))}
           <p style={{ marginTop: '1.5rem', color: 'var(--color-ink-soft)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 500 }}>
-            Preparing for a moderation meeting? Read our <Link href="/blog/question-paper-moderation-checklist" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>question paper moderation checklist</Link>.
+            Preparing for a moderation meeting? Read our <Link href="/blog/question-paper-moderation-checklist" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>question paper moderation checklist</Link> and how to <Link href="/blog/how-to-map-exam-questions-to-blooms-taxonomy" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>map exam questions to Bloom&apos;s Taxonomy</Link>.
           </p>
         </div>
       </section>
