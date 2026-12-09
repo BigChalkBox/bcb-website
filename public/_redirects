@@ -21,3 +21,6 @@
 # Old URLs still linked from live pages (fixed in-content by #28) -> current pages
 /contact-us                          /                         301
 /products/question-paper-generation  /products/qp-generation   301
+
+# Retired 2026-12-08 (PR-9): Exam Prep post, restore when Exam Prep is described
+/blog/how-to-create-personalized-student-revision-plans   /blog/co-po-attainment-calculation   301
