@@ -103,6 +103,9 @@ export default function AboutPage() {
             <p style={{ margin: 0, maxWidth: '40rem', fontSize: '1.05rem', lineHeight: 1.6, color: 'var(--color-ink-soft)' }}>
               BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception.
             </p>
+            <p style={{ margin: 0, flexBasis: '100%', fontSize: '0.75rem', lineHeight: 1.4, color: 'var(--color-ink-soft)' }}>
+              © 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.
+            </p>
           </div>
         </section>
 

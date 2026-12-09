@@ -79,6 +79,7 @@ export default function SiteFooter() {
                             loading="lazy"
                         />
                         <p className="ft-inception-text">BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception.</p>
+                        <p className="ft-inception-legal">© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.</p>
 
                         <div className="ft-newsletter">
                             <p className="ft-col-title">Stay Updated</p>

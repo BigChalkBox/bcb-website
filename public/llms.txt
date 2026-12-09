@@ -9,6 +9,8 @@
 - Country: India
 - Program membership: BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception (since December 2026).
 
+© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.
+
 ## Core Capabilities
 
 - Question Bank: Builds a question bank from course material (PDF, Word, PowerPoint, text, images or scans), reads syllabus units and outcomes, shows the Bloom's level and difficulty of each question, catches duplicates, and lets faculty review and approve each question.
