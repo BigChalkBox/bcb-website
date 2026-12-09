@@ -76,6 +76,29 @@
     max-width: 22rem;
 }
 
+.ft-inception-badge {
+    display: block;
+    width: 139px;
+    height: auto;
+    margin-bottom: 0.5rem;
+}
+
+.ft-inception-text {
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    max-width: 22rem;
+}
+
+.ft-inception-legal {
+    color: rgba(0, 0, 0, 0.45);
+    font-size: 0.68rem;
+    line-height: 1.4;
+    margin-bottom: 2rem;
+    max-width: 22rem;
+}
+
 .ft-newsletter .ft-col-title {
     font-size: 0.85rem;
     font-weight: 700;

@@ -70,6 +70,17 @@ export default function SiteFooter() {
                             Comprehensive EdTech Automation Suite. Powering institutions with AI-driven grading, moderation, and content generation.
                         </p>
                         
+                        <img
+                            className="ft-inception-badge"
+                            src="/badges/nvidia-inception-program-badge.svg"
+                            alt="NVIDIA Inception program member"
+                            width="139"
+                            height="60"
+                            loading="lazy"
+                        />
+                        <p className="ft-inception-text">BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception.</p>
+                        <p className="ft-inception-legal">© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.</p>
+
                         <div className="ft-newsletter">
                             <p className="ft-col-title">Stay Updated</p>
                             <form className="ft-newsletter-form" onSubmit={handleSubscribe}>

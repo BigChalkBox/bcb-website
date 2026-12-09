@@ -7,6 +7,9 @@
 - Company: BCBX Innovations Pvt. Ltd.
 - Website: https://bigchalkbox.com
 - Country: India
+- Program membership: BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception (since December 2026).
+
+© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.
 
 ## Core Capabilities
 
