@@ -19,5 +19,5 @@
 /blog/how-to-prevent-question-repetition-university-exams   /blog/how-to-generate-university-question-papers-automatically   301
 
 # Old URLs still linked from live pages (fixed in-content by #28) -> current pages
-/contact-us                          /#book-demo               301
+/contact-us                          /                         301
 /products/question-paper-generation  /products/qp-generation   301
