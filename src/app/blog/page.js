@@ -91,7 +91,7 @@ export default function Blog() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
-            <BlogPage articles={articles} />
+            <BlogPage articles={articles.map(({ slug, title, description, publishedAt }) => ({ slug, title, description, publishedAt }))} />
         </>
     )
 }

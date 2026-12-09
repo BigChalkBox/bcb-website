@@ -1,6 +1,6 @@
 import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import BlogArticle from '../../../components/blog/BlogArticle'
-import { articles, getArticleBySlug, getAllSlugs } from '../articles'
+import { getArticleBySlug, getAllSlugs, getRelatedArticles } from '../articles'
 import { notFound } from 'next/navigation'
 
 export async function generateStaticParams() {
@@ -173,7 +173,7 @@ export default async function BlogArticlePage({ params }) {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
-            <BlogArticle article={article} allArticles={articles} />
+            <BlogArticle article={article} relatedArticles={getRelatedArticles(article)} />
         </>
     )
 }

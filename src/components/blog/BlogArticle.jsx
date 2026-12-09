@@ -18,12 +18,8 @@ const Reveal = ({ children, delay = 0, className = "" }) => (
     </motion.div>
 )
 
-export default function BlogArticle({ article, allArticles }) {
+export default function BlogArticle({ article, relatedArticles = [] }) {
     const [openFaq, setOpenFaq] = useState(null)
-
-    const relatedArticles = allArticles
-        .filter(a => a.slug !== article.slug)
-        .slice(0, 3)
 
     return (
         <div style={{ background: 'var(--color-cream)', color: 'var(--color-ink)', fontFamily: 'var(--font-sans)', overflowX: 'hidden' }}>
