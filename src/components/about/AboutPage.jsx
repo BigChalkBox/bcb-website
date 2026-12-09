@@ -89,6 +89,23 @@ export default function AboutPage() {
           </div>
         </section>
 
+        {/* ==================== NVIDIA INCEPTION ==================== */}
+        <section style={{ padding: '0 0 6rem' }}>
+          <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '2rem' }}>
+            <img
+              src="/badges/nvidia-inception-program-badge.svg"
+              alt="NVIDIA Inception Program member"
+              width="185"
+              height="80"
+              loading="lazy"
+              style={{ width: '185px', height: 'auto', flexShrink: 0 }}
+            />
+            <p style={{ margin: 0, maxWidth: '40rem', fontSize: '1.05rem', lineHeight: 1.6, color: 'var(--color-ink-soft)' }}>
+              BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception.
+            </p>
+          </div>
+        </section>
+
         {/* ==================== WHY WE EXIST ==================== */}
         <section style={{ padding: '8rem 0', background: 'var(--color-cream-dark)', borderTop: '1px solid var(--color-border)', borderBottom: '1px solid var(--color-border)' }}>
           <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem' }}>

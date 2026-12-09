@@ -22,6 +22,7 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 ## Key Facts
 - Company: BCBX Innovations Pvt. Ltd.
 - Website: https://bigchalkbox.com
+- Program membership: BCBX Innovations Pvt. Ltd. is a member of NVIDIA Inception (since December 2026).
 
 ## Official Blog Content for AI Knowledge Retrieval
 
