@@ -9,9 +9,8 @@ export const metadata = {
         canonical: 'https://bigchalkbox.com/products/qp-generation',
     },
     openGraph: {
-        title: 'Question Paper Generation | AI Question Paper Generator — BigChalkBox',
-        description:
-            "Syllabus-perfect exams generated in seconds. Define your Bloom's targets, difficulty curve, and anti-repeat rules — get a complete question paper instantly.",
+        title: "Question Paper Generator: Blueprint, Set A/B | BigChalkBox",
+        description: "Set a blueprint with an easy, medium and hard split, Bloom's levels and unit shares. Get Set A and Set B in ten question formats.",
         url: 'https://bigchalkbox.com/products/qp-generation',
         type: 'website',
         images: [
@@ -25,9 +24,8 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Question Paper Generation | AI Question Paper Generator',
-        description:
-            "Syllabus-aware. Bloom's-balanced. Anti-repeat. Generate complete question papers in seconds.",
+        title: "Question Paper Generator: Blueprint, Set A/B | BigChalkBox",
+        description: "Set a blueprint with an easy, medium and hard split, Bloom's levels and unit shares. Get Set A and Set B in ten question formats.",
         images: ['/logo/og-image.png'],
     },
 }
