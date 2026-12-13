@@ -105,6 +105,8 @@ const faqs = [
                 <button
                   onClick={() => toggleFAQ(index)}
                   className={styles.faqButton}
+                  aria-expanded={openIndex === index}
+                  aria-controls={`faq-answer-${index}`}
                 >
                   <span className={styles.faqQuestion}>{faq.question}</span>
                   <span 
@@ -114,11 +116,13 @@ const faqs = [
                     +
                   </span>
                 </button>
-                {openIndex === index && (
-                  <div className={styles.faqAnswer}>
-                    <p>{faq.answer}</p>
-                  </div>
-                )}
+                <div
+                  id={`faq-answer-${index}`}
+                  className={styles.faqAnswer}
+                  hidden={openIndex !== index}
+                >
+                  <p>{faq.answer}</p>
+                </div>
               </div>
             ))}
           </div>

@@ -92,59 +92,6 @@ const jsonLd = {
             ],
         },
         {
-            '@type': 'FAQPage',
-            mainEntity: [
-                {
-                    '@type': 'Question',
-                    name: 'What is AI-powered answer sheet evaluation?',
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: "BigChalkBox reads scanned handwritten answer sheets, matches each answer to its question and marks it against the rubric, criterion by criterion. Marks and reasons are annotated on the scan, and faculty can change any mark.",
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: "How does BigChalkBox help build a balanced paper?",
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: "Paper generation works from a blueprint with an easy, medium and hard split, Bloom's levels and a share per unit, each totalling 100%, and shows a per-question table.",
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: "Does BigChalkBox support outcome-based reporting?",
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: "Yes. Its reports include CO and CO-PO mapping built from the outcomes and matrix your institution supplies. Roles (COE, HOD, Faculty) control access, and students see only their own results.",
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: "Which types of institutions can use BigChalkBox?",
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: "BigChalkBox is built for universities and colleges that set descriptive, handwritten exams, including OR-choice questions.",
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: "How much does it cost to implement AI examination software?",
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: "Pricing depends on the modules and the scale. See the pricing page, or contact admin@bigchalkbox.com for an institutional quote.",
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: "Can BigChalkBox integrate with existing University ERP systems?",
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: "Ask BigChalkBox how marks and reports move into your existing systems.",
-                    },
-                },
-            ],
-        },
-        {
             '@type': 'BreadcrumbList',
             itemListElement: [
                 {
