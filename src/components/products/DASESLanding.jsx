@@ -234,7 +234,7 @@ export default function DASESLanding() {
                                     <span className="lp-section-tag">How It Works</span>
                                     <h2 className="lp-workflow-title">
                                         From Scanned Paper to <br />
-                                        <span className="wavy">Detailed Feedback</span> <br />
+                                        <span className="wavy">Marks and Reasons</span> <br />
                                         in Three Steps.
                                     </h2>
                                     <p className="lp-workflow-desc">
