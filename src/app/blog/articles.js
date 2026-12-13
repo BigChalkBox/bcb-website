@@ -309,7 +309,7 @@ export const articles = [
         "isHtml": true,
         "title": "Exam Checking Software for Universities: What to Look For",
         "metaTitle": "Exam Checking Software for Universities: What to Look For",
-        "description": "What university exam checking software should do, and how BigChalkBox's evaluation marks scanned handwritten sheets against the rubric while faculty keep the final say.",
+        "description": "What university exam checking software should do, and how BigChalkBox marks scanned handwritten sheets against the rubric while faculty keep the final say.",
         "category": "Technology",
         "tags": [
             "exam checking software",
@@ -759,7 +759,7 @@ export const articles = [
         "isHtml": true,
         "title": "How to Generate University Question Papers From a Syllabus",
         "metaTitle": "Generate University Question Papers From a Syllabus | BigChalkBox",
-        "description": "Build a question paper from a syllabus with a blueprint: difficulty split, Bloom's levels and unit shares. Steps, a worked example and how to avoid repeated questions.",
+        "description": "Build a question paper from a syllabus with a blueprint: difficulty split, Bloom's levels and unit shares. Steps, a worked example and how to avoid repeats.",
         "category": "Technology",
         "tags": [
             "question paper generation",
