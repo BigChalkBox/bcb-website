@@ -2,26 +2,24 @@ import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import SolutionsPage from '../../components/solutions/SolutionsPage'
 
 export const metadata = {
-    title: { absolute: "AI Exam Automation & Grading Solutions | BigChalkBox" },
+    title: { absolute: "Exam Automation: Question Bank to Results | BigChalkBox" },
     description:
-        "Automate exam workflows with AI question paper generation, rubric creation, handwritten answer evaluation, parallel grading, and detailed student feedback.",
+        "Four parts, one suite: Question Bank, Paper Generation, Evaluation and Reports. Faculty keep the final say on every mark.",
     alternates: {
         canonical: 'https://bigchalkbox.com/solutions',
     },
     openGraph: {
         images: OG_IMAGES,
-        title: 'Answer Sheet Evaluation Solutions | End-to-End AI Exam Automation',
-        description:
-            'From paper creation to evaluation reports: automate every step of the exam lifecycle with AI. 98% rubric accuracy on handwritten answers.',
+        title: "Exam Automation: Question Bank to Results | BigChalkBox",
+        description: "Four parts, one suite: Question Bank, Paper Generation, Evaluation and Reports. Faculty keep the final say on every mark.",
         url: 'https://bigchalkbox.com/solutions',
         type: 'website',
     },
     twitter: {
         card: 'summary_large_image',
         images: TWITTER_IMAGES,
-        title: 'Answer Sheet Evaluation Solutions | AI Exam Grading & Rubric Generation',
-        description:
-            'Paper creation → Rubric generation → AI evaluation → Reports. 500 sheets in 15 seconds each.',
+        title: "Exam Automation: Question Bank to Results | BigChalkBox",
+        description: "Four parts, one suite: Question Bank, Paper Generation, Evaluation and Reports. Faculty keep the final say on every mark.",
     },
 }
 
