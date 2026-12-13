@@ -12,7 +12,6 @@ import BookDemoForm from '../../components/BookDemoForm';
 import HeroSection from '../../components/HeroSection';
 import HeroGridSection from '../../components/HeroGridSection';
 import FeaturesFinal from '../../components/FeaturesFinal';
-import TestimonialStack from '../../components/TestimonialStack';
 import FAQSection from '../../components/FAQSection';
 
 
@@ -87,9 +86,6 @@ export default function Home() {
                 <div className={styles.statLabel}>Support Available</div>
               </div>
             </div>
-
-
-            <TestimonialStack />
 
           </div>
           <FAQSection />

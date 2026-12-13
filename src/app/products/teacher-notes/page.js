@@ -92,7 +92,7 @@ export default function TeacherNotesPage() {
               { icon: 'description', title: 'Detailed Lesson Plans', desc: 'Unit plans with learning outcomes, time allocation per topic, teaching methods, and formative assessment checkpoints.' },
               { icon: 'article', title: 'Student Handouts', desc: 'Concise, structured revision notes for students — with definitions, worked examples, and key-point summaries per chapter.' },
               { icon: 'quiz', title: 'In-Class Exercise Sets', desc: 'Quick questions and worked examples per topic, calibrated to the Bloom\'s level of the lesson — for live classroom use.' },
-              { icon: 'school', title: 'CO–PO Mapping', desc: 'Course Outcome to Program Outcome mapping tables — auto-generated from syllabus and lesson content for NAAC compliance.' },
+              { icon: 'school', title: 'CO–PO Mapping', desc: 'Course Outcome to Program Outcome mapping tables — auto-generated from syllabus and lesson content.' },
               { icon: 'edit', title: 'Faculty Editing Control', desc: 'Every output is fully editable in Word/PPT before publishing. AI-generated content is a starting draft, not a final product.' },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.06}>
@@ -115,7 +115,6 @@ export default function TeacherNotesPage() {
         <div style={{ maxWidth: '700px', margin: '0 auto', padding: '0 1.5rem', textAlign: 'center' }}>
           <Reveal>
             <span className="material-symbols-outlined" style={{ fontSize: '3rem', color: '#1C5F20', marginBottom: '1.5rem', display: 'block' }}>cast_for_education</span>
-            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 'clamp(1.75rem,3.5vw,2.75rem)', fontWeight: 700, color: 'white', lineHeight: 1.2, marginBottom: '1rem', letterSpacing: '-0.025em' }}>Teacher Notes launches Q1 2026</h2>
             <p style={{ color: 'rgba(255,255,255,0.55)', fontSize: '1.05rem', fontWeight: 500, lineHeight: 1.7, marginBottom: '2.5rem' }}>Join the waitlist for early access and launch-day pricing.</p>
           </Reveal>
           <Reveal delay={0.1}><BookDemoForm /></Reveal>

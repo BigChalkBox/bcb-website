@@ -13,7 +13,6 @@ import './LandingPage.css'
 import { GlobalSpotlight } from '../magic-bento/MagicBento'
 import SiteHeader from '../shared/SiteHeader'
 import SiteFooter from '../shared/SiteFooter'
-import StatsAndReview from './StatsAndReview'
 import PixelTransition from './PixelTransition'
 import { MorphingText } from '../magicui/morphing-text'
 import Cubes from './Cubes'
@@ -833,7 +832,6 @@ export default function LandingPage() {
             {/* BOOK DEMO FORM */}
             <BookDemoForm />
 
-            <StatsAndReview />
             <SiteFooter />
 
             {/* SVG Filters for gooey text effects */}

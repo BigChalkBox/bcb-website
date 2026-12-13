@@ -6,7 +6,6 @@ import SiteFooter from '../shared/SiteFooter'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import confetti from 'canvas-confetti'
-import TestimonialStack from '../TestimonialStack'
 import BookDemoForm from '../BookDemoForm'
 const FadeIn = ({ children, delay = 0, className = "" }) => (
     <motion.div
@@ -71,25 +70,25 @@ export default function DASESLanding() {
     const workflowSteps = [
         { title: "Upload & Scan", desc: "Bulk upload scanned answer sheet PDFs from a document scanner or phone camera." },
         { title: "AI Evaluation", desc: "Our engine reads handwriting, maps answers to questions, and scores against your rubric." },
-        { title: "Review & Publish", desc: "Verify scores, download branded PDF reports, and share results with students." }
+        { title: "Review & Publish", desc: "Verify scores and share results with students." }
     ]
 
     const faqData = [
         {
-            question: "How accurate is the system compared to human grading?",
-            answer: "Our system achieves <span class='hl'>98% rubric accuracy</span> on handwritten descriptive answers, matching experienced evaluator standards while eliminating subjective bias and inconsistencies across graders."
+            question: "How does marking work?",
+            answer: "BigChalkBox reads scanned handwritten answer sheets, matches each answer to its question and marks it against the rubric, criterion by criterion. Marks and reasons are annotated on the scan, and faculty can change any mark."
         },
         {
             question: "How many answer sheets can the system process at once?",
-            answer: "The evaluation engine processes up to <span class='hl'>500 sheets in parallel</span>, with each sheet scored in approximately 15 seconds. An entire batch that would take a faculty member days can be completed in minutes."
+            answer: "Sheets are scanned, one PDF per student, and uploaded in a batch."
         },
         {
             question: "How do I get started?",
-            answer: "It takes less than 10 minutes. Upload your question paper, add model answers, and the system generates rubrics automatically. From there, just upload student answer sheets and let the AI handle the rest."
+            answer: "Upload the question paper and rubric, then the scanned answer sheets; each answer is marked against the rubric, criterion by criterion, and faculty can change any mark."
         },
         {
             question: "Can I customize how the system grades?",
-            answer: "Absolutely. You define the rubric: your criteria, your weights, your standards. The evaluation engine adapts to your grading expectations, not the other way around. It also supports multiple valid answer approaches per question."
+            answer: "Each answer is marked against the rubric, criterion by criterion."
         },
         {
             question: "Is student data secure?",
@@ -112,19 +111,12 @@ export default function DASESLanding() {
                     {/* ==================== HERO ==================== */}
                     <section className="lp-hero lp-hero-gradient">
                         <div className="lp-container" style={{ textAlign: 'center' }}>
-                            <div className="lp-badge">
-                                <span className="lp-ping-dot">
-                                    <span className="ping"></span>
-                                    <span className="dot"></span>
-                                </span>
-                                Now Processing: 500 Sheets in Parallel
-                            </div>
                             <h1 className="lp-hero-title">
                                 Grade Handwritten Exams <br />
                                 <span className="lp-gradient-text">in Minutes, Not Days.</span>
                             </h1>
                             <p className="lp-hero-sub">
-                                <strong>Our AI-powered Answer Sheet Evaluation system</strong> that reads handwriting, scores against your rubric, and delivers detailed per-question feedback for educational institutions at 98% accuracy.
+                                Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.
                             </p>
                             <FadeIn delay={0.1} className="lp-cta-buttons" style={{ display: 'flex', justifyContent: 'center', marginTop: '2rem', position: 'relative', zIndex: 10 }}>
                                 <Link href="https://www.youtube.com/watch?v=k13pAnWj0Tc&list=TLGGtZTxRZOBne8yMjAyMjAyNg" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
@@ -156,25 +148,6 @@ export default function DASESLanding() {
                                         </div>
                                     </div>
 
-                                    <div className="lp-float-badge lp-float-top-right">
-                                        <div className="icon-box" style={{ background: 'rgba(255, 253, 245, 1)', color: '#eab308' }}>
-                                            <span className="material-symbols-outlined" style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>verified</span>
-                                        </div>
-                                        <div>
-                                            <span className="label-small">Only on Answer Sheet Evaluation</span>
-                                            <span className="label-main">QuickPass™</span>
-                                        </div>
-                                    </div>
-
-                                    <div className="lp-float-badge lp-float-bottom-left">
-                                        <div className="icon-box" style={{ background: 'rgba(239, 246, 255, 1)', color: '#3b82f6' }}>
-                                            <span className="material-symbols-outlined" style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>bolt</span>
-                                        </div>
-                                        <div>
-                                            <span className="label-small">500 Sheets at Once</span>
-                                            <span className="label-main">15 sec / sheet</span>
-                                        </div>
-                                    </div>
                                 </div>
                                 <p style={{
                                     fontSize: '0.65rem',
@@ -198,7 +171,7 @@ export default function DASESLanding() {
                             <FadeIn>
                                 <h2>
                                     Grading descriptive answers takes days of valuable teaching time. <br />
-                                    <span className="highlight">BigChalkBox Evaluation System brings that down to minutes</span> empowering you to focus on teaching.
+                                    <span className="highlight">Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.</span>
                                 </h2>
                             </FadeIn>
                         </div>
@@ -219,24 +192,11 @@ export default function DASESLanding() {
                                     <div className="lp-card-icon" style={{ background: 'var(--color-cream-dark)', color: 'var(--primary)' }}>
                                         <span className="material-symbols-outlined" style={{ fontSize: '2rem', fontWeight: 'bold' }}>rate_review</span>
                                     </div>
-                                    <h3>Per-Question Feedback</h3>
-                                    <p>Go beyond a simple grade. Deliver detailed scores and actionable written feedback for every answer so students gain clear, personalized insights. Bonus: they can download their complete performance report as a PDF.</p>
+                                    <h3>Marks and Reasons on the Scan</h3>
+                                    <p>Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.</p>
                                     <div className="lp-blockquote">
                                         <span className="hl">Q3:</span> &quot;Bubble sort compares adjacent elements and swaps them if they are in wrong order...&quot;<br />
                                         <span style={{ color: 'var(--accent)', fontWeight: 700 }}>✓ Concept: 4/4</span> · <span style={{ color: '#eab308', fontWeight: 700 }}>⚠ Complexity: 1/2</span> · <span style={{ fontWeight: 600 }}>Score: 8/10</span>
-                                    </div>
-                                </div>
-
-                                {/* Speed Card */}
-                                <div className="lp-card lp-card-green">
-                                    <div className="lp-card-icon">
-                                        <span className="material-symbols-outlined" style={{ fontSize: '2rem', fontWeight: 'bold' }}>speed</span>
-                                    </div>
-                                    <h3>500 Sheets at Once</h3>
-                                    <p>Process an entire batch in parallel. Each sheet evaluated in ~15 seconds.</p>
-                                    <div style={{ marginTop: '1.5rem' }}>
-                                        <div className="lp-stat-big">15s</div>
-                                        <p className="lp-stat-label">Per Sheet Processing</p>
                                     </div>
                                 </div>
 
@@ -246,7 +206,7 @@ export default function DASESLanding() {
                                         <span className="material-symbols-outlined" style={{ fontSize: '2rem', fontWeight: 'bold' }}>fact_check</span>
                                     </div>
                                     <h3>Standardised Rubrics</h3>
-                                    <p>Instantly turn your sample answers into comprehensive rubrics. You retain absolute control to adjust, refine, and perfect every single criterion before the grading process even begins.</p>
+                                    <p>Each answer is marked against the rubric, criterion by criterion.</p>
                                     <ul className="lp-checklist" style={{ marginTop: '1rem' }}>
                                         <li><span className="material-symbols-outlined">check_circle</span> Criterion-Based Scoring</li>
                                         <li><span className="material-symbols-outlined">check_circle</span> Partial Credit Logic</li>
@@ -254,54 +214,6 @@ export default function DASESLanding() {
                                     </ul>
                                 </div>
 
-                                {/* QuickPass Card */}
-                                <div className="lp-card" style={{ padding: 0, overflow: 'hidden', position: 'relative', minHeight: '300px' }}>
-                                    <video
-                                        autoPlay
-                                        loop
-                                        muted
-                                        playsInline
-                                        aria-label="QuickPass Paper Analysis tool preview showing mismatch highlighting"
-                                        src="/videos/final.mp4"
-                                        style={{
-                                            width: '100%',
-                                            height: '100%',
-                                            objectFit: 'cover',
-                                            filter: 'brightness(120%)',
-                                        }}
-                                    />
-                                    <div style={{
-                                        position: 'absolute',
-                                        inset: 0,
-                                        background: 'var(--color-gold-light)',
-                                        mixBlendMode: 'hue',
-                                        pointerEvents: 'none'
-                                    }}></div>
-                                    <div style={{
-                                        position: 'absolute',
-                                        inset: 0,
-                                        background: 'var(--color-gold-light)',
-                                        mixBlendMode: 'color',
-                                        opacity: 0.5,
-                                        pointerEvents: 'none'
-                                    }}></div>
-
-                                    <div style={{
-                                        position: 'absolute',
-                                        bottom: 0,
-                                        left: 0,
-                                        width: '100%',
-                                        padding: '2rem',
-                                        background: 'linear-gradient(to top, var(--color-ink), transparent)',
-                                        color: 'white',
-                                        zIndex: 10
-                                    }}>
-                                        <h3 style={{ color: 'white', marginBottom: '0.5rem' }}>QuickPass™ Paper Analysis</h3>
-                                        <p style={{ color: 'var(--color-cream)', fontSize: '0.9rem' }}>
-                                            Catch ambiguous questions and marks-difficulty mismatches before the exam.
-                                        </p>
-                                    </div>
-                                </div>
                             </FadeIn>
                         </div>
                     </section>
@@ -319,7 +231,7 @@ export default function DASESLanding() {
                                         in Three Steps.
                                     </h2>
                                     <p className="lp-workflow-desc">
-                                        Upload your students&apos; answer sheets. Answer Sheet Evaluation reads the handwriting, scores each answer against your rubric, and generates personalized feedback, ready for faculty review and student delivery.
+                                        Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.
                                     </p>
                                     <div className="lp-steps">
                                         {workflowSteps.map((step, idx) => {
@@ -363,9 +275,6 @@ export default function DASESLanding() {
                                 Ready to stop grading <br />
                                 <span className="lp-gradient-text">and start evaluating?</span>
                             </h2>
-                            <p>
-                                Join 20+ educators already using Answer Sheet Evaluation to deliver faster, fairer, and more meaningful assessment feedback.
-                            </p>
                             <div className="lp-cta-buttons">
                                 <Link href="/#contact"><button className="lp-btn-primary">Book a Free Demo</button></Link>
                                 <Link href="/solutions"><button className="lp-btn-secondary">Explore Solutions</button></Link>
@@ -411,10 +320,6 @@ export default function DASESLanding() {
                         </FadeIn>
                     </section >
 
-                    {/* ==================== TESTIMONIALS ==================== */}
-                    <FadeIn>
-                        <TestimonialStack />
-                    </FadeIn>
                     
                     {/* ==================== CONTACT / PILOT FORM ==================== */}
                     <BookDemoForm />
