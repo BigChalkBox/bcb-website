@@ -44,7 +44,7 @@ const jsonLd = {
                     '@type': 'Offer',
                     name: 'Question Paper Moderation',
                     description:
-                        'Automated quality audits for your question papers before sign-off.',
+                        'Question paper moderation.',
                     priceCurrency: 'INR',
                     price: '400',
                     availability: 'https://schema.org/InStock',
@@ -54,7 +54,7 @@ const jsonLd = {
                     '@type': 'Offer',
                     name: 'Question Paper Generation',
                     description:
-                        'Instantly create curriculum-aligned question papers.',
+                        'Create question papers from a syllabus and a blueprint.',
                     priceCurrency: 'INR',
                     price: '400',
                     availability: 'https://schema.org/InStock',
@@ -64,10 +64,8 @@ const jsonLd = {
                     '@type': 'Offer',
                     name: 'Evaluation Module',
                     description:
-                        'Automated AI evaluation for handwritten assessments. Price on request — contact for institutional quote.',
+                        'Evaluation of scanned handwritten answer sheets against the rubric. Price on request.',
                     priceCurrency: 'INR',
-                    price: '0',
-                    priceValidUntil: '2027-03-31',
                     availability: 'https://schema.org/InStock',
                     url: 'https://bigchalkbox.com/pricing',
                 },

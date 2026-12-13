@@ -4,14 +4,14 @@ import QPModerationPage from './client-page'
 export const metadata = {
     title: { absolute: "AI Question Paper Moderation for Indian Universities" },
     description:
-        "Audit question papers with AI for Bloom's balance, ambiguity, syllabus coverage and OR-choice parity, and get moderation reports ready for your IQAC.",
+        "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
     alternates: {
         canonical: 'https://bigchalkbox.com/products/qp-moderation',
     },
     openGraph: {
-        title: 'Question Paper Moderation | 10-Point AI Question Paper Audit — BigChalkBox',
+        title: "Question Paper Moderation | BigChalkBox",
         description:
-            "Flawless exams. Zero manual effort. AI checks Bloom's distribution, ambiguity, syllabus coverage, OR parity, and mark allocation in under 5 minutes.",
+            "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
         url: 'https://bigchalkbox.com/products/qp-moderation',
         type: 'website',
         images: [
@@ -25,9 +25,9 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Question Paper Moderation | AI Question Paper Audit',
+        title: "Question Paper Moderation | BigChalkBox",
         description:
-            "10-point AI audit in under 5 minutes. Bloom's analysis, out-of-syllabus detection, and IQAC-ready reports.",
+            "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
         images: ['/logo/og-image.png'],
     },
 }
@@ -42,23 +42,13 @@ const jsonLd = {
             operatingSystem: 'Web Browser',
             url: 'https://bigchalkbox.com/products/qp-moderation',
             description:
-                "AI-powered question paper moderation tool. Runs a 10-point audit covering Bloom's Taxonomy balance, ambiguity detection, out-of-syllabus questions, OR-choice difficulty parity, and mark distribution. Generates IQAC-ready PDF reports.",
+                "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
             brand: { '@type': 'Brand', name: 'BigChalkBox' },
             publisher: {
                 '@type': 'Organization',
                 name: 'BCBX Innovations Private Limited',
                 url: 'https://bigchalkbox.com',
             },
-            featureList: [
-                "Bloom's Taxonomy level mapping for every question",
-                'Ambiguity detection with AI-generated rewrite suggestions',
-                'Out-of-syllabus question detection',
-                'OR-choice difficulty parity verification',
-                'Mark distribution audit',
-                'Language quality check',
-                'Cognitive diversity scoring',
-                'IQAC moderation sign-off PDF report',
-            ],
         },
         {
             '@type': 'BreadcrumbList',
@@ -70,35 +60,6 @@ const jsonLd = {
                     position: 3,
                     name: 'Question Paper Moderation',
                     item: 'https://bigchalkbox.com/products/qp-moderation',
-                },
-            ],
-        },
-        {
-            '@type': 'FAQPage',
-            mainEntity: [
-                {
-                    '@type': 'Question',
-                    name: 'What format does the question paper need to be in?',
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: 'We accept Word documents, PDFs, and plain text. The AI seamlessly identifies question numbers, marks, and stems automatically — no special formatting template required.',
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: "How does the AI know our institution's syllabus?",
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: 'You simply upload your syllabus document once during onboarding. Answer Sheet Evaluation indexes it and acts as your personalized reference for all future out-of-syllabus checks.',
-                    },
-                },
-                {
-                    '@type': 'Question',
-                    name: 'How long does a moderation run take?',
-                    acceptedAnswer: {
-                        '@type': 'Answer',
-                        text: 'A standard 10-question paper completes a full 10-point moderation in under 5 minutes, delivering a comprehensive dashboard of insights instantly.',
-                    },
                 },
             ],
         },

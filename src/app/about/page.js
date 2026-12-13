@@ -4,7 +4,7 @@ import AboutPage from '../../components/about/AboutPage'
 export const metadata = {
     title: 'About BCBX Innovations Private Limited',
     description:
-        "Learn how BigChalkBox builds AI-powered EdTech solutions for universities, automating grading, moderation, and content generation across India.",
+        "Learn about BCBX Innovations Private Limited, the company behind BigChalkBox, an examination suite for Indian universities and colleges.",
     openGraph: {
         images: OG_IMAGES,
         type: 'website',
@@ -20,7 +20,7 @@ export const metadata = {
         card: 'summary_large_image',
         title: 'About | BCBX Innovations Private Limited',
         description:
-            'Solving the hardest problems in Indian education. Makers of BigChalkBox.',
+            "Makers of BigChalkBox, an examination suite for Indian universities and colleges.",
     },
     alternates: {
         canonical: 'https://bigchalkbox.com/about',
@@ -29,7 +29,7 @@ export const metadata = {
         {
             name: 'BCBX Innovations Private Limited',
             url: 'https://bigchalkbox.com',
-            email: 'admin.dasesai@gmail.com',
+            email: 'admin@bigchalkbox.com',
         },
     ],
     summary:
@@ -45,7 +45,7 @@ const jsonLd = {
             name: 'BCBX Innovations Private Limited',
             alternateName: 'BigChalkBox',
             url: 'https://bigchalkbox.com',
-            email: 'admin.dasesai@gmail.com',
+            email: 'admin@bigchalkbox.com',
             telephone: '+917529836117',
             description:
                 'BCBX Innovations Private Limited is an EdTech engineering company building deep-tech solutions to automate the most grueling parts of an educator\'s job. Based in India, our flagship product is BigChalkBox — an AI examination suite for Indian universities.',
@@ -53,7 +53,6 @@ const jsonLd = {
                 '@type': 'PostalAddress',
                 addressCountry: 'IN',
             },
-            foundingDate: '2024',
             areaServed: {
                 '@type': 'Country',
                 name: 'India',
@@ -76,7 +75,7 @@ const jsonLd = {
                     applicationCategory: 'EducationalApplication',
                     operatingSystem: 'Web',
                     description:
-                        'AI-powered handwritten exam evaluation platform with 98% rubric accuracy. Processes 500 sheets in parallel with per-question feedback. Includes Question Paper Moderation and Question Paper Generation tools.',
+                        "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
                 },
             },
         },

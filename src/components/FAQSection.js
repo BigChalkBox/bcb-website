@@ -7,23 +7,23 @@ export default function FAQSection() {
 const faqs = [
   {
     question: "What types of answers can BigChalkBox evaluate?",
-    answer: "BigChalkBox is designed for long-form, descriptive answers. It processes handwritten sheets using OCR and evaluates them using structured, rubric-aligned LLM scoring."
+    answer: "BigChalkBox is designed for long-form, descriptive answers. It reads scanned handwritten sheets and marks each answer against the rubric, criterion by criterion."
   },
   {
     question: "Can educators review and adjust scores?",
-    answer: "Yes. Every evaluation includes a human-in-the-loop workflow. Educators can review, calibrate, override, and finalize scores to ensure academic reliability."
+    answer: "Yes. Faculty can change any mark, the first AI mark stays on record, and the audit log records every change."
   },
   {
     question: "How does BigChalkBox ensure fairness and consistency?",
-    answer: "BigChalkBox uses standardized rubrics, transparent evaluation criteria, and bias-aware scoring to minimize subjectivity and maintain consistent assessment across cohorts."
+    answer: "Every answer is marked against the same rubric, criterion by criterion, and the marks and reasons are shown on the scan for faculty to check."
   },
   {
     question: "Is BigChalkBox suitable for large student cohorts?",
-    answer: "Absolutely. The platform is built for high-volume exam periods and institutional-level scale, ensuring fast processing without performance drop-offs."
+    answer: "Sheets are scanned, one PDF per student, and uploaded in a batch."
   },
   {
     question: "What reports or outputs do students receive?",
-    answer: "Students receive a professionally formatted, question-wise report that includes scores, rubric-aligned feedback, and constructive insights to support better learning."
+    answer: "Students see their own report, which includes the marked sheet with marks and reasons."
   }
 ];
 
