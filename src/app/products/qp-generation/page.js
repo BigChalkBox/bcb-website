@@ -40,7 +40,7 @@ const jsonLd = {
             operatingSystem: 'Web Browser',
             url: 'https://bigchalkbox.com/products/qp-generation',
             description:
-                "AI-powered question paper generation tool. Produces syllabus-aligned, Bloom's-balanced, anti-repeat question papers with customizable difficulty curves. Exports to Word, PDF, or plain text with marks and taxonomy tags pre-attached.",
+                "Generates a question paper from the syllabus and a blueprint (easy/medium/hard split, Bloom's levels, share per unit, each totalling 100%), with a per-question table, Set A and Set B, ten question formats, and a printable paper with marks and the course outcome where mapped.",
             brand: { '@type': 'Brand', name: 'BigChalkBox' },
             publisher: {
                 '@type': 'Organization',
@@ -49,11 +49,11 @@ const jsonLd = {
             },
             featureList: [
                 'Syllabus-aware question generation from uploaded curriculum',
-                "Bloom's Taxonomy level control (LOT/HOT ratio)",
-                'Anti-repeat engine cross-referencing institutional question bank',
+                "Bloom's levels set in the blueprint",
+                'Set A and Set B',
                 'Difficulty curve builder (easy/medium/hard ratios)',
-                'Export to Word, PDF, or plain text with marks and tags',
-                'Human-in-the-loop editing and regeneration',
+                'Printable paper with marks and the course outcome where mapped',
+                'Faculty review and approve each question',
             ],
         },
         {
@@ -77,7 +77,7 @@ const jsonLd = {
                     name: "How does the AI know our specific syllabus?",
                     acceptedAnswer: {
                         '@type': 'Answer',
-                        text: 'You simply upload your unit-wise syllabus document during setup. The generator maps every topic and ensures questions are drawn proportionately without skipping or over-testing any unit.',
+                        text: "You upload the syllabus, and BigChalkBox reads its units and outcomes. The blueprint sets each unit's share of the paper, totalling 100%.",
                     },
                 },
                 {
@@ -85,15 +85,15 @@ const jsonLd = {
                     name: 'Can we control the difficulty level of the paper?',
                     acceptedAnswer: {
                         '@type': 'Answer',
-                        text: 'Yes. You can define exact ratios for Easy, Medium, and Hard questions. The AI respects this cognitive load across the entire paper and within specific sections.',
+                        text: "Yes. The blueprint sets the easy, medium and hard split, and the Bloom's split, each totalling 100%.",
                     },
                 },
                 {
                     '@type': 'Question',
-                    name: 'What happens if a question was used last year?',
+                    name: 'Can we get two versions of the paper?',
                     acceptedAnswer: {
                         '@type': 'Answer',
-                        text: 'Our Anti-Repeat Engine cross-references your institutional question bank. If a question or a very close variant was used in recent exams, it is automatically excluded.',
+                        text: 'Yes. BigChalkBox generates Set A and Set B.',
                     },
                 },
             ],

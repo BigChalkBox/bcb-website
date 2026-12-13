@@ -30,51 +30,44 @@ const jsonLd = {
             '@type': 'ItemList',
             name: 'Answer Sheet Evaluation AI Exam Solutions',
             description:
-                'Complete suite of AI-powered exam automation solutions for universities and schools.',
+                "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
             url: 'https://bigchalkbox.com/solutions',
-            numberOfItems: 6,
+            numberOfItems: 5,
             itemListElement: [
                 {
                     '@type': 'ListItem',
                     position: 1,
-                    name: 'Handwriting Intelligence',
+                    name: "Question Bank",
                     description:
-                        'Reads and understands handwritten student responses, including diagrams, equations, and margin notes, with 98% accuracy.',
+                        "Bloom's level and difficulty per question; duplicates caught; faculty review and approve each question",
                 },
                 {
                     '@type': 'ListItem',
                     position: 2,
-                    name: 'Smart Paper Builder',
+                    name: "Question Paper Generation",
                     description:
-                        'Create question papers with LaTeX/math support, image attachments, OR-question pairing, and automatic OCR extraction from existing paper PDFs.',
+                        "Syllabus and blueprint (easy/medium/hard, Bloom's levels, share per unit); Set A and Set B; ten question formats",
                 },
                 {
                     '@type': 'ListItem',
                     position: 3,
-                    name: 'AI Rubric Engine',
+                    name: "Evaluation",
                     description:
-                        'Provide model answers and Answer Sheet Evaluation generates detailed criterion-based rubrics with customizable weights. Supports multiple valid answer approaches per question.',
+                        "Scanned handwritten sheets marked against the rubric, criterion by criterion; faculty can change any mark",
                 },
                 {
                     '@type': 'ListItem',
                     position: 4,
-                    name: 'QuickPass™ Paper Analysis',
+                    name: "Reports",
                     description:
-                        'AI-powered paper quality check that detects ambiguous questions, difficulty-marks misalignment, duplicate questions, and OR pair imbalance before the exam.',
+                        "Eight reports, including the student report with the marked sheet, question-wise analysis and CO-PO mapping",
                 },
                 {
                     '@type': 'ListItem',
                     position: 5,
-                    name: 'Parallel AI Evaluation',
+                    name: "Audit Log",
                     description:
-                        'Upload up to 500 scanned answer sheets at once. AI processes them in parallel with each sheet scored in approximately 15 seconds.',
-                },
-                {
-                    '@type': 'ListItem',
-                    position: 6,
-                    name: 'Professional Reports & Student Portal',
-                    description:
-                        'Interactive web reports with criterion-level breakdowns, downloadable branded PDF reports, and student portal for viewing detailed evaluation results.',
+                        "Audit log of every mark change, with the old and new total",
                 },
             ],
         },

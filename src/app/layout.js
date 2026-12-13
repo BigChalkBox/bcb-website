@@ -12,7 +12,7 @@ export const metadata = {
   },
 
   description:
-    'BigChalkBox automates answer sheet grading, question paper moderation, and exam content creation for Indian universities. Grade 500 sheets in 15 minutes. Built by BCBX Innovations Private Limited.',
+    "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
 
   authors: [{ name: 'BCBX Innovations Private Limited', url: 'https://bigchalkbox.com' }],
   creator: 'BCBX Innovations Private Limited',
@@ -24,7 +24,7 @@ export const metadata = {
     siteName: 'BigChalkBox',
     title: 'BigChalkBox | AI Examination Suite for Indian Universities',
     description:
-      'Explore our suite of AI-powered educational tools: Answer Sheet Evaluation Answer Sheet Checking, Question Paper Moderation, Question Paper Generation, Teacher Notes, and Exam Prep.',
+      "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
     url: 'https://bigchalkbox.com',
     images: [
       {
@@ -40,7 +40,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'BigChalkBox | AI Examination Suite for Indian Universities',
     description:
-      'Explore our suite of AI-powered educational tools: Answer Sheet Evaluation Answer Sheet Checking, Question Paper Moderation, Question Paper Generation, Teacher Notes, and Exam Prep.',
+      "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
     images: ['/logo/og-image.png'],
   },
 
