@@ -8,11 +8,11 @@ import SiteFooter from '../../../components/shared/SiteFooter'
 import BookDemoForm from '../../../components/BookDemoForm'
 
 const FAQS = [
-  { q: 'How does the AI know our specific syllabus?', a: 'You simply upload your unit-wise syllabus document during setup. The generator maps every topic and ensures questions are drawn proportionately without skipping or over-testing any unit.' },
-  { q: 'Can we control the difficulty level of the paper?', a: 'Yes. You can define exact ratios for Easy, Medium, and Hard questions. The AI respects this cognitive load across the entire paper and within specific sections.' },
-  { q: 'What happens if a question was used last year?', a: 'Our Anti-Repeat Engine cross-references your institutional question bank. If a question or a very close variant was used in recent exams, it is automatically excluded.' },
-  { q: 'Can faculty review and edit the generated questions?', a: 'Absolutely. The AI generates the first draft in seconds, but every question can be individually edited, swapped for an alternative, or regenerated before final approval.' },
-  { q: 'What formats can we export the final paper in?', a: 'Papers can be exported in beautifully formatted Word documents, PDFs, or plain text, complete with marks and Bloom\'s taxonomy tags.' },
+  { q: 'How does the AI know our specific syllabus?', a: "You upload the syllabus, and BigChalkBox reads its units and outcomes. The blueprint sets each unit's share of the paper, totalling 100%." },
+  { q: 'Can we control the difficulty level of the paper?', a: "Yes. The blueprint sets the easy, medium and hard split, and the Bloom's split, each totalling 100%." },
+  { q: 'Can we get two versions of the paper?', a: 'Yes. BigChalkBox generates Set A and Set B.' },
+  { q: 'Can faculty review and edit the generated questions?', a: 'Yes. Faculty review and approve each question.' },
+  { q: 'What does the final paper look like?', a: 'A printable paper with marks and the course outcome where mapped.' },
 ]
 
 const Reveal = ({ children, delay = 0 }) => (
@@ -53,12 +53,12 @@ export default function QPGenerationPage() {
               <Reveal delay={0.05}>
                 <h1 style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(2.5rem, 4.5vw, 4.5rem)', fontWeight: 700, lineHeight: 1.05, letterSpacing: '-0.04em', marginBottom: '1.5rem' }}>
                   Syllabus-perfect exams.<br />
-                  <span style={{ color: 'var(--color-gold)' }}>Generated in seconds.</span>
+                  <span style={{ color: 'var(--color-gold)' }}>Built from your blueprint.</span>
                 </h1>
               </Reveal>
               <Reveal delay={0.1}>
                 <p style={{ fontSize: '1.15rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.75, maxWidth: '480px', marginBottom: '2.5rem' }}>
-                  Define your syllabus, difficulty curve, and Bloom's targets. Question Paper Generation produces a complete, balanced, anti-repeat question bank automatically.
+                  Set the syllabus and a blueprint with an easy, medium and hard split, Bloom's levels and a share per unit. Get Set A and Set B in ten question formats.
                 </p>
               </Reveal>
               <Reveal delay={0.15}>
@@ -85,13 +85,13 @@ export default function QPGenerationPage() {
               <div style={{ background: 'var(--color-cream)', border: '1px solid var(--color-border)', borderRadius: '1.5rem', overflow: 'hidden', boxShadow: '0 24px 64px rgba(0,0,0,0.06)' }}>
                 <div style={{ background: 'var(--color-cream-dark)', borderBottom: '1px solid var(--color-border)', padding: '0.875rem 1.25rem', display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
                   {['#fe5f57','#febb2c','#27c840'].map((c, i) => <span key={i} style={{ width: 10, height: 10, borderRadius: '50%', background: c }} />)}
-                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-slate)', marginLeft: '0.75rem' }}>QP Generator · Configuration</span>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-slate)', marginLeft: '0.75rem' }}>QP Generator · Configuration · Illustrative</span>
                 </div>
                 <div style={{ padding: '1.5rem' }}>
                   {[
                     { label: 'Subject', value: 'Data Structures and Algorithms', icon: 'library_books' },
                     { label: 'Total Marks', value: '100 marks · 3 hours', icon: 'timer' },
-                    { label: "Bloom's Target", value: 'LOT 30% · HOT 70%', icon: 'psychology' },
+                    { label: "Bloom's split", value: 'Set in the blueprint', icon: 'psychology' },
                     { label: 'Difficulty', value: 'Easy 20% · Medium 50% · Hard 30%', icon: 'bar_chart' },
                     { label: 'Format', value: '5 Parts · OR-choice sections A–E', icon: 'format_list_numbered' },
                   ].map((r, i) => (
@@ -107,7 +107,7 @@ export default function QPGenerationPage() {
                     <span className="material-symbols-outlined" style={{ fontSize: '1.25rem', color: 'var(--color-gold)', animation: 'spin 2s linear infinite' }}>autorenew</span>
                     <div>
                       <div style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--color-ink)' }}>Generating question bank…</div>
-                      <div style={{ fontSize: '0.7rem', color: 'var(--color-ink-soft)', fontWeight: 500 }}>35 unique questions · Anti-repeat verified</div>
+                      <div style={{ fontSize: '0.7rem', color: 'var(--color-ink-soft)', fontWeight: 500 }}>35 unique questions</div>
                     </div>
                   </div>
                 </div>
@@ -141,17 +141,17 @@ export default function QPGenerationPage() {
           <Reveal>
             <div style={{ textAlign: 'center', marginBottom: '4.5rem' }}>
               <h2 style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(2rem,4vw,3rem)', fontWeight: 700, lineHeight: 1.15, letterSpacing: '-0.025em', marginBottom: '1rem' }}>Everything you need. <br />Nothing you don't.</h2>
-              <p style={{ color: 'var(--color-ink-soft)', fontSize: '1.05rem', fontWeight: 500, lineHeight: 1.7, maxWidth: '480px', margin: '0 auto' }}>Produce examination-ready question banks without ever starting from scratch.</p>
+              <p style={{ color: 'var(--color-ink-soft)', fontSize: '1.05rem', fontWeight: 500, lineHeight: 1.7, maxWidth: '480px', margin: '0 auto' }}>Build papers from a blueprint instead of starting from scratch.</p>
             </div>
           </Reveal>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: '1.5rem' }}>
             {[
-              { icon: 'library_books', title: 'Syllabus-Aware Generation', desc: 'Upload your unit-wise syllabus. Question Paper Generation draws questions proportionately from every topic — no unit gets over-tested or ignored.' },
-              { icon: 'psychology', title: "Bloom's Level Control", desc: 'Set your HOT/LOT percentages. The generator distributes questions across Remember, Understand, Apply, Analyse, and Evaluate instantly.' },
-              { icon: 'block', title: 'Anti-Repeat Engine', desc: 'Cross-references your institutional question bank. If a question was used in previous years, it is excluded from the new paper.' },
-              { icon: 'tune', title: 'Difficulty Curve Builder', desc: 'Define easy/medium/hard ratios per section. The generator respects the cognitive load across the entire paper.' },
-              { icon: 'download', title: 'Export-Ready Output', desc: "Questions export in formatted Word, PDF, or plain text — with marks, Bloom's level, and topic tags pre-attached." },
-              { icon: 'edit', title: 'Human-in-the-Loop', desc: 'Every generated question can be individually edited, swapped, or regenerated before the final faculty sign-off.' },
+              { icon: 'library_books', title: 'Syllabus-Aware Generation', desc: "Upload the syllabus; its units and outcomes are read, and the blueprint sets each unit's share." },
+              { icon: 'psychology', title: "Bloom's Level Control", desc: "Set the Bloom's split in the blueprint." },
+              { icon: 'block', title: 'Set A and Set B', desc: 'BigChalkBox generates Set A and Set B.' },
+              { icon: 'tune', title: 'Difficulty Curve Builder', desc: 'Set the easy, medium and hard split; each split totals 100%.' },
+              { icon: 'download', title: 'Export-Ready Output', desc: 'A printable paper with marks and the course outcome where mapped.' },
+              { icon: 'edit', title: 'Human-in-the-Loop', desc: 'Faculty review and approve each question.' },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.07}>
                 <motion.div whileHover={{ y: -4, borderColor: `var(--color-gold)`, boxShadow: '0 12px 36px rgba(0,0,0,0.04)' }}

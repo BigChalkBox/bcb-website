@@ -100,7 +100,7 @@ export default function BlogPage({ articles }) {
                         </Reveal>
                         <Reveal delay={0.1}>
                             <p style={{ fontSize: '1.25rem', color: 'rgba(255,255,255,0.7)', fontWeight: 500, lineHeight: 1.6, marginBottom: '3rem', maxWidth: '600px', margin: '0 auto 3rem' }}>
-                                See how the Big Chalk Box suite evaluates real student answer sheets against your rubric live.
+                                See how the BigChalkBox suite marks answer sheets against your rubric.
                             </p>
                         </Reveal>
                         <Reveal delay={0.2}>

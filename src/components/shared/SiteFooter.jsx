@@ -67,7 +67,7 @@ export default function SiteFooter() {
                             <span className="nav-logo-text-solid" style={{ fontFamily: "'Amaranth', sans-serif" }}><span className="accent">Big</span>Chalk<span className="accent">Box</span></span>
                         </Link>
                         <p className="ft-brand-desc">
-                            Comprehensive EdTech Automation Suite. Powering institutions with AI-driven grading, moderation, and content generation.
+                            An examination suite for universities and colleges: Question Bank, paper generation, evaluation and reports.
                         </p>
                         
                         <img

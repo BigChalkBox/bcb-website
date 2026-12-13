@@ -18,10 +18,10 @@ const Reveal = ({ children, delay = 0, className = "" }) => (
 )
 
 const stats = [
-  { value: '1000s', label: 'OF HOURS SAVED' },
-  { value: '500+', label: 'SHEETS IN PARALLEL' },
-  { value: '10x', label: 'FASTER EVALUATION' },
-  { value: '100%', label: 'SYLLABUS ALIGNED' },
+  { value: '4', label: 'PARTS IN ONE SUITE' },
+  { value: '10', label: 'QUESTION FORMATS' },
+  { value: '8', label: 'REPORTS' },
+  { value: 'Faculty', label: 'KEEP THE FINAL SAY' },
 ]
 
 const dnaList = [
@@ -33,12 +33,12 @@ const dnaList = [
   {
     num: '02',
     title: 'DEEP TECH, SIMPLE UX',
-    desc: 'We handle the complex AI behind the scenes, so the end-user just clicks a button.',
+    desc: 'We handle the AI behind the scenes so faculty can focus on academic judgment.',
   },
   {
     num: '03',
     title: 'BUILT IN INDIA, FOR THE WORLD',
-    desc: 'Engineering world-class solutions locally with a vision for global scale. We solve local problems with global standards.',
+    desc: 'Built in India for Indian universities and colleges.',
   },
 ]
 
@@ -61,7 +61,7 @@ export default function AboutPage() {
             <Reveal delay={0.1}>
               <div style={{ maxWidth: '600px', marginLeft: 'auto' }}>
                 <p style={{ fontSize: '1.25rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.7, marginBottom: '2rem' }}>
-                  An EdTech engineering company solving the hardest, most tedious problems in education so teachers can get back to teaching.
+                  An EdTech engineering company building tools that take the tedious parts of exams off teachers' desks.
                 </p>
                 <div style={{ height: '1px', width: '100%', background: 'var(--color-border)' }} />
               </div>
@@ -143,7 +143,7 @@ export default function AboutPage() {
                       <h3 style={{ fontSize: '1.25rem', fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--color-ink)' }}>Our Mission</h3>
                     </div>
                     <p style={{ fontSize: '1.5rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.6, margin: 0 }}>
-                      We build deep-tech solutions (like advanced OCR and LLM-based evaluation) to automate the most grueling parts of an educator's job.
+                      We build AI tools that read handwritten answer sheets and mark them against a rubric.
                     </p>
                   </div>
                 </Reveal>
@@ -155,7 +155,7 @@ export default function AboutPage() {
                       <h3 style={{ fontSize: '1.25rem', fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--color-ink)' }}>Our Approach</h3>
                     </div>
                     <p style={{ fontSize: '1.5rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.6, margin: 0 }}>
-                      Pilot-first, educator-driven. We don't build in a vacuum. We sit with universities and schools to co-develop tools that actually work in the real world.
+                      Pilot-first, educator-driven. We don't build in a vacuum. We build with feedback from faculty and exam staff.
                     </p>
                   </div>
                 </Reveal>

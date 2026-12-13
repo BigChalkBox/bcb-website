@@ -22,23 +22,19 @@ const FadeIn = ({ children, delay = 0, className = "" }) => (
 const packages = [
     {
         name: 'Question Paper Moderation',
-        desc: 'Automated quality audits for your question papers before sign-off.',
+        desc: 'Question paper moderation.',
         volume: '₹400',
         volumeLabel: '+ GST / paper',
         cta: 'Book a Demo',
         ctaStyle: 'default',
         label: 'Features',
         features: [
-            { name: 'AI-assisted review for syllabus coverage', included: true },
-            { name: "Difficulty balance & Bloom's verification", included: true },
-            { name: 'Flags gaps, overlaps, and structural issues', included: true },
-            { name: 'Sample Answers (releasing Sept 2026)', included: true },
-            { name: 'Marking Rubrics (releasing Sept 2026)', included: true },
+            { name: 'Book a demo to see it on your own papers', included: true },
         ],
     },
     {
         name: 'Question Paper Generation',
-        desc: 'Instantly create curriculum-aligned question papers.',
+        desc: 'Create question papers from a syllabus and a blueprint.',
         volume: '₹400',
         volumeLabel: '+ GST / paper',
         cta: 'Book a Demo',
@@ -46,26 +42,22 @@ const packages = [
         featured: true,
         label: 'Features',
         features: [
-            { name: 'End-to-end AI generation aligned to syllabus', included: true },
-            { name: "Configurable by section, difficulty, & Bloom's", included: true },
-            { name: 'Sample Answers for every question', included: true },
-            { name: 'Marking Rubrics with criterion descriptors', included: true },
-            { name: 'Print-ready output in institutional format', included: true },
+            { name: 'Generated from your syllabus and blueprint', included: true },
+            { name: "Configurable by difficulty and Bloom's level", included: true },
+            { name: 'Printable paper with marks and the course outcome where mapped', included: true },
         ],
     },
     {
         name: 'Evaluation Module',
-        desc: 'Automated AI evaluation for handwritten assessments.',
+        desc: 'Evaluation of scanned handwritten answer sheets against the rubric.',
         volume: 'Custom',
         volumeLabel: 'pricing',
         cta: 'Contact Us',
         ctaStyle: 'default',
         label: 'Features',
         features: [
-            { name: 'QP, sample answers, & rubrics flow in directly', included: true },
             { name: 'Faculty upload student scripts for AI evaluation', included: true },
-            { name: 'Per-sheet, per-question scores with feedback', included: true },
-            { name: 'Seamlessly connected to Question Paper Generation', included: true },
+            { name: 'Marks and reasons annotated on the scan', included: true },
         ],
     },
 ]
@@ -76,16 +68,12 @@ const faqData = [
         answer: 'Pricing is based on your chosen package and institution size. Contact us for a custom quote — we\'ll tailor it to your volume and requirements.',
     },
     {
-        question: 'Is there a free pilot?',
-        answer: 'Yes. We offer a free pilot where you can test the Answer Sheet Evaluation system with your real question papers and answer sheets before committing. No credit card required.',
-    },
-    {
-        question: 'Can I upgrade my package later?',
-        answer: 'Absolutely. Start with Starter and upgrade as you grow. Your setup, rubrics, and evaluation data all carry over seamlessly.',
+        question: 'Can we see it on our own papers?',
+        answer: 'Yes. Book a demo and we will show it on your question paper and answer sheets.',
     },
     {
         question: 'Do you offer institutional discounts?',
-        answer: 'Yes. We offer volume discounts for institutions with large faculty teams or multiple departments. Contact us for a custom pricing plan.',
+        answer: 'Contact us for institutional pricing.',
     },
 ]
 

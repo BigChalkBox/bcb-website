@@ -23,27 +23,27 @@ import FAQSection from '../FAQSection'
 const MORPHING_TEXTS = [
     "Generate Smarter Questions",
     "Moderate with Confidence",
-    "Evaluate Without Bias"
+    "Evaluate Against the Rubric"
 ];
 
 const STAKEHOLDERS = [
     {
         title: "For Educators",
         icon: <UserCircle size={28} />,
-        desc: "Stop drowning in paperwork. BigChalkBox gives you AI tools to generate curriculum-aligned question papers, audit them for quality, and evaluate handwritten answers. All in one place.",
-        points: ["AI-powered question creation", "Automated quality checks", "Instant answer evaluation"]
+        desc: "BigChalkBox gives you AI tools to generate question papers from a blueprint and evaluate handwritten answers against the rubric. All in one place.",
+        points: ["Question papers from a blueprint", "Duplicates caught", "Rubric-based evaluation"]
     },
     {
         title: "For Institutions",
         icon: <Building2 size={28} />,
-        desc: "Transform your entire examination workflow. From generating NAAC-compliant question papers to moderating quality and evaluating hundreds of scripts, BigChalkBox scales with your institution.",
-        points: ["End-to-end exam automation", "NAAC & IQAC ready", "Zero bias, full consistency"]
+        desc: "From generating question papers to evaluating handwritten scripts and building CO-PO reports, BigChalkBox supports your exam cycle.",
+        points: ["Four parts, one suite", "CO and CO-PO mapping reports", "Every mark change logged"]
     },
     {
         title: "For Students",
         icon: <GraduationCap size={28} />,
-        desc: "Benefit from exams that are fair, thorough, and scientifically structured. BigChalkBox ensures every question paper is balanced and every answer is evaluated without human bias.",
-        points: ["Fairer, balanced exams", "Transparent evaluation", "Faster results"]
+        desc: "Every answer is marked against the same rubric, and faculty review the marks.",
+        points: ["Balanced papers from a blueprint", "Marks and reasons on the scan", "Faculty keep the final say"]
     }
 ];
 
@@ -100,21 +100,21 @@ export default function LandingPage() {
             name: 'Question Paper Generation', 
             desc: 'AI Creation Engine', 
             icon: <BrainCircuit size={20} strokeWidth={2} />,
-            details: 'Generate perfectly structured, Bloom\'s Taxonomy-aligned question papers in seconds. No more hours spent drafting from scratch.'
+            details: "Generate a question paper from your syllabus and a blueprint: easy/medium/hard split, Bloom's levels and a share per unit."
         },
         { 
             id: 'qpmod', 
             name: 'Question Paper Moderation', 
             desc: 'Automated Quality Audit', 
             icon: <SearchCheck size={20} strokeWidth={2} />,
-            details: 'Run a 10-point AI audit on every question paper before it reaches students. Catch errors, imbalance, and out-of-syllabus questions instantly.'
+            details: 'Question paper moderation from BigChalkBox.'
         },
         { 
             id: 'dases', 
             name: 'Answer Sheet Evaluation', 
             desc: 'AI Answer Evaluation', 
             icon: <FileSignature size={20} strokeWidth={2} />,
-            details: 'Every handwritten script is evaluated against a fixed AI rubric, ensuring every student is judged on merit alone. Results in minutes, not weeks.'
+            details: "Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark."
         }
     ]
     const [activeProductIdx, setActiveProductIdx] = useState(0)
@@ -328,7 +328,7 @@ export default function LandingPage() {
                         </motion.h1>
 
                         <motion.p variants={fadeUp} className="hero-subhead mt-6 text-lg text-[var(--color-cream-dark)] opacity-90 max-w-xl leading-relaxed">
-                            BigChalkBox automates the entire examination process. AI-powered question generation, quality moderation and unbiased answer evaluation. Built for modern universities.
+                            An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.
                         </motion.p>
                         
                         <motion.div variants={fadeUp}>
@@ -427,8 +427,7 @@ export default function LandingPage() {
                 </div>
 
                 <div className="shell hero-bot">
-                    <span>Working since 2023</span>
-                    <span className="hb-mid">Built for universities, worldwide</span>
+                    <span className="hb-mid">Built for universities and colleges</span>
                     <span className="hb-right">Scroll to explore <ArrowRight size={12} style={{ transform: 'rotate(90deg)' }} /></span>
                 </div>
             </section>
@@ -473,7 +472,7 @@ export default function LandingPage() {
                         transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                     >
                         <h2 className="si-heading">
-                            Three AI modules. One unified platform. Covering every step: from crafting the perfect question paper to delivering bias-free results at scale.
+                            Four parts, one suite: Question Bank, Paper Generation, Evaluation and Reports. Faculty keep the final say on every mark.
                         </h2>
                         
                         <div className="si-footer">
@@ -580,9 +579,9 @@ export default function LandingPage() {
                                 </div>
                                 <div className="wk-bot mt-auto">
                                     <h3 className="wk-h3">Answer Sheet Evaluation</h3>
-                                    <p className="wk-p">Slash grading time from weeks to minutes. Deliver perfectly accurate, unbiased results for handwritten assessments while eliminating human error.</p>
+                                    <p className="wk-p">Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.</p>
                                     <div className="wk-tags">
-                                        <span className="tag-chip"><CheckCircle size={16} /> Grades in minutes</span>
+                                        <span className="tag-chip"><CheckCircle size={16} /> Marked against your rubric</span>
                                         <span className="tag-chip"><CheckCircle size={16} /> Objective rubrics</span>
                                         <span className="tag-chip"><CheckCircle size={16} /> Question-level feedback</span>
                                     </div>
@@ -615,7 +614,7 @@ export default function LandingPage() {
                             </div>
                             <div className="wk-bot relative z-10 pointer-events-none">
                                 <h3 className="wk-h3">Question Paper Moderation</h3>
-                                <p className="wk-p">Never publish a flawed exam again. Automatically audit your question papers to guarantee perfect syllabus coverage and flawless difficulty balance.</p>
+                                <p className="wk-p">Question paper moderation from BigChalkBox.</p>
                                 <div className="wk-tags mb-6">
                                     <span className="tag-chip">Repetitive checks</span>
                                     <span className="tag-chip">Difficulty scoring</span>
@@ -641,7 +640,7 @@ export default function LandingPage() {
                             </div>
                             <div className="wk-bot relative z-10 pointer-events-none">
                                 <h3 className="wk-h3">Question Paper Generation</h3>
-                                <p className="wk-p">Generate high-quality, perfectly balanced question papers in seconds instead of hours. Fully aligned with your curriculum and ready for the classroom.</p>
+                                <p className="wk-p">Generate a question paper from your syllabus and a blueprint: easy/medium/hard split, Bloom's levels and a share per unit.</p>
                                 <div className="wk-tags mb-6">
                                     <span className="tag-chip">Blueprint-aligned</span>
                                     <span className="tag-chip">Bloom's Taxonomy</span>
@@ -665,9 +664,9 @@ export default function LandingPage() {
                     <div className="cta-banner__text">
                         <h2 className="cta-banner__h2">
                             Generate. Moderate. Evaluate.<br/>
-                            <span className="cta-banner__accent">The complete exam lifecycle, automated.</span>
+                            <span className="cta-banner__accent">The exam cycle, in one suite.</span>
                         </h2>
-                        <p className="cta-banner__sub">Forward-thinking institutions trust BigChalkBox to create flawless question papers, audit them for quality, and evaluate thousands of answer sheets. All with AI precision that no manual process can match.</p>
+                        <p className="cta-banner__sub">Generate question papers from a blueprint, mark handwritten answer sheets against the rubric, and get eight reports, with faculty keeping the final say.</p>
                     </div>
                     <div className="cta-banner__btns">
                         <Link href="#book-demo" className="cta-banner__btn cta-banner__btn--primary">Book a Free Demo</Link>
@@ -820,10 +819,10 @@ export default function LandingPage() {
                             Stop managing exams manually.<br/>
                             <span className="cta-banner__accent">Let BigChalkBox run the full cycle.</span>
                         </h2>
-                        <p className="cta-banner__sub">10K+ answer sheets evaluated. 500+ question papers generated & moderated. Trusted by 150+ leading educators worldwide. Your institution is next.</p>
+                        <p className="cta-banner__sub">Let BigChalkBox handle the reading and first marking; faculty keep the final say on every mark.</p>
                     </div>
                     <div className="cta-banner__btns">
-                        <Link href="#book-demo" className="cta-banner__btn cta-banner__btn--primary">Book a Free Pilot</Link>
+                        <Link href="#book-demo" className="cta-banner__btn cta-banner__btn--primary">Book a Free Demo</Link>
                         <Link href="/pricing" className="cta-banner__btn cta-banner__btn--ghost">View Pricing</Link>
                     </div>
                 </div>

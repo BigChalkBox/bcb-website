@@ -20,15 +20,15 @@ const Reveal = ({ children, delay = 0, className = "" }) => (
 
 const PERKS = [
   { icon: 'bolt', title: 'Ship on Day 1', desc: 'No multi-week onboarding or red tape. You will push code to production on your first day.' },
-  { icon: 'memory', title: 'Hard AI Problems', desc: 'We aren\'t an OpenAI wrapper. You will build proprietary OCR, NLP models, and evaluation algorithms.' },
+  { icon: 'memory', title: 'Hard AI Problems', desc: 'You will work on OCR, NLP and evaluation problems.' },
   { icon: 'terminal', title: 'Modern Stack', desc: 'Next.js, Python, custom LLMs. Zero legacy spaghetti code to maintain.' },
-  { icon: 'monitoring', title: 'Massive Scale', desc: 'Our systems process hundreds of thousands of documents. Your code immediately impacts millions of users.' },
+  { icon: 'monitoring', title: 'Massive Scale', desc: 'Your code reaches real exam workflows.' },
   { icon: 'block', title: 'No BS Meetings', desc: 'We operate on a maker schedule. Async-first communication so you have uninterrupted blocks to actually code.' },
   { icon: 'groups', title: 'High Talent Density', desc: 'You will work exclusively alongside senior, highly-focused engineers. No hand-holding, just execution.' },
 ]
 
 const INTERN_DETAILS = {
-  about: "BCBX Innovations Pvt. Ltd. builds BigChalkBox, an AI examination suite used by universities and educational institutions across India. The platform automates core academic workflows, including question paper generation, question paper moderation, and answer sheet evaluation, turning tasks that once took hours into results delivered in minutes. Our mission is to bring speed, consistency, and fairness to academic assessment by applying AI to real institutional workflows at scale.",
+  about: "BCBX Innovations Pvt. Ltd. builds BigChalkBox, an AI examination suite for universities and colleges in India. The platform automates core academic workflows, including question paper generation and answer sheet evaluation. Our mission is to bring speed, consistency, and fairness to academic assessment by applying AI to real institutional workflows at scale.",
   overview: "We are looking for an AI Engineering Intern to help build and deploy the AI systems behind BigChalkBox. You will work on real datasets and production use cases spanning LLMs, multimodal AI, document processing, evaluation pipelines, and model deployment. The work includes building and testing AI pipelines, experimenting with models, analyzing failures, and integrating AI systems directly into our products. As the platform grows, you'll also get exposure to newer areas we're building into the suite, from secure digital assessments and richer performance analytics to AI-assisted content workflows for lectures and study material.",
   responsibilities: [
     "Build and improve AI/ML pipelines for academic use cases.",
@@ -90,7 +90,7 @@ const ROLES = [
     location: 'Remote (Global)',
     type: 'Full-time',
     status: 'Filled',
-    desc: 'Train and fine-tune models for handwritten text recognition (HTR) and semantic evaluation algorithms.'
+    desc: 'Train and fine-tune models for handwritten text recognition (HTR) and evaluation algorithms.'
   },
   {
     title: 'Product Designer (UI/UX)',
@@ -162,7 +162,7 @@ export default function CareersPage() {
             <Reveal delay={0.2}>
               <div style={{ maxWidth: '600px' }}>
                 <p style={{ fontSize: '1.25rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.7, margin: 0 }}>
-                  We are a lean, engineering-first deep tech company. We hire builders who want to solve the hardest problems in EdTech and ship tools that millions of students and teachers will rely on.
+                  We are a lean, engineering-first deep tech company. We hire builders who want to solve the hardest problems in EdTech and ship tools that students and teachers rely on at exam time.
                 </p>
               </div>
             </Reveal>

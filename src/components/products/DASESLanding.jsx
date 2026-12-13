@@ -68,9 +68,9 @@ export default function DASESLanding() {
     }, []);
 
     const workflowSteps = [
-        { title: "Upload & Scan", desc: "Bulk upload scanned answer sheet PDFs from a document scanner or phone camera." },
-        { title: "AI Evaluation", desc: "Our engine reads handwriting, maps answers to questions, and scores against your rubric." },
-        { title: "Review & Publish", desc: "Verify scores and share results with students." }
+        { title: "Upload & Scan", desc: "Upload scanned answer sheets in a batch, one PDF per student." },
+        { title: "AI Evaluation", desc: "Each answer is read, matched to its question and marked against the rubric." },
+        { title: "Review & Publish", desc: "Faculty review the marks and reasons on the scan and change any mark; students see only their own results." }
     ]
 
     const faqData = [
@@ -92,7 +92,7 @@ export default function DASESLanding() {
         },
         {
             question: "Is student data secure?",
-            answer: "Yes. All data is <span class='hl'>encrypted at rest and in transit</span>. Role-based access control ensures students only see their own results, and faculty only access their own papers and submissions. Complete audit trails are maintained."
+            answer: "Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, sheet links expire, and the audit log records every mark change."
         }
     ]
 
@@ -112,8 +112,8 @@ export default function DASESLanding() {
                     <section className="lp-hero lp-hero-gradient">
                         <div className="lp-container" style={{ textAlign: 'center' }}>
                             <h1 className="lp-hero-title">
-                                Grade Handwritten Exams <br />
-                                <span className="lp-gradient-text">in Minutes, Not Days.</span>
+                                Handwritten answer sheets, <br />
+                                <span className="lp-gradient-text">marked against your rubric.</span>
                             </h1>
                             <p className="lp-hero-sub">
                                 Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.
@@ -134,8 +134,8 @@ export default function DASESLanding() {
                                             <span className="material-symbols-outlined" style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>edit_note</span>
                                         </div>
                                         <div>
-                                            <span className="label-small">No Manual Checking</span>
-                                            <span className="label-main">Reads Any Handwriting</span>
+                                            <span className="label-small">Faculty keep the final say</span>
+                                            <span className="label-main">Reads scanned handwritten sheets</span>
                                         </div>
                                     </div>
                                     <div className="lp-float-badge lp-float-right">
@@ -147,7 +147,15 @@ export default function DASESLanding() {
                                             <span className="label-main">Detailed Remarks</span>
                                         </div>
                                     </div>
-
+                                    <div className="lp-float-badge lp-float-bottom-left">
+                                        <div className="icon-box" style={{ background: 'rgba(239, 246, 255, 1)', color: '#3b82f6' }}>
+                                            <span className="material-symbols-outlined" style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>bolt</span>
+                                        </div>
+                                        <div>
+                                            <span className="label-small">One PDF per student</span>
+                                            <span className="label-main">Uploaded in a batch</span>
+                                        </div>
+                                    </div>
                                 </div>
                                 <p style={{
                                     fontSize: '0.65rem',
@@ -171,7 +179,7 @@ export default function DASESLanding() {
                             <FadeIn>
                                 <h2>
                                     Grading descriptive answers takes days of valuable teaching time. <br />
-                                    <span className="highlight">Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.</span>
+                                    <span className="highlight">BigChalkBox marks each answer against the rubric, so faculty review marks instead of reading from scratch</span>
                                 </h2>
                             </FadeIn>
                         </div>
@@ -193,7 +201,8 @@ export default function DASESLanding() {
                                         <span className="material-symbols-outlined" style={{ fontSize: '2rem', fontWeight: 'bold' }}>rate_review</span>
                                     </div>
                                     <h3>Marks and Reasons on the Scan</h3>
-                                    <p>Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.</p>
+                                    <p>Marks and reasons are annotated on the scan, and each student's report includes the marked sheet.</p>
+                                    <p style={{ fontSize: '0.75rem', opacity: 0.7, marginTop: '0.75rem' }}><em>Illustrative.</em></p>
                                     <div className="lp-blockquote">
                                         <span className="hl">Q3:</span> &quot;Bubble sort compares adjacent elements and swaps them if they are in wrong order...&quot;<br />
                                         <span style={{ color: 'var(--accent)', fontWeight: 700 }}>✓ Concept: 4/4</span> · <span style={{ color: '#eab308', fontWeight: 700 }}>⚠ Complexity: 1/2</span> · <span style={{ fontWeight: 600 }}>Score: 8/10</span>
@@ -205,12 +214,10 @@ export default function DASESLanding() {
                                     <div className="lp-card-icon" style={{ background: 'rgba(20, 90, 56, 0.1)', color: 'var(--accent)' }}>
                                         <span className="material-symbols-outlined" style={{ fontSize: '2rem', fontWeight: 'bold' }}>fact_check</span>
                                     </div>
-                                    <h3>Standardised Rubrics</h3>
-                                    <p>Each answer is marked against the rubric, criterion by criterion.</p>
+                                    <h3>Marking against your rubric</h3>
+                                    <p>Each answer is marked criterion by criterion; faculty can change any mark, and the first AI mark stays on record.</p>
                                     <ul className="lp-checklist" style={{ marginTop: '1rem' }}>
                                         <li><span className="material-symbols-outlined">check_circle</span> Criterion-Based Scoring</li>
-                                        <li><span className="material-symbols-outlined">check_circle</span> Partial Credit Logic</li>
-                                        <li><span className="material-symbols-outlined">check_circle</span> Multiple Answer Variants</li>
                                     </ul>
                                 </div>
 
@@ -272,9 +279,11 @@ export default function DASESLanding() {
                     < section className="lp-cta" >
                         <FadeIn className="lp-container">
                             <h2>
-                                Ready to stop grading <br />
-                                <span className="lp-gradient-text">and start evaluating?</span>
+                                See it on your own papers
                             </h2>
+                            <p>
+                                Book a demo to see Answer Sheet Evaluation mark your own answer sheets.
+                            </p>
                             <div className="lp-cta-buttons">
                                 <Link href="/#contact"><button className="lp-btn-primary">Book a Free Demo</button></Link>
                                 <Link href="/solutions"><button className="lp-btn-secondary">Explore Solutions</button></Link>

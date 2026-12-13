@@ -21,28 +21,28 @@ const solutionCards = [
     {
         icon: 'magic_button',
         title: 'Automated Question Paper Generation',
-        desc: 'Create syllabus-aligned question papers with one click. Complete support for complex math, diagrams, and varying difficulty levels.',
+        desc: 'Create question papers from a syllabus and a blueprint, with tables and drawn diagrams where needed.',
         tag: 'Generation',
         link: '/products/qp-generation'
     },
     {
         icon: 'document_scanner',
         title: 'Multi-Format Assembly',
-        desc: 'Compile, format, and export exam papers instantly to PDF or LaTeX. Eliminate hours of manual formatting in word processors.',
+        desc: 'A printable paper with marks and the course outcome where mapped.',
         tag: 'Generation',
         link: '/products/qp-generation'
     },
     {
         icon: 'psychology',
         title: 'Cognitive Level Analysis',
-        desc: 'Automatically map questions to Bloom\'s Taxonomy to ensure a balanced exam that tests both memory and critical thinking.',
+        desc: "Each question shows its Bloom's level and difficulty.",
         tag: 'Moderation',
         link: '/products/qp-moderation'
     },
     {
         icon: 'rule',
-        title: 'Pre-Exam Error Detection',
-        desc: 'AI flags ambiguous phrasing, duplicate questions, and mismatched marks before the paper ever reaches the students.',
+        title: 'Duplicates caught',
+        desc: 'The Question Bank catches duplicate questions, and faculty review and approve each question.',
         tag: 'Moderation',
         link: '/products/qp-moderation'
     },
@@ -55,22 +55,22 @@ const solutionCards = [
     },
     {
         icon: 'auto_awesome',
-        title: 'Dynamic Rubric Engine',
-        desc: 'Provide model answers and let AI instantly generate detailed, criterion-based rubrics. Supports multiple valid approaches per question.',
+        title: 'Rubric marking',
+        desc: 'Each answer is marked against the rubric, criterion by criterion, with marks and reasons on the scan.',
         tag: 'Evaluation',
         link: '/products/dases'
     },
     {
         icon: 'bolt',
         title: 'Parallel Grading at Scale',
-        desc: 'Process up to 500 answer sheets simultaneously. Each sheet is scored, annotated, and ready for review in under 15 seconds.',
+        desc: "Handwritten answer sheets marked against the rubric, criterion by criterion, with marks and reasons on the scan. Faculty can change any mark.",
         tag: 'Evaluation',
         link: '/products/dases'
     },
     {
         icon: 'query_stats',
         title: 'Actionable Analytics',
-        desc: 'Generate branded reports with deep score breakdowns and criterion-level feedback to close the learning loop for students.',
+        desc: 'Eight reports, including the student report with the marked sheet, question-wise analysis and CO-PO mapping.',
         tag: 'Reporting',
         link: '/products/dases'
     },
@@ -100,7 +100,7 @@ export default function SolutionsPage() {
                         <Reveal delay={0.2}>
                             <div style={{ maxWidth: '650px' }}>
                                 <p style={{ fontSize: '1.25rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.7, margin: 0 }}>
-                                    From intelligent question paper generation to AI-powered grading and student feedback, Big Chalk Box covers the complete assessment lifecycle so faculty can focus on what matters: teaching.
+                                    From question paper generation to evaluation and reports, BigChalkBox covers the exam cycle so faculty can focus on teaching.
                                 </p>
                             </div>
                         </Reveal>
@@ -128,10 +128,10 @@ export default function SolutionsPage() {
                     <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem' }}>
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.5rem' }}>
                             {[
-                                { value: '10x', label: 'FASTER PAPER CREATION' },
-                                { value: '100%', label: 'SYLLABUS ALIGNED' },
-                                { value: '98%', label: 'EVALUATION ACCURACY' },
-                                { value: '500+', label: 'SHEETS GRADED IN PARALLEL' }
+                                { value: '4', label: 'PARTS IN ONE SUITE' },
+                                { value: '10', label: 'QUESTION FORMATS' },
+                                { value: '8', label: 'REPORTS' },
+                                { value: 'Faculty', label: 'KEEP THE FINAL SAY' }
                             ].map((stat, idx) => (
                                 <Reveal key={idx} delay={idx * 0.1}>
                                     <div style={{ padding: '2rem 0', borderTop: '2px solid var(--color-ink)' }}>
@@ -157,7 +157,7 @@ export default function SolutionsPage() {
                                     A Complete Suite of EdTech Engineering Solutions
                                 </h2>
                                 <p style={{ fontSize: '1.25rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.6, margin: 0 }}>
-                                    Our core products—Generation, Moderation, and Evaluation—are broken down into high-performance modules that replace your entire assessment workflow. No patchwork of tools, just execution.
+                                    Four parts, one suite: Question Bank, Paper Generation, Evaluation and Reports. Faculty keep the final say on every mark.
                                 </p>
                             </div>
                         </Reveal>
@@ -203,7 +203,7 @@ export default function SolutionsPage() {
                         </Reveal>
                         <Reveal delay={0.1}>
                             <p style={{ fontSize: '1.25rem', color: 'rgba(255,255,255,0.7)', fontWeight: 500, lineHeight: 1.6, marginBottom: '3rem', maxWidth: '600px', margin: '0 auto 3rem' }}>
-                                See how the Big Chalk Box suite can save your faculty 40+ hours per exam cycle while giving students better, more actionable feedback.
+                                See how the BigChalkBox suite handles the reading and first marking, while faculty keep the final say.
                             </p>
                         </Reveal>
                         <Reveal delay={0.2}>
