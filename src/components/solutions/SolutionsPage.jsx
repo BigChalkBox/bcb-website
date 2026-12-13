@@ -49,7 +49,7 @@ const solutionCards = [
     {
         icon: 'visibility',
         title: 'Handwriting Intelligence',
-        desc: 'Advanced OCR reads complex handwritten student responses, including diagrams, equations, and margin notes with extremely high accuracy.',
+        desc: 'Reads scanned handwritten answers and matches each answer to its question.',
         tag: 'Evaluation',
         link: '/products/dases'
     },

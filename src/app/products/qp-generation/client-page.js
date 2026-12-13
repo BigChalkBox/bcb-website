@@ -52,7 +52,7 @@ export default function QPGenerationPage() {
               </Reveal>
               <Reveal delay={0.05}>
                 <h1 style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(2.5rem, 4.5vw, 4.5rem)', fontWeight: 700, lineHeight: 1.05, letterSpacing: '-0.04em', marginBottom: '1.5rem' }}>
-                  Syllabus-perfect exams.<br />
+                  Papers from your syllabus.<br />
                   <span style={{ color: 'var(--color-gold)' }}>Built from your blueprint.</span>
                 </h1>
               </Reveal>
@@ -150,7 +150,7 @@ export default function QPGenerationPage() {
               { icon: 'psychology', title: "Bloom's Level Control", desc: "Set the Bloom's split in the blueprint." },
               { icon: 'block', title: 'Set A and Set B', desc: 'BigChalkBox generates Set A and Set B.' },
               { icon: 'tune', title: 'Difficulty Curve Builder', desc: 'Set the easy, medium and hard split; each split totals 100%.' },
-              { icon: 'download', title: 'Export-Ready Output', desc: 'A printable paper with marks and the course outcome where mapped.' },
+              { icon: 'download', title: 'Printable Paper', desc: 'A printable paper with marks and the course outcome where mapped.' },
               { icon: 'edit', title: 'Human-in-the-Loop', desc: 'Faculty review and approve each question.' },
             ].map((f, i) => (
               <Reveal key={i} delay={i * 0.07}>

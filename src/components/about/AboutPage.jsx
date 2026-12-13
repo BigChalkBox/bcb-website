@@ -37,7 +37,7 @@ const dnaList = [
   },
   {
     num: '03',
-    title: 'BUILT IN INDIA, FOR THE WORLD',
+    title: 'BUILT IN INDIA',
     desc: 'Built in India for Indian universities and colleges.',
   },
 ]
@@ -155,7 +155,7 @@ export default function AboutPage() {
                       <h3 style={{ fontSize: '1.25rem', fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--color-ink)' }}>Our Approach</h3>
                     </div>
                     <p style={{ fontSize: '1.5rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.6, margin: 0 }}>
-                      Pilot-first, educator-driven. We don't build in a vacuum. We build with feedback from faculty and exam staff.
+                      Educator-driven. We don't build in a vacuum. We build with feedback from faculty and exam staff.
                     </p>
                   </div>
                 </Reveal>

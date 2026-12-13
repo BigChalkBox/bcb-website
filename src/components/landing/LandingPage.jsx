@@ -22,7 +22,7 @@ import FAQSection from '../FAQSection'
 
 const MORPHING_TEXTS = [
     "Generate Smarter Questions",
-    "Moderate with Confidence",
+    "Moderate Your Papers",
     "Evaluate Against the Rubric"
 ];
 

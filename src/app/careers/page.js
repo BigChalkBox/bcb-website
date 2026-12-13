@@ -22,7 +22,7 @@ const PERKS = [
   { icon: 'bolt', title: 'Ship on Day 1', desc: 'No multi-week onboarding or red tape. You will push code to production on your first day.' },
   { icon: 'memory', title: 'Hard AI Problems', desc: 'You will work on OCR, NLP and evaluation problems.' },
   { icon: 'terminal', title: 'Modern Stack', desc: 'Next.js, Python, custom LLMs. Zero legacy spaghetti code to maintain.' },
-  { icon: 'monitoring', title: 'Massive Scale', desc: 'Your code reaches real exam workflows.' },
+  { icon: 'monitoring', title: 'Real Exam Workflows', desc: 'Your code reaches real exam workflows.' },
   { icon: 'block', title: 'No BS Meetings', desc: 'We operate on a maker schedule. Async-first communication so you have uninterrupted blocks to actually code.' },
   { icon: 'groups', title: 'High Talent Density', desc: 'You will work exclusively alongside senior, highly-focused engineers. No hand-holding, just execution.' },
 ]

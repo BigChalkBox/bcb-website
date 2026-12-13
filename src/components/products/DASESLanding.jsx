@@ -144,7 +144,7 @@ export default function DASESLanding() {
                                         </div>
                                         <div>
                                             <span className="label-small">Per Question</span>
-                                            <span className="label-main">Detailed Remarks</span>
+                                            <span className="label-main">Marks and reasons</span>
                                         </div>
                                     </div>
                                     <div className="lp-float-badge lp-float-bottom-left">
@@ -297,7 +297,7 @@ export default function DASESLanding() {
                         <FadeIn className="lp-container" style={{ position: 'relative', zIndex: 1, textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
 
                             <h2 className="lp-faq-title" style={{ textAlign: 'center' }}>Frequently Asked Questions</h2>
-                            <p className="lp-faq-subtitle" style={{ textAlign: 'center' }}>Everything you need to know about the Answer Sheet Evaluation module, from accuracy to data security.</p>
+                            <p className="lp-faq-subtitle" style={{ textAlign: 'center' }}>Everything you need to know about the Answer Sheet Evaluation module, from marking to data security.</p>
 
                             <div className="lp-faq-list" style={{ textAlign: 'left', width: '100%' }}>
                                 {faqData.map((faq, idx) => {
