@@ -2,9 +2,9 @@
 import QPGenerationPage from './client-page'
 
 export const metadata = {
-    title: { absolute: "AI Question Paper Generator for Universities | BigChalkBox" },
+    title: { absolute: "Question Paper Generator: Blueprint, Set A/B | BigChalkBox" },
     description:
-        "Generate syllabus-perfect, Bloom's-balanced question papers with difficulty control, anti-repeat rules, and export-ready formatting using BigChalkBox.",
+        "Set a blueprint with an easy, medium and hard split, Bloom's levels and unit shares. Get Set A and Set B in ten question formats.",
     alternates: {
         canonical: 'https://bigchalkbox.com/products/qp-generation',
     },
