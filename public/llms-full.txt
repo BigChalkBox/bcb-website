@@ -106,6 +106,57 @@ No. The workbook uses plain formulas and no macros.
 #### Does BigChalkBox generate CO-PO reports?
 BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
 
+### Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend
+URL: https://bigchalkbox.com/blog/direct-and-indirect-attainment
+Updated: 2026-12-15
+
+Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students or others say, for example a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.
+
+#### What is the difference between direct and indirect attainment?
+Direct attainment comes from student performance in assessments such as exams, assignments and labs. Indirect attainment comes from opinion, such as a course-exit survey or alumni and employer feedback.
+
+#### Is indirect attainment required?
+This article does not claim that it is. Check the document of the framework your programme follows, and record what you adopt.
+
+#### How do I convert a survey to a level?
+One simple way: count the share of respondents who agree (4 or 5 on a 1 to 5 scale) for each outcome, then convert that share to a 0 to 3 level using the same bands as direct attainment. This is a convention, so record the rule you use.
+
+#### What weights should I use for direct and indirect attainment?
+This article recommends no ratio. Choose the weights, fix them before the exam, record the date they were approved and keep them across cohorts.
+
+#### Can the survey change a weak result?
+In the arithmetic, yes: the more weight the survey gets, the more it moves the blend. That is why the weights must be fixed before the results are known.
+
+#### Does the Excel workbook calculate the blend?
+Yes. Enter the indirect level for each CO and the direct weight on the Setup sheet, and the CO_Result sheet returns the blended CO attainment.
+
+#### Does BigChalkBox generate CO-PO reports?
+BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
+
+### Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example
+URL: https://bigchalkbox.com/blog/question-paper-blueprint-template
+Updated: 2026-12-15
+
+A question paper blueprint is a plan made before any question is written. It fixes three splits, each totalling 100%: easy, medium and hard; the Bloom's levels; and the share of marks per unit. Use the copyable tables below, fill them with your own numbers, then check the finished paper against them.
+
+#### What is a question paper blueprint?
+A question paper blueprint is a plan made before any question is written. It fixes the split of marks by difficulty, by Bloom's level and by unit, each totalling 100%.
+
+#### What should the easy, medium and hard split be?
+This article gives no figure. Decide the split with your course team, write it down before setting the paper, and apply it to every paper for the course.
+
+#### Do the shares have to total 100%?
+In this template, yes: each of the three splits totals 100% of the paper's marks. In BigChalkBox's blueprint, each split also totals 100%.
+
+#### Does a regulator require a blueprint?
+This article does not claim that one does. AICTE's 2018 policy describes using Bloom's levels to design and balance questions (pp.21-24); check current documents for what applies to your programme.
+
+#### Can I produce two versions of the paper from one blueprint?
+BigChalkBox can produce Set A and Set B.
+
+#### Does BigChalkBox build papers from a blueprint?
+Yes. You upload the syllabus, set the blueprint, review the per-question table, and review and approve each question.
+
 ### AI Grading vs Manual Grading: What Changes for Faculty
 URL: https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading
 Updated: 2026-12-09
