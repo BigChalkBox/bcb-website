@@ -799,7 +799,7 @@ export const articles = [
             },
             {
                 "heading": "What is a blueprint?",
-                "content": "<p>A blueprint is the plan for the paper before any question is chosen. It answers three questions: how hard, at what cognitive level, and from which units. Writing it down first makes the paper easier to defend later, because the questions are checked against a plan.</p>\n<p>Illustrative blueprint for a 100-mark paper (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Split</th>\n<th>Share</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Easy</td>\n<td>30%</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>50%</td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>20%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Share of marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>25%</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>25%</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>15%</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>15%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody></table>\n<p>Bloom&#39;s levels get their own split in the same way, also totalling 100%. For how to assign levels, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a>.</p>"
+                "content": "<p>A blueprint is the plan for the paper before any question is chosen. It answers three questions: how hard, at what cognitive level, and from which units. Writing it down first makes the paper easier to defend later, because the questions are checked against a plan.</p>\n<p>Illustrative blueprint for a 100-mark paper (<em>illustrative, not real data</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Split</th>\n<th>Share</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Easy</td>\n<td>30%</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>50%</td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>20%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Share of marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>25%</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>25%</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>15%</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>15%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody></table>\n<p>Bloom&#39;s levels get their own split in the same way, also totalling 100%. For how to assign levels, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a>.</p>\n<p>To draft your own, use the <a href=\"/blog/question-paper-blueprint-template\">blueprint template</a>.</p>"
             },
             {
                 "heading": "Worked example: a 100-mark paper",
@@ -1136,7 +1136,7 @@ export const articles = [
             },
             {
                 "heading": "What is direct vs indirect attainment, and what weights should I use?",
-                "content": "<ul>\n<li><strong>Direct attainment</strong> comes from student performance: internal tests, end-semester exam, assignments, labs.</li>\n<li><strong>Indirect attainment</strong> comes from opinion: course-exit surveys, alumni or employer feedback. Convert survey results to the same 0 to 3 scale before blending.</li>\n</ul>\n<p><strong>Blend formula:</strong></p>\n<p><code>CO attainment = (w_d × direct level) + (w_i × indirect level)</code>, where <code>w_d + w_i = 1</code></p>\n<p>The example below shows 80:20 and 50:50 side by side. Pick a ratio, record it, and apply it every year so results are comparable.</p>\n<p>Same example, with illustrative indirect levels from a course-exit survey (CO1 = 3, CO2 = 2, CO3 = 2, CO4 = 3):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Blend 80:20</th>\n<th>Blend 50:50</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>3</td>\n<td>2</td>\n<td>2.80</td>\n<td>2.50</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>1</td>\n<td>2</td>\n<td>1.20</td>\n<td>1.50</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n</tbody></table>\n<p>Note how CO3, the weak outcome, looks better the more weight the survey gets. That is the reason to fix the ratio in advance and not after seeing the results.</p>\n"
+                "content": "<ul>\n<li><strong>Direct attainment</strong> comes from student performance: internal tests, end-semester exam, assignments, labs.</li>\n<li><strong>Indirect attainment</strong> comes from opinion: course-exit surveys, alumni or employer feedback. Convert survey results to the same 0 to 3 scale before blending.</li>\n</ul>\n<p><strong>Blend formula:</strong></p>\n<p><code>CO attainment = (w_d × direct level) + (w_i × indirect level)</code>, where <code>w_d + w_i = 1</code></p>\n<p>The example below shows 80:20 and 50:50 side by side. Pick a ratio, record it, and apply it every year so results are comparable.</p>\n<p>Same example, with illustrative indirect levels from a course-exit survey (CO1 = 3, CO2 = 2, CO3 = 2, CO4 = 3):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Blend 80:20</th>\n<th>Blend 50:50</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>3</td>\n<td>2</td>\n<td>2.80</td>\n<td>2.50</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>1</td>\n<td>2</td>\n<td>1.20</td>\n<td>1.50</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n</tbody></table>\n<p>Note how CO3, the weak outcome, looks better the more weight the survey gets. That is the reason to fix the ratio in advance and not after seeing the results.</p>\n\n<p>For more detail, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment explained</a>.</p>"
             },
             {
                 "heading": "How do I calculate PO attainment from CO attainment?",
@@ -1334,7 +1334,7 @@ export const articles = [
             },
             {
                 "heading": "How do I change the target, bands and weights?",
-                "content": "<p>Edit the yellow cells on Setup. These are your institution&#39;s choices; the workbook ships with example values only. Set them before the exam, record what you adopted, and keep them from year to year so results are comparable. The guide explains why.</p>\n<table>\n<thead>\n<tr>\n<th>Input cell</th>\n<th>Example in the file</th>\n<th>Your choice</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Setup!B3 target share</td>\n<td>60%</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Setup!B4 to B6 level bands</td>\n<td>70%, 60%, 50%</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Setup!B7 direct weight</td>\n<td>80% (indirect is 1 minus this)</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>CO_PO_Matrix entries</td>\n<td>1, 2 or 3</td>\n<td>Yes</td>\n</tr>\n</tbody></table>"
+                "content": "<p>Edit the yellow cells on Setup. These are your institution&#39;s choices; the workbook ships with example values only. Set them before the exam, record what you adopted, and keep them from year to year so results are comparable. The guide explains why.</p>\n<table>\n<thead>\n<tr>\n<th>Input cell</th>\n<th>Example in the file</th>\n<th>Your choice</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Setup!B3 target share</td>\n<td>60%</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Setup!B4 to B6 level bands</td>\n<td>70%, 60%, 50%</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Setup!B7 direct weight</td>\n<td>80% (indirect is 1 minus this)</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>CO_PO_Matrix entries</td>\n<td>1, 2 or 3</td>\n<td>Yes</td>\n</tr>\n</tbody></table>\n<p>For more on the two kinds of attainment, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment explained</a>.</p>"
             },
             {
                 "heading": "Can I paste marks from my own sheet?",
@@ -1385,6 +1385,105 @@ export const articles = [
         ]
     },
     {
+        "slug": "direct-and-indirect-attainment",
+        "isHtml": true,
+        "title": "Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend",
+        "metaTitle": "Direct and Indirect Attainment: How to Blend Them",
+        "description": "Direct vs indirect attainment: what counts as evidence, how to convert a course-exit survey to a 0 to 3 level, and how to blend and record the weights.",
+        "category": "Tutorial",
+        "tags": [
+            "direct and indirect attainment",
+            "course exit survey",
+            "CO attainment",
+            "indirect assessment",
+            "OBE"
+        ],
+        "publishedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "readTime": "7 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students or others say, for example a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.",
+        "sections": [
+            {
+                "heading": "",
+                "content": "<p>This page explains the two kinds of evidence and the blend. For the full step-by-step method, thresholds and levels, see the <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation guide</a>.</p>"
+            },
+            {
+                "heading": "What is direct attainment, and what counts as evidence?",
+                "content": "<p>Direct attainment is built from student performance. AICTE&#39;s Examination Reform Policy describes students showing achievement of course outcomes (COs) through assessment, and the assessment of COs being designed by connecting assessment questions to performance indicators (AICTE, <em>Examination Reform Policy</em>, Nov 2018, pp.13-14). So direct evidence is marks that are tagged to a CO.</p>\n<table>\n<thead>\n<tr>\n<th>Evidence</th>\n<th>Example</th>\n<th>What it tells you</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Internal tests</td>\n<td>Question-wise marks tagged to COs</td>\n<td>How students performed on each outcome</td>\n</tr>\n<tr>\n<td>End-semester exam</td>\n<td>Question-wise marks tagged to COs</td>\n<td>The same, at the end of the course</td>\n</tr>\n<tr>\n<td>Assignments and quizzes</td>\n<td>Marks tagged to COs</td>\n<td>Performance on applied tasks</td>\n</tr>\n<tr>\n<td>Lab and project work</td>\n<td>Rubric scores tagged to COs</td>\n<td>Performance on practical outcomes</td>\n</tr>\n</tbody></table>\n<p>For the tagging check, see the <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a>.</p>"
+            },
+            {
+                "heading": "What is indirect attainment, and what counts as evidence?",
+                "content": "<p>Indirect attainment is built from opinion, not marks. Examples are a course-exit survey of students, and feedback from alumni or employers. It tells you how students feel they achieved each outcome, which can differ from what the marks show.</p>\n<table>\n<thead>\n<tr>\n<th>Evidence</th>\n<th>Example</th>\n<th>What it tells you</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Course-exit survey</td>\n<td>&quot;I can explain X&quot; rated 1 to 5 per CO</td>\n<td>How students rate their own attainment</td>\n</tr>\n<tr>\n<td>Alumni feedback</td>\n<td>Rating per outcome</td>\n<td>A later view of the same outcomes</td>\n</tr>\n<tr>\n<td>Employer feedback</td>\n<td>Rating per outcome</td>\n<td>An outside view of the outcomes</td>\n</tr>\n</tbody></table>\n<p>A survey is a different kind of evidence, not a better or worse one. Treat it as a second view of the same CO.</p>"
+            },
+            {
+                "heading": "Why are both used?",
+                "content": "<p>Marks show what students produced under exam conditions. A survey shows how students see their own learning. Using both gives you two views of each CO and makes a gap between them visible. This article does not claim that any regulator requires both; whether your framework asks for indirect attainment is something to confirm in its own document.</p>"
+            },
+            {
+                "heading": "How do I turn survey answers into a 0 to 3 level?",
+                "content": "<p>The blend needs both results on the same scale. One simple convention, which is this article&#39;s own and not a regulator&#39;s:</p>\n<ol>\n<li>Ask one statement per CO (&quot;I can [CO statement]&quot;) and let each respondent choose 1 to 5.</li>\n<li>Count a respondent as agreeing if they chose 4 or 5.</li>\n<li>Divide agreeing respondents by all respondents for that CO.</li>\n<li>Convert the share to a level with the same bands you use for direct attainment.</li>\n</ol>\n<p><em>Illustrative, not real data.</em> 40 students answered the course-exit survey. Using bands of 70% (level 3), 60% (level 2), 50% (level 1) and below 50% (level 0):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Respondents agreeing (4 or 5)</th>\n<th>Of</th>\n<th>Share</th>\n<th>Indirect level</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>34</td>\n<td>40</td>\n<td>85%</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>29</td>\n<td>40</td>\n<td>72.5%</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>24</td>\n<td>40</td>\n<td>60%</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<p>Set your own bands and survey scale, and record them. If few students respond, say how many did; this article gives no minimum response rate.</p>"
+            },
+            {
+                "heading": "How do I blend the two, and who chooses the weights?",
+                "content": "<p><code>CO attainment = (w_d × direct level) + (w_i × indirect level)</code>, where <code>w_d + w_i = 1</code>.</p>\n<p>The weights are your institution&#39;s choice. This article recommends no ratio. What matters is that you set them before the exam, record when they were approved, and keep them across cohorts so results can be compared.</p>"
+            },
+            {
+                "heading": "Worked example: one course, three weightings",
+                "content": "<p><em>Illustrative, not real data.</em> Direct levels from the exam marks are CO1 = 3, CO2 = 2, CO3 = 1. Indirect levels are from the table above.</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Direct only (100:0)</th>\n<th>Blend 80:20</th>\n<th>Blend 50:50</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>2</td>\n<td>3</td>\n<td>2.00</td>\n<td>2.20</td>\n<td>2.50</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>1</td>\n<td>2</td>\n<td>1.00</td>\n<td>1.20</td>\n<td>1.50</td>\n</tr>\n</tbody></table>\n<p>Look at CO3, the weakest outcome. The more weight the survey gets, the better it looks. That is why the weights are fixed before the results are known: choosing them afterwards, to make a weak CO look stronger, cannot be defended.</p>"
+            },
+            {
+                "heading": "What should I record?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Record</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>The survey form and the date</td>\n<td>Shows what students were asked</td>\n</tr>\n<tr>\n<td>Number of respondents and of students</td>\n<td>Shows how much the result rests on</td>\n</tr>\n<tr>\n<td>The rule used to convert answers to a level</td>\n<td>Lets someone repeat your result</td>\n</tr>\n<tr>\n<td>The weights and the date they were approved</td>\n<td>Shows they were set in advance</td>\n</tr>\n<tr>\n<td>The direct and indirect levels per CO, before the blend</td>\n<td>Keeps the two views visible</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "What mistakes should I avoid?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Blending a survey percentage with a 0 to 3 level</td>\n<td>Mixed units</td>\n<td>Convert the survey to a level first</td>\n</tr>\n<tr>\n<td>Changing weights after seeing results</td>\n<td>A weak CO is hidden</td>\n<td>Fix and record weights beforehand</td>\n</tr>\n<tr>\n<td>Using only the survey</td>\n<td>Opinion replaces performance</td>\n<td>Keep the direct result alongside</td>\n</tr>\n<tr>\n<td>Survey statements that do not match the CO text</td>\n<td>The survey measures something else</td>\n<td>Use the CO statement itself</td>\n</tr>\n<tr>\n<td>No record of respondent numbers</td>\n<td>Cannot be defended</td>\n<td>Record respondents and students</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How do I do this in the Excel workbook?",
+                "content": "<p>The free <a href=\"/blog/co-attainment-calculation-excel\">CO attainment workbook</a> takes the indirect level (0 to 3) for each CO as an input in the CO_Result sheet and the direct weight on the Setup sheet. It then returns the blended CO attainment. Convert your survey to levels first, as above. For how the CO-PO matrix turns CO attainment into PO attainment, see <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a>.</p>\n<p>BigChalkBox provides CO-PO reports, built from the outcomes and the CO-PO matrix your institution supplies. See <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.13-14: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. It describes students showing achievement of COs through assessment and connecting assessment questions to performance indicators. The policy dates from 2018; check current documents. The survey scale, bands and weights in this article are examples, not taken from this document.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation (method explained)</a> · <a href=\"/blog/co-attainment-calculation-excel\">Excel template for CO attainment</a> · <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a></p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is the difference between direct and indirect attainment?",
+                "answer": "Direct attainment comes from student performance in assessments such as exams, assignments and labs. Indirect attainment comes from opinion, such as a course-exit survey or alumni and employer feedback."
+            },
+            {
+                "question": "Is indirect attainment required?",
+                "answer": "This article does not claim that it is. Check the document of the framework your programme follows, and record what you adopt."
+            },
+            {
+                "question": "How do I convert a survey to a level?",
+                "answer": "One simple way: count the share of respondents who agree (4 or 5 on a 1 to 5 scale) for each outcome, then convert that share to a 0 to 3 level using the same bands as direct attainment. This is a convention, so record the rule you use."
+            },
+            {
+                "question": "What weights should I use for direct and indirect attainment?",
+                "answer": "This article recommends no ratio. Choose the weights, fix them before the exam, record the date they were approved and keep them across cohorts."
+            },
+            {
+                "question": "Can the survey change a weak result?",
+                "answer": "In the arithmetic, yes: the more weight the survey gets, the more it moves the blend. That is why the weights must be fixed before the results are known."
+            },
+            {
+                "question": "Does the Excel workbook calculate the blend?",
+                "answer": "Yes. Enter the indirect level for each CO and the direct weight on the Setup sheet, and the CO_Result sheet returns the blended CO attainment."
+            },
+            {
+                "question": "Does BigChalkBox generate CO-PO reports?",
+                "answer": "BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate."
+            }
+        ]
+    },
+    {
         "slug": "question-paper-moderation-checklist",
         "isHtml": true,
         "title": "Question Paper Moderation Checklist: What to Check Before You Approve a Paper",
@@ -1413,7 +1512,7 @@ export const articles = [
             },
             {
                 "heading": "How do I check Bloom's level balance?",
-                "content": "<p>AICTE&#39;s policy uses the revised Bloom&#39;s Taxonomy, levels 1 to 6, to design and balance exam questions (pp.21-24). The six levels are Remember, Understand, Apply, Analyse, Evaluate and Create.</p>\n<p>For each question, note its level, then add up the marks per level. Compare the result with the split agreed for the course.</p>\n<p>Illustrative split for one 50-mark paper (<em>illustrative, not real data; this article does not give a required split</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Bloom&#39;s level</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>10</td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>10</td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>15</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>10</td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>5</td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Decide the target split with the course team before the paper is set, and write it down. A paper that is all Level 1 recall, or all Level 5 and 6, is a signal to send it back whatever the target is.</p>"
+                "content": "<p>AICTE&#39;s policy uses the revised Bloom&#39;s Taxonomy, levels 1 to 6, to design and balance exam questions (pp.21-24). The six levels are Remember, Understand, Apply, Analyse, Evaluate and Create.</p>\n<p>For each question, note its level, then add up the marks per level. Compare the result with the split agreed for the course.</p>\n<p>Illustrative split for one 50-mark paper (<em>illustrative, not real data; this article does not give a required split</em>):</p>\n<table>\n<thead>\n<tr>\n<th>Bloom&#39;s level</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>10</td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>10</td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>15</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>10</td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>5</td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n</tr>\n</tbody></table>\n<p>Decide the target split with the course team before the paper is set, and write it down. A paper that is all Level 1 recall, or all Level 5 and 6, is a signal to send it back whatever the target is.</p>\n<p>To plan the split before the paper is set, use the <a href=\"/blog/question-paper-blueprint-template\">blueprint template</a>.</p>"
             },
             {
                 "heading": "How do I check that OR choices are equally difficult?",
@@ -1478,6 +1577,85 @@ export const articles = [
             "Bloom's taxonomy",
             "CO mapping",
             "OR choice"
+        ]
+    },
+    {
+        "slug": "question-paper-blueprint-template",
+        "isHtml": true,
+        "title": "Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example",
+        "metaTitle": "Question Paper Blueprint Template (with Worked Example)",
+        "description": "Question paper blueprint template with three fill-in tables (difficulty, Bloom's, units), a worked 100-mark example and a tally check.",
+        "category": "Tutorial",
+        "tags": [
+            "question paper blueprint",
+            "blueprint template",
+            "question paper design",
+            "Bloom's levels",
+            "unit weightage"
+        ],
+        "publishedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "readTime": "7 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "A question paper blueprint is a plan made before any question is written. It fixes three splits, each totalling 100%: easy, medium and hard; the Bloom's levels; and the share of marks per unit. Use the copyable tables below, fill them with your own numbers, then check the finished paper against them.",
+        "sections": [
+            {
+                "heading": "What goes into a blueprint?",
+                "content": "<p>Three splits, each totalling 100%:</p>\n<ol>\n<li><strong>Difficulty:</strong> how many marks are easy, medium and hard.</li>\n<li><strong>Bloom&#39;s level:</strong> how many marks sit at each cognitive level (Remember, Understand, Apply, Analyse, Evaluate, Create). For how to assign a level to a question, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">how to map exam questions to Bloom&#39;s Taxonomy</a>.</li>\n<li><strong>Unit:</strong> the share of marks per unit of the syllabus.</li>\n</ol>\n<p>AICTE&#39;s Examination Reform Policy uses the revised Bloom&#39;s Taxonomy to design and balance exam questions, and notes that the levels normally assessed in written exams are the lower ones, levels 1 to 3 and sometimes 4 (AICTE, <em>Examination Reform Policy</em>, Nov 2018, pp.21-24, p.23). It dates from 2018; check current documents. This article does not recommend a split. Decide it with your course team and write it down.</p>"
+            },
+            {
+                "heading": "Template: copy and fill in",
+                "content": "<p><strong>Template 1: difficulty split</strong></p>\n<table>\n<thead>\n<tr>\n<th>Difficulty</th>\n<th>Share of marks</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Easy</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td></td>\n</tr>\n</tbody></table>\n<p><strong>Template 2: Bloom&#39;s split</strong></p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Share of marks</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td></td>\n</tr>\n</tbody></table>\n<p><strong>Template 3: unit-wise share</strong></p>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Share of marks</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>%</td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td></td>\n</tr>\n</tbody></table>\n<p>Marks = share × total marks ÷ 100. For a 60-mark paper, the unit shares in the example below (20, 20, 25, 20, 15%) become 12, 12, 15, 12 and 9 marks, which add to 60.</p>"
+            },
+            {
+                "heading": "Worked example: a 100-mark Database Systems paper",
+                "content": "<p><em>Illustrative, not real data.</em> The course team fixes this blueprint first.</p>\n<table>\n<thead>\n<tr>\n<th>Difficulty</th>\n<th>Share</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Easy</td>\n<td>40%</td>\n<td>40</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>40%</td>\n<td>40</td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td><strong>100</strong></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Bloom&#39;s level</th>\n<th>Share</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 Remember</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td>2 Understand</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td>3 Apply</td>\n<td>45%</td>\n<td>45</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>15%</td>\n<td>15</td>\n</tr>\n<tr>\n<td>5 Evaluate</td>\n<td>0%</td>\n<td>0</td>\n</tr>\n<tr>\n<td>6 Create</td>\n<td>0%</td>\n<td>0</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td><strong>100</strong></td>\n</tr>\n</tbody></table>\n<table>\n<thead>\n<tr>\n<th>Unit</th>\n<th>Share</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Unit 1</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Unit 2</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Unit 3</td>\n<td>25%</td>\n<td>25</td>\n</tr>\n<tr>\n<td>Unit 4</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Unit 5</td>\n<td>15%</td>\n<td>15</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td><strong>100</strong></td>\n</tr>\n</tbody></table>\n<p>The paper has eight 5-mark questions (Section A, 40 marks) and four 15-mark questions (Section B, 60 marks).</p>"
+            },
+            {
+                "heading": "How do I check the finished paper against the blueprint?",
+                "content": "<p>Tag every question with its unit, difficulty and Bloom&#39;s level, then total the marks.</p>\n<table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Marks</th>\n<th>Unit</th>\n<th>Difficulty</th>\n<th>Level</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>5</td>\n<td>1</td>\n<td>Easy</td>\n<td>1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>5</td>\n<td>2</td>\n<td>Easy</td>\n<td>1</td>\n</tr>\n<tr>\n<td>3</td>\n<td>5</td>\n<td>3</td>\n<td>Easy</td>\n<td>1</td>\n</tr>\n<tr>\n<td>4</td>\n<td>5</td>\n<td>3</td>\n<td>Medium</td>\n<td>2</td>\n</tr>\n<tr>\n<td>5</td>\n<td>5</td>\n<td>4</td>\n<td>Hard</td>\n<td>2</td>\n</tr>\n<tr>\n<td>6</td>\n<td>5</td>\n<td>5</td>\n<td>Easy</td>\n<td>1</td>\n</tr>\n<tr>\n<td>7</td>\n<td>5</td>\n<td>5</td>\n<td>Easy</td>\n<td>2</td>\n</tr>\n<tr>\n<td>8</td>\n<td>5</td>\n<td>5</td>\n<td>Medium</td>\n<td>2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>15</td>\n<td>1</td>\n<td>Easy</td>\n<td>3</td>\n</tr>\n<tr>\n<td>10</td>\n<td>15</td>\n<td>2</td>\n<td>Medium</td>\n<td>3</td>\n</tr>\n<tr>\n<td>11</td>\n<td>15</td>\n<td>3</td>\n<td>Medium</td>\n<td>3</td>\n</tr>\n<tr>\n<td>12</td>\n<td>15</td>\n<td>4</td>\n<td>Hard</td>\n<td>4</td>\n</tr>\n</tbody></table>\n<p>Totals from the table: Easy 25 + 15 = 40, Medium 10 + 30 = 40, Hard 5 + 15 = 20. Level 1 = 20, Level 2 = 20, Level 3 = 45, Level 4 = 15. Units: 20, 20, 25, 20, 15. Every total matches the blueprint.</p>\n<p><strong>A mismatch, found and fixed.</strong> Suppose the first draft of Q12 had asked for a standard procedure (Level 3) instead of asking the student to break a design problem into parts (Level 4):</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Blueprint</th>\n<th>First draft</th>\n<th>Difference</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>3 Apply</td>\n<td>45</td>\n<td>60</td>\n<td>+15</td>\n</tr>\n<tr>\n<td>4 Analyse</td>\n<td>15</td>\n<td>0</td>\n<td>-15</td>\n</tr>\n</tbody></table>\n<p>The tally shows that the paper has no Level 4 marks. The setter rewrites Q12 to ask for an analysis, re-tags it Level 4, and the totals return to the blueprint. Record the change in the moderation record; see the <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a>.</p>"
+            },
+            {
+                "heading": "What mistakes weaken a blueprint?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Shares that do not total 100%</td>\n<td>Marks do not add up</td>\n<td>Check each split totals 100%</td>\n</tr>\n<tr>\n<td>Blueprint written after the paper</td>\n<td>It describes the paper instead of planning it</td>\n<td>Fix it before any question is written</td>\n</tr>\n<tr>\n<td>Hard questions with few marks</td>\n<td>&quot;Hard&quot; has no weight</td>\n<td>Give the difficulty split a marks column and check it</td>\n</tr>\n<tr>\n<td>Tagging by the first verb only</td>\n<td>Levels are wrong</td>\n<td>Read the whole question</td>\n</tr>\n<tr>\n<td>Not checking the tally</td>\n<td>The paper drifts from the plan</td>\n<td>Total the marks per split before approval</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How does BigChalkBox fit in?",
+                "content": "<p>BigChalkBox&#39;s question paper generation uses a blueprint like this one: an easy, medium and hard split, Bloom&#39;s levels and a share per unit, each totalling 100%. It builds a per-question table (marks, time, unit, difficulty, format and Bloom&#39;s level), faculty review and approve each question, and the paper can be produced as Set A and Set B. Ten question formats are available. See the <a href=\"/products/qp-generation\">QP Generation page</a> and <a href=\"/blog/how-to-generate-university-question-papers-automatically\">how to generate university question papers from a syllabus</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.21-24: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents. The splits in the worked example are illustrations, not taken from this document.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a> · <a href=\"/blog/how-to-generate-university-question-papers-automatically\">How to generate university question papers from a syllabus</a> · <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a></p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is a question paper blueprint?",
+                "answer": "A question paper blueprint is a plan made before any question is written. It fixes the split of marks by difficulty, by Bloom's level and by unit, each totalling 100%."
+            },
+            {
+                "question": "What should the easy, medium and hard split be?",
+                "answer": "This article gives no figure. Decide the split with your course team, write it down before setting the paper, and apply it to every paper for the course."
+            },
+            {
+                "question": "Do the shares have to total 100%?",
+                "answer": "In this template, yes: each of the three splits totals 100% of the paper's marks. In BigChalkBox's blueprint, each split also totals 100%."
+            },
+            {
+                "question": "Does a regulator require a blueprint?",
+                "answer": "This article does not claim that one does. AICTE's 2018 policy describes using Bloom's levels to design and balance questions (pp.21-24); check current documents for what applies to your programme."
+            },
+            {
+                "question": "Can I produce two versions of the paper from one blueprint?",
+                "answer": "BigChalkBox can produce Set A and Set B."
+            },
+            {
+                "question": "Does BigChalkBox build papers from a blueprint?",
+                "answer": "Yes. You upload the syllabus, set the blueprint, review the per-question table, and review and approve each question."
+            }
         ]
     },
     {
