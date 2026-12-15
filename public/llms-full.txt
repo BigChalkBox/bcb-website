@@ -28,6 +28,84 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### How to Choose a Digital Evaluation System in India: A Buyer's Checklist
+URL: https://bigchalkbox.com/blog/best-exam-grading-software-india-2026
+Updated: 2026-12-15
+
+A digital evaluation system scans handwritten answer booklets and lets examiners mark them on screen, with AI assistance in some products. To choose one, test five things on your own scripts: handwriting and language coverage, rubric and OR-choice handling, examiner control and audit trail, reports, and security. No ranking is possible without your own trial.
+
+#### What is a digital evaluation system?
+A digital evaluation system works on scanned answer booklets: the examiner or the software reads each answer on screen, marks it against a scheme or rubric, and the marks and reasons are recorded digitally instead of on paper.
+
+#### Is digital evaluation the same as onscreen marking?
+The terms overlap and vendors use them differently. In this article, onscreen marking means examiners mark scanned scripts on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does.
+
+#### Can a digital evaluation system handle OR-choice questions?
+It should, and you should test it. BigChalkBox's evaluation handles OR-choice questions. Ask any vendor to show how it applies the counting rule on your own paper.
+
+#### Who has the final say on marks?
+Faculty should. In BigChalkBox, faculty can change any mark and the first AI mark stays on record.
+
+#### How should we pilot a digital evaluation system?
+Scan the booklets of two or three of your own courses, including one paper with OR choices, have faculty mark a sample independently, and compare the differences before you decide.
+
+#### Does it work with scanned handwritten booklets in our usual format?
+BigChalkBox takes one PDF per student, uploaded in a batch. Check this against your own booklet format in a pilot.
+
+#### Is there a free pilot?
+BigChalkBox offers a free pilot to institutions.
+
+### CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
+URL: https://bigchalkbox.com/blog/co-po-mapping-examples
+Updated: 2026-12-15
+
+A CO-PO mapping is a table that links each course outcome (CO) to the programme outcomes (POs) it helps build, with a strength such as 1 (low), 2 (medium) or 3 (high). Below are four example matrices for different courses, plus a method to justify each entry. Check the scale your accreditation documents use.
+
+#### What do 1, 2 and 3 mean in a CO-PO matrix?
+In this article, 1 means low, 2 medium and 3 high contribution of a course outcome to a programme outcome. Check the scale your accreditation documents use, and state the scale you use in the course file.
+
+#### How many course outcomes should a course have?
+This article gives no number. The count is your institution's choice; write as many as the course genuinely teaches and assesses.
+
+#### Can one course outcome map to several programme outcomes?
+Yes. Map a course outcome to every programme outcome it genuinely helps build, and keep one line of evidence for each entry, such as where it is taught and how it is assessed.
+
+#### Do I have to map every programme outcome in every course?
+No. A single course normally supports only some programme outcomes. Leave the others blank and make sure the whole programme covers all of them across its courses.
+
+#### What is a PSO and where does it go?
+A programme-specific outcome (PSO) is an outcome set for a particular programme. In a CO-PO-PSO matrix it is an extra column group beside the POs, mapped with the same 1, 2 or 3 scale.
+
+#### Does BigChalkBox generate CO-PO mapping?
+BigChalkBox provides CO-PO reports. They are built from the course outcomes and the CO-PO matrix your institution supplies, and show the CO-PO correlation matrix and attainment-style figures.
+
+### CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
+URL: https://bigchalkbox.com/blog/co-attainment-calculation-excel
+Updated: 2026-12-15
+
+To calculate CO attainment in Excel, tag each question with a course outcome, enter every student's marks per question, count the share of students above your target score for each outcome, then convert that share to a level. Blend direct and indirect results using weights you set and record. The free workbook below does this with visible formulas.
+
+#### Is the CO attainment Excel file free?
+Yes. The workbook is free to download and use.
+
+#### Does the workbook follow an NBA or NAAC format?
+No regulator format is claimed. Institutions choose their own targets, level bands and direct-to-indirect weights. Set them in the input cells and keep a record of what you adopted.
+
+#### Can I change the target score and the weights?
+Yes. Target percentage, level bands and the direct and indirect weights are input cells on the Setup sheet.
+
+#### How are absent students handled?
+Type AB in column B of the Marks sheet. That student is left out of every count for the course. This is the workbook's own convention, not a rule from a regulator.
+
+#### Does the workbook calculate PO attainment as well?
+Yes. After CO attainment, the CO_PO_Matrix sheet weights each outcome's result by your 1, 2 or 3 entries to give a PO figure for the course. See the method guide for the formula.
+
+#### Do I need macros?
+No. The workbook uses plain formulas and no macros.
+
+#### Does BigChalkBox generate CO-PO reports?
+BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
+
 ### AI Grading vs Manual Grading: What Changes for Faculty
 URL: https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading
 Updated: 2026-12-09
@@ -81,27 +159,6 @@ Roles (COE, HOD, Faculty) carry set permissions, students see only their own res
 
 #### How are totals and OR choices handled?
 Evaluation handles OR-choice questions, and each answer is marked criterion by criterion. Set the counting rule in your marking scheme; every mark change is logged with the old and new total.
-
-### Exam Grading Software in India: A 2026 Buyer's Checklist
-URL: https://bigchalkbox.com/blog/best-exam-grading-software-india-2026
-Updated: 2026-12-09
-
-When choosing exam grading software in India, the key question is whether it can mark descriptive, handwritten answers. OMR (optical mark recognition) handles multiple-choice bubbles only. BigChalkBox's evaluation reads scanned handwritten sheets and marks each answer against the rubric, criterion by criterion, and faculty can change any mark.
-
-#### Can OMR software grade descriptive answers?
-No. OMR scanners read bubbles only. BigChalkBox's evaluation marks handwritten descriptive answers against the rubric, criterion by criterion.
-
-#### Does it handle OR choices?
-Yes. BigChalkBox's evaluation handles OR-choice questions. Set the counting rule (for example, best 5 of 8) in your marking scheme; faculty can change any mark.
-
-#### What do faculty see?
-The marks and the reasons for them, annotated on the scanned sheet. Faculty can change any mark.
-
-#### Do we need special answer booklets?
-No. Students write in your usual booklets; each booklet is scanned as one PDF and uploaded in a batch.
-
-#### Who has the final say?
-Faculty. BigChalkBox marks each answer against the rubric, faculty can change any mark, and the first AI mark stays on record.
 
 ### How to Manage Answer Sheet Evaluation at Scale
 URL: https://bigchalkbox.com/blog/how-to-manage-answer-sheet-evaluation
