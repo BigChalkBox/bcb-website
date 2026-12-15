@@ -507,7 +507,7 @@ export const articles = [
             },
             {
                 "heading": "Next step",
-                "content": "<p>By adopting an automated system designed for Indian exam formats, universities can reduce repetitive marking work and keep a record of every mark change. To learn more, explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
+                "content": "<p>By adopting an automated system designed for Indian exam formats, universities can reduce repetitive marking work and keep a record of every mark change. To learn more, explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>\n<p>Comparing systems? Use the <a href=\"/blog/best-exam-grading-software-india-2026\">digital evaluation buyer's checklist</a>.</p>"
             }
         ],
         "faqItems": [
@@ -536,75 +536,91 @@ export const articles = [
     {
         "slug": "best-exam-grading-software-india-2026",
         "isHtml": true,
-        "title": "Exam Grading Software in India: A 2026 Buyer's Checklist",
-        "metaTitle": "Exam Grading Software in India: A 2026 Buyer's Checklist",
-        "description": "What to check when choosing exam grading software for descriptive handwritten exams in India, and how BigChalkBox's evaluation works.",
+        "title": "How to Choose a Digital Evaluation System in India: A Buyer's Checklist",
+        "metaTitle": "Digital Evaluation System in India: Buyer's Checklist | BigChalkBox",
+        "description": "How to choose a digital evaluation system for handwritten answer scripts in India: five checks, a criteria table, a pilot plan and a blank scorecard.",
         "category": "Comparison",
         "tags": [
-            "exam grading software",
+            "digital evaluation system",
             "India",
-            "OMR",
-            "descriptive exams",
+            "answer script evaluation",
+            "onscreen marking",
             "buyer's checklist"
         ],
         "publishedAt": "2026-03-30",
-        "updatedAt": "2026-12-09",
-        "readTime": "3 min read",
+        "updatedAt": "2026-12-15",
+        "readTime": "7 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "When choosing exam grading software in India, the key question is whether it can mark descriptive, handwritten answers. OMR (optical mark recognition) handles multiple-choice bubbles only. BigChalkBox's evaluation reads scanned handwritten sheets and marks each answer against the rubric, criterion by criterion, and faculty can change any mark.",
+        "heroAnswer": "A digital evaluation system scans handwritten answer booklets and lets examiners mark them on screen, with AI assistance in some products. To choose one, test five things on your own scripts: handwriting and language coverage, rubric and OR-choice handling, examiner control and audit trail, reports, and security. No ranking is possible without your own trial.",
         "sections": [
             {
-                "heading": "Why is OMR not enough?",
-                "content": "<p>OMR suits multiple-choice papers and cannot mark descriptive answers, so universities often run two systems side by side. This leaves descriptive papers, usually the bulk of the marking, to slow manual checking. What matters now is whether a tool can read handwriting and mark meaning against a rubric, not just detect bubbles.</p>"
+                "heading": "What does \"digital evaluation\" mean, and how is it different from OMR and manual marking?",
+                "content": "<p>Digital evaluation works on scanned answer booklets. The scripts are read on screen, marked against a scheme or rubric, and the marks are recorded digitally instead of on paper. This article uses the term for the whole category; vendors use other names for parts of it, so ask each one what exactly its product covers.</p>\n<table>\n<thead>\n<tr>\n<th>Approach</th>\n<th>Who marks</th>\n<th>What it handles</th>\n<th>What to verify</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>OMR (optical mark recognition)</td>\n<td>Software reads bubbles</td>\n<td>Multiple-choice only; it cannot mark descriptive answers</td>\n<td>Whether descriptive papers stay manual</td>\n</tr>\n<tr>\n<td>Manual marking with scanning (onscreen marking)</td>\n<td>Examiners, on screen</td>\n<td>Descriptive answers, marked by people</td>\n<td>How marks are recorded, reviewed and audited</td>\n</tr>\n<tr>\n<td>AI-assisted evaluation</td>\n<td>Software proposes marks against a rubric; faculty review</td>\n<td>Descriptive handwritten answers</td>\n<td>Handwriting coverage, rubric handling, examiner override and record</td>\n</tr>\n</tbody></table>\n<p>These are categories, not vendors. No product is named or ranked here.</p>"
             },
             {
-                "heading": "What to compare",
-                "content": "<table>\n<thead>\n<tr>\n<th>What to check</th>\n<th>BigChalkBox</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Descriptive answers</td>\n<td>Marked against the rubric, criterion by criterion</td>\n</tr>\n<tr>\n<td>Handwriting</td>\n<td>Scanned handwritten sheets are read and each answer is matched to its question</td>\n</tr>\n<tr>\n<td>Faculty control</td>\n<td>Faculty can change any mark; the first AI mark stays on record</td>\n</tr>\n<tr>\n<td>OR-choice questions</td>\n<td>Handled</td>\n</tr>\n<tr>\n<td>Record</td>\n<td>Audit log of every mark change with the old and new total</td>\n</tr>\n</tbody></table>\n<p>BigChalkBox is built for university descriptive exams, not for general text generation.</p>"
+                "heading": "What should a digital evaluation system do, end to end?",
+                "content": "<ol>\n<li><strong>Scan and upload</strong> the booklets, usually one PDF per student.</li>\n<li><strong>Read and match</strong> each answer to the question it answers.</li>\n<li><strong>Mark</strong> against a scheme or rubric.</li>\n<li><strong>Review:</strong> an examiner checks and changes marks.</li>\n<li><strong>Publish</strong> results and reports, with a record of changes.</li>\n</ol>\n<p>A tool that does steps 1 to 3 but leaves review and records weak will cause trouble at result time.</p>"
             },
             {
-                "heading": "Worked example: OMR versus descriptive marking",
-                "content": "<p><em>Illustrative.</em> A university runs one exam for 2,000 students.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>OMR-only approach</th>\n<th>BigChalkBox</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Question type</td>\n<td>Multiple-choice only</td>\n<td>Faculty keep their 10-mark descriptive questions</td>\n</tr>\n<tr>\n<td>Answer sheets</td>\n<td>Bubble sheets</td>\n<td>Students write in standard booklets; each booklet is scanned as one PDF and uploaded in a batch</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Bubbles read</td>\n<td>Each answer is marked against the rubric, criterion by criterion</td>\n</tr>\n<tr>\n<td>Review</td>\n<td>None needed</td>\n<td>Faculty review the marks and reasons on the scan and change any mark</td>\n</tr>\n<tr>\n<td>Student feedback</td>\n<td>A score</td>\n<td>The student report includes the marked sheet</td>\n</tr>\n</tbody></table>\n<p>OMR is fast but limited to multiple-choice; descriptive marking keeps the depth of the exam, with faculty reviewing the marks.</p>"
+                "heading": "Which criteria matter most?",
+                "content": "<p>Take this table to every vendor meeting.</p>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>Question to ask the vendor</th>\n<th>What a good answer looks like</th>\n<th>How to test on your scripts</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Handwriting and regional scripts</td>\n<td>Which scripts and handwriting styles can it read?</td>\n<td>A demo on your own sample, not a claim</td>\n<td>Scan 20 booklets, including your hardest handwriting</td>\n</tr>\n<tr>\n<td>Question matching and splitting</td>\n<td>Can it match answers to questions and split multi-student PDFs?</td>\n<td>Shown on your booklet format</td>\n<td>Upload a batch and check the matches</td>\n</tr>\n<tr>\n<td>Rubric marking</td>\n<td>Who writes the rubric and who approves it?</td>\n<td>Faculty write or approve it, criterion by criterion</td>\n<td>Run one question and read the reasons</td>\n</tr>\n<tr>\n<td>OR-choice and best-of-N rules</td>\n<td>How does it apply the counting rule on a paper with OR choices?</td>\n<td>The rule is set by you and shown on your paper</td>\n<td>Include a paper with OR choices</td>\n</tr>\n<tr>\n<td>Examiner override and record</td>\n<td>Can a faculty member change any mark? Is the original mark kept?</td>\n<td>Yes, and the first mark stays on record</td>\n<td>Change a mark and look at the record</td>\n</tr>\n<tr>\n<td>Audit log and roles</td>\n<td>What is logged, and who sees what?</td>\n<td>Edits, uploads and mark changes logged; roles with set permissions</td>\n<td>Ask for the log from your pilot</td>\n</tr>\n<tr>\n<td>Student results and re-evaluation queries</td>\n<td>How do students see results and raise queries?</td>\n<td>A defined route, and faculty can answer</td>\n<td>Walk through it as a student</td>\n</tr>\n<tr>\n<td>Reports</td>\n<td>Which reports come out?</td>\n<td>Question-wise, class, CO mapping</td>\n<td>Open each report on pilot data</td>\n</tr>\n<tr>\n<td>Data security</td>\n<td>How is data protected, and how long do sheet links last?</td>\n<td>Encryption described in writing</td>\n<td>Ask for it in the contract</td>\n</tr>\n<tr>\n<td>Pricing and capacity</td>\n<td>Is pricing per sheet or per plan? What does &quot;unlimited&quot; mean?</td>\n<td>Written limits</td>\n<td>Ask who pays for scanning</td>\n</tr>\n<tr>\n<td>Pilot terms</td>\n<td>Can we pilot on our own papers?</td>\n<td>A pilot on your scripts before purchase</td>\n<td>Agree it in writing</td>\n</tr>\n</tbody></table>"
             },
             {
-                "heading": "Faculty oversight",
-                "content": "<p>Students&#39; answers are varied and creative, so a human educator should keep authority over the final grade. In BigChalkBox, each answer is marked against the rubric and the marks and reasons are annotated on the scan. Faculty can change any mark, the first AI mark stays on record, and the audit log records every change.</p>"
+                "heading": "How should we test a vendor on our own papers?",
+                "content": "<p>A four-step pilot:</p>\n<ol>\n<li><strong>Pick two or three courses,</strong> including one paper with OR choices.</li>\n<li><strong>Scan the booklets</strong> in your usual format.</li>\n<li><strong>Double-mark a sample:</strong> faculty mark independently, without seeing the system&#39;s marks.</li>\n<li><strong>Compare and log</strong> every difference, with the reason.</li>\n</ol>\n<p>A vendor demo on the vendor&#39;s own scripts tells you little about yours.</p>\n<h3>Pilot scorecard (blank template)</h3>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>Pass / fail</th>\n<th>Evidence</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Handwriting read on our sample</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>OR-choice rule applied correctly</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Rubric reasons clear to faculty</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Override and original mark record</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Audit log produced</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Reports usable</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody></table>"
             },
             {
-                "heading": "Mistakes to avoid",
-                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Judging only on a vendor demo</td>\n<td>Surprises on real papers</td>\n<td>Test on your own scripts</td>\n</tr>\n<tr>\n<td>Buying for multiple-choice only</td>\n<td>Descriptive papers stay manual</td>\n<td>Check descriptive marking</td>\n</tr>\n<tr>\n<td>Skipping faculty training</td>\n<td>Marks go unreviewed</td>\n<td>Train faculty</td>\n</tr>\n<tr>\n<td>Not asking for sample sheets to be tested</td>\n<td>Handwriting problems found late</td>\n<td>Supply your own sheets</td>\n</tr>\n</tbody></table>"
+                "heading": "What should we ask about India-specific needs?",
+                "content": "<p>These are questions to put to a vendor, not statements about the market:</p>\n<ul>\n<li>Can it handle OR-choice questions and &quot;any N of M&quot; rules as your papers use them?</li>\n<li>Which regional scripts does it read, and can you test them?</li>\n<li>Can it run a large cohort in one batch, and what are the plan limits?</li>\n<li>Can several examiners work on one course, with roles such as COE, HOD and Faculty?</li>\n</ul>"
             },
             {
-                "heading": "Buyer's checklist",
-                "content": "<ul>\n<li>The tool reads your students&#39; handwriting on sample sheets you supply.</li>\n<li>Descriptive answers are marked against your rubric, criterion by criterion.</li>\n<li>Faculty can change any mark, and changes are logged.</li>\n<li>OR-choice questions are handled.</li>\n</ul>\n<p>Checking these points on your own papers lowers the risk of a poor purchase.</p>"
+                "heading": "How do we compare price and capacity fairly?",
+                "content": "<ul>\n<li>Ask whether pricing is per sheet or by plan, and what each plan includes.</li>\n<li>Ask what &quot;unlimited&quot; means in writing.</li>\n<li>Ask who pays for scanning, and whether data can be exported if you leave.</li>\n</ul>"
             },
             {
-                "heading": "Next step",
-                "content": "<p>Good software marks descriptive answers against a rubric and leaves faculty the final say. To test it on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
+                "heading": "What mistakes should we avoid?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Demo on the vendor&#39;s scripts</td>\n<td>Surprises on real papers</td>\n<td>Pilot on your own scripts</td>\n</tr>\n<tr>\n<td>Ignoring the audit trail</td>\n<td>Changes cannot be explained at appeal time</td>\n<td>Ask to see the log</td>\n</tr>\n<tr>\n<td>No exit or export terms</td>\n<td>Locked in</td>\n<td>Ask about data export</td>\n</tr>\n<tr>\n<td>Treating speed as accuracy</td>\n<td>A fast wrong mark is still wrong</td>\n<td>Compare marks with faculty marks in the pilot</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "Where does BigChalkBox fit?",
+                "content": "<p><a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a> reads scanned handwritten sheets (one PDF per student, uploaded in a batch), matches each answer to its question, marks it against the rubric criterion by criterion, and annotates the marks and reasons on the scan. Faculty can change any mark, and the first AI mark stays on record. It handles OR-choice questions. Multi-student PDFs are split automatically and regional Indian scripts are read; test both on your own sample. Rubrics are drafted from faculty model answers, and faculty review, edit and approve each rubric before grading. The audit log records every mark adjustment, and BigChalkBox provides eight reports including CO and CO-PO mapping. Students see their own results and can raise score queries. All data is encrypted at rest and in transit.</p>\n<p>Evaluation is priced in INR by package and institution size. BigChalkBox offers a free pilot to institutions. BigChalkBox is in paid use at two universities and one coaching institute in India.</p>\n<p>Test it on your own papers: <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or see <a href=\"/pricing\">pricing</a>.</p>"
+            },
+            {
+                "heading": "Related reading",
+                "content": "<p><a href=\"/blog/automated-exam-evaluation-software-india\">How automated exam evaluation works</a> · <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">How to manage answer sheet evaluation</a> · <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">Answer sheet evaluation vs manual grading</a> · <a href=\"/blog/gradescope-alternative-india\">Gradescope alternative in India</a> · <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">How to create an accurate answer key</a> · <a href=\"/blog/what-is-a-rubric-in-ai\">What is a rubric in AI</a> · <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a></p>"
             }
         ],
         "faqItems": [
             {
-                "question": "Can OMR software grade descriptive answers?",
-                "answer": "No. OMR scanners read bubbles only. BigChalkBox's evaluation marks handwritten descriptive answers against the rubric, criterion by criterion."
+                "question": "What is a digital evaluation system?",
+                "answer": "A digital evaluation system works on scanned answer booklets: the examiner or the software reads each answer on screen, marks it against a scheme or rubric, and the marks and reasons are recorded digitally instead of on paper."
             },
             {
-                "question": "Does it handle OR choices?",
-                "answer": "Yes. BigChalkBox's evaluation handles OR-choice questions. Set the counting rule (for example, best 5 of 8) in your marking scheme; faculty can change any mark."
+                "question": "Is digital evaluation the same as onscreen marking?",
+                "answer": "The terms overlap and vendors use them differently. In this article, onscreen marking means examiners mark scanned scripts on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does."
             },
             {
-                "question": "What do faculty see?",
-                "answer": "The marks and the reasons for them, annotated on the scanned sheet. Faculty can change any mark."
+                "question": "Can a digital evaluation system handle OR-choice questions?",
+                "answer": "It should, and you should test it. BigChalkBox's evaluation handles OR-choice questions. Ask any vendor to show how it applies the counting rule on your own paper."
             },
             {
-                "question": "Do we need special answer booklets?",
-                "answer": "No. Students write in your usual booklets; each booklet is scanned as one PDF and uploaded in a batch."
+                "question": "Who has the final say on marks?",
+                "answer": "Faculty should. In BigChalkBox, faculty can change any mark and the first AI mark stays on record."
             },
             {
-                "question": "Who has the final say?",
-                "answer": "Faculty. BigChalkBox marks each answer against the rubric, faculty can change any mark, and the first AI mark stays on record."
+                "question": "How should we pilot a digital evaluation system?",
+                "answer": "Scan the booklets of two or three of your own courses, including one paper with OR choices, have faculty mark a sample independently, and compare the differences before you decide."
+            },
+            {
+                "question": "Does it work with scanned handwritten booklets in our usual format?",
+                "answer": "BigChalkBox takes one PDF per student, uploaded in a batch. Check this against your own booklet format in a pilot."
+            },
+            {
+                "question": "Is there a free pilot?",
+                "answer": "BigChalkBox offers a free pilot to institutions."
             }
         ]
     },
@@ -874,7 +890,7 @@ export const articles = [
             },
             {
                 "heading": "How do I link Bloom's levels to course outcomes?",
-                "content": "<p>Give every question both a Bloom&#39;s level and a CO tag. AICTE&#39;s model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42), and the policy describes linking assessment questions to performance indicators (p.14). With both tags, you can answer two moderator questions at once: is each CO assessed, and at what depth?</p>"
+                "content": "<p>Give every question both a Bloom&#39;s level and a CO tag. AICTE&#39;s model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42), and the policy describes linking assessment questions to performance indicators (p.14). With both tags, you can answer two moderator questions at once: is each CO assessed, and at what depth?</p>\n<p>For the next step, from course outcomes to programme outcomes, see <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a>.</p>"
             },
             {
                 "heading": "Mistakes to avoid when mapping",
@@ -1124,7 +1140,7 @@ export const articles = [
             },
             {
                 "heading": "How do I calculate PO attainment from CO attainment?",
-                "content": "<p>Each CO is mapped to the POs it supports with a weight. One consultant tool shows the strength of each link as Low, Medium or High (see Sources); to do arithmetic, code them as 1, 2, 3, as this example does. The PO result for a course is the weighted average of the CO attainments mapped to it:</p>\n<p><code>PO attainment = Σ (weight × CO attainment) ÷ Σ weight</code>, summed over the COs mapped to that PO</p>\n<h3>Worked example: CO-PO matrix (illustrative)</h3>\n<p>Using the 80:20 blended CO attainments (CO1 = 3.00, CO2 = 2.80, CO3 = 1.20, CO4 = 3.00):</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO3</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1 (3.00)</td>\n<td>3</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>CO2 (2.80)</td>\n<td>2</td>\n<td>-</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO3 (1.20)</td>\n<td>-</td>\n<td>1</td>\n<td>2</td>\n</tr>\n<tr>\n<td>CO4 (3.00)</td>\n<td>1</td>\n<td>-</td>\n<td>3</td>\n</tr>\n</tbody></table>\n<ul>\n<li><strong>PO1</strong> = (3×3.00 + 2×2.80 + 1×3.00) ÷ (3+2+1) = 17.6 ÷ 6 = <strong>2.93</strong></li>\n<li><strong>PO2</strong> = (2×3.00 + 1×1.20) ÷ (2+1) = 7.2 ÷ 3 = <strong>2.40</strong></li>\n<li><strong>PO3</strong> = (3×2.80 + 2×1.20 + 3×3.00) ÷ (3+2+3) = 19.8 ÷ 8 = <strong>2.48</strong> (2.475 rounded)</li>\n</ul>\n<p>This is one course&#39;s contribution to each PO. Combining several courses into a programme-level PO figure is a separate step that this article does not cover.</p>\n<p>This example uses three POs for brevity. Use the PO and PSO list from the framework your programme follows.</p>\n"
+                "content": "<p>Each CO is mapped to the POs it supports with a weight. One consultant tool shows the strength of each link as Low, Medium or High (see Sources); to do arithmetic, code them as 1, 2, 3, as this example does. The PO result for a course is the weighted average of the CO attainments mapped to it:</p>\n<p><code>PO attainment = Σ (weight × CO attainment) ÷ Σ weight</code>, summed over the COs mapped to that PO</p>\n<h3>Worked example: CO-PO matrix (illustrative)</h3>\n<p>Using the 80:20 blended CO attainments (CO1 = 3.00, CO2 = 2.80, CO3 = 1.20, CO4 = 3.00):</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO3</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1 (3.00)</td>\n<td>3</td>\n<td>2</td>\n<td>-</td>\n</tr>\n<tr>\n<td>CO2 (2.80)</td>\n<td>2</td>\n<td>-</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO3 (1.20)</td>\n<td>-</td>\n<td>1</td>\n<td>2</td>\n</tr>\n<tr>\n<td>CO4 (3.00)</td>\n<td>1</td>\n<td>-</td>\n<td>3</td>\n</tr>\n</tbody></table>\n<ul>\n<li><strong>PO1</strong> = (3×3.00 + 2×2.80 + 1×3.00) ÷ (3+2+1) = 17.6 ÷ 6 = <strong>2.93</strong></li>\n<li><strong>PO2</strong> = (2×3.00 + 1×1.20) ÷ (2+1) = 7.2 ÷ 3 = <strong>2.40</strong></li>\n<li><strong>PO3</strong> = (3×2.80 + 2×1.20 + 3×3.00) ÷ (3+2+3) = 19.8 ÷ 8 = <strong>2.48</strong> (2.475 rounded)</li>\n</ul>\n<p>This is one course&#39;s contribution to each PO. Combining several courses into a programme-level PO figure is a separate step that this article does not cover.</p>\n<p>This example uses three POs for brevity. Use the PO and PSO list from the framework your programme follows.</p>\n\n<p>For worked matrices, see <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a>.</p>"
             },
             {
                 "heading": "How do I set target levels and thresholds?",
@@ -1132,7 +1148,7 @@ export const articles = [
             },
             {
                 "heading": "Where do the marks come from, and how do I stop this being a spreadsheet exercise every semester?",
-                "content": "<p>The pain is rarely the formula. It is gathering marks that are tagged to COs, per student, per question, for every course.</p>\n<p>Three habits make it manageable:</p>\n<ul>\n<li><strong>Tag questions to COs when the paper is set,</strong> not afterwards.</li>\n<li><strong>Record marks per question,</strong> not just totals. A total cannot be split into COs after the fact.</li>\n<li><strong>Keep one marks sheet per course in a fixed layout,</strong> so the same formulas work every semester.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, and those reports show attainment figures: per-CO and per-PO levels. This article does not describe how the reports compute them.</p>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a></p>\n"
+                "content": "<p>The pain is rarely the formula. It is gathering marks that are tagged to COs, per student, per question, for every course.</p>\n<p>Three habits make it manageable:</p>\n<ul>\n<li><strong>Tag questions to COs when the paper is set,</strong> not afterwards.</li>\n<li><strong>Record marks per question,</strong> not just totals. A total cannot be split into COs after the fact.</li>\n<li><strong>Keep one marks sheet per course in a fixed layout,</strong> so the same formulas work every semester.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, and those reports show attainment figures: per-CO and per-PO levels. This article does not describe how the reports compute them.</p>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a></p>\n\n<p>To run these steps in a spreadsheet, use the free <a href=\"/blog/co-attainment-calculation-excel\">Excel template</a>.</p>"
             },
             {
                 "heading": "What should I keep on file for each course?",
@@ -1175,6 +1191,196 @@ export const articles = [
             {
                 "question": "Does BigChalkBox offer CO-PO reports?",
                 "answer": "Yes. BigChalkBox provides CO-PO reports, and the reports show attainment figures: per-CO and per-PO levels. This article does not describe how they are computed."
+            }
+        ]
+    },
+    {
+        "slug": "co-po-mapping-examples",
+        "isHtml": true,
+        "title": "CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry",
+        "metaTitle": "CO-PO Mapping Examples: 4 Sample Matrices (1/2/3) | BigChalkBox",
+        "description": "Four illustrative CO-PO mapping matrices (theory, lab, sparse, CO-PO-PSO) plus a simple method to justify each 1, 2 or 3 entry.",
+        "category": "Tutorial",
+        "tags": [
+            "CO-PO mapping",
+            "CO-PO matrix",
+            "course outcomes",
+            "programme outcomes",
+            "PSO"
+        ],
+        "publishedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "readTime": "9 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "A CO-PO mapping is a table that links each course outcome (CO) to the programme outcomes (POs) it helps build, with a strength such as 1 (low), 2 (medium) or 3 (high). Below are four example matrices for different courses, plus a method to justify each entry. Check the scale your accreditation documents use.",
+        "sections": [
+            {
+                "heading": "What is a CO-PO mapping, and why does every course file need one?",
+                "content": "<p>A course outcome (CO) says what a student can do at the end of a course. A programme outcome (PO) says what a graduate can do at the end of the programme. AICTE&#39;s Examination Reform Policy describes POs as coming from graduate attributes, with the curriculum designed down from POs to COs, and students showing achievement of COs through assessment (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.13). The CO-PO mapping is the table that records the link. It also lets you see which POs a course supports and, with the attainment arithmetic, how well.</p>\n<p>This article is about the table itself. For the arithmetic that turns it into PO attainment, see <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a>.</p>\n<p><strong>All course names, CO statements and entries below are illustrative, not from any institution.</strong> The PO columns are labelled PO1, PO2 and so on. Use your own programme&#39;s PO list; this article does not print an official PO list or say how many POs there are.</p>"
+            },
+            {
+                "heading": "What does a finished CO-PO matrix look like? Example 1: a core theory course",
+                "content": "<p><em>Illustrative, not from any institution.</em> Course: Computer Networks (theory). Blank means no mapping.</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Course outcome (short)</th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO3</th>\n<th>PO4</th>\n<th>PO5</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>Explain the layered network model</td>\n<td>3</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>Calculate subnet masks and routes for a given network</td>\n<td>3</td>\n<td>2</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>Compare routing approaches for a campus network</td>\n<td>2</td>\n<td>3</td>\n<td>2</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>Justify a design for a new branch network</td>\n<td>2</td>\n<td>2</td>\n<td>3</td>\n<td>1</td>\n<td></td>\n</tr>\n</tbody></table>\n<p>Read across a row to see where one CO contributes. Read down a column to see which COs support a PO. In this matrix PO5 is blank for every CO, which is fine for one course as long as the programme covers PO5 elsewhere.</p>"
+            },
+            {
+                "heading": "How does the mapping differ for a lab or project course?",
+                "content": "<p><em>Illustrative, not from any institution.</em> Course: Networks Laboratory.</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Course outcome (short)</th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO3</th>\n<th>PO4</th>\n<th>PO5</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>Configure a small network and record the settings</td>\n<td>2</td>\n<td></td>\n<td></td>\n<td>1</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>Test connectivity and diagnose a fault</td>\n<td>2</td>\n<td>3</td>\n<td></td>\n<td>2</td>\n<td>3</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>Work in a team to deliver a mini project</td>\n<td></td>\n<td></td>\n<td>2</td>\n<td></td>\n<td>2</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>Write a lab report with results and conclusions</td>\n<td></td>\n<td></td>\n<td></td>\n<td>3</td>\n<td>1</td>\n</tr>\n</tbody></table>\n<p>In a lab or project course, map each CO to the POs the lab work actually exercises. The same CO-to-PO logic applies; only the evidence changes (lab records, viva, project demo).</p>"
+            },
+            {
+                "heading": "How does it look for a course with few outcomes, such as mathematics or humanities?",
+                "content": "<p><em>Illustrative, not from any institution.</em> Course: Engineering Mathematics (3 COs). A sparse matrix is normal for a foundation course.</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Course outcome (short)</th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO4</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>Solve first-order differential equations</td>\n<td>3</td>\n<td>1</td>\n<td></td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>Apply Laplace transforms to a simple circuit problem</td>\n<td>3</td>\n<td>2</td>\n<td></td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>Interpret a result and state its limits</td>\n<td>1</td>\n<td>3</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<p>Do not add entries to make the matrix look fuller. A short, honest matrix is easier to defend than a dense one.</p>"
+            },
+            {
+                "heading": "What does a CO-PO-PSO matrix look like?",
+                "content": "<p><em>Illustrative, not from any institution.</em> A programme-specific outcome (PSO) is an outcome set for one programme, such as a branch. In the matrix it is an extra column group beside the POs. Course: Database Systems.</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Course outcome (short)</th>\n<th>PO1</th>\n<th>PO2</th>\n<th>PO3</th>\n<th>PSO1</th>\n<th>PSO2</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>Design a normalised schema for a given case</td>\n<td>3</td>\n<td>2</td>\n<td>2</td>\n<td>3</td>\n<td></td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>Write queries for a given requirement</td>\n<td>3</td>\n<td>2</td>\n<td></td>\n<td>3</td>\n<td>1</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>Explain how transactions keep data consistent</td>\n<td>2</td>\n<td>1</td>\n<td></td>\n<td>2</td>\n<td></td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>Evaluate two designs for a given workload</td>\n<td>2</td>\n<td>3</td>\n<td>3</td>\n<td>2</td>\n<td>2</td>\n</tr>\n</tbody></table>\n<p>Use your programme&#39;s own PSO list. Whether PSOs are required is for your institution and its accreditation body to say; this article makes no claim either way.</p>"
+            },
+            {
+                "heading": "How do I decide between 1, 2 and 3?",
+                "content": "<p>Use the same three questions for every entry and write one line of evidence for each:</p>\n<ol>\n<li><strong>Where is it taught?</strong> (units, lectures, labs)</li>\n<li><strong>How is it assessed?</strong> (which questions, assignments or lab tasks)</li>\n<li><strong>At what depth?</strong> Use the cognitive demand of the CO&#39;s verb. A CO that only asks the student to recall is a weaker link to a design-oriented PO than one that asks them to justify a design. For levels and verbs, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">how to map exam questions to Bloom&#39;s Taxonomy</a>.</li>\n</ol>\n<p>A rule of thumb, which is this article&#39;s own suggestion: <strong>3</strong> where the CO is taught in depth and assessed directly; <strong>2</strong> where it is taught and assessed in part; <strong>1</strong> where it is touched on or assessed lightly. If you cannot name where it is assessed, leave the cell blank.</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>PO</th>\n<th>Strength</th>\n<th>Evidence (illustrative)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO3</td>\n<td>PO2</td>\n<td>3</td>\n<td>Taught in Unit 3 with case studies; assessed in Q4 (15 marks) and the unit test</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>PO2</td>\n<td>2</td>\n<td>Taught in Unit 2; assessed in one 5-mark part of Q3</td>\n</tr>\n<tr>\n<td>CO1</td>\n<td>PO4</td>\n<td>1</td>\n<td>Mentioned in Unit 1; no direct assessment</td>\n</tr>\n</tbody></table>\n<p>A &quot;1&quot; with no assessment evidence is a signal to either add an assessment or remove the entry.</p>"
+            },
+            {
+                "heading": "How do I check the mapping against the question paper?",
+                "content": "<p>A mapping is only useful if the paper assesses it. Before the exam:</p>\n<ul>\n<li>Every CO is assessed by at least one question.</li>\n<li>Each question carries a CO tag. AICTE&#39;s model question papers tag each question with a Bloom&#39;s level, a CO and a PO (Appendix C, e.g. p.42), and the policy describes linking assessment questions to performance indicators (p.14). Both are dated 2018; check current documents.</li>\n<li>The marks per CO roughly match the weight you gave that CO in the matrix.</li>\n</ul>\n<p>The <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a> turns this into a sign-off step. BigChalkBox&#39;s printable papers show the course outcome where one is mapped.</p>"
+            },
+            {
+                "heading": "What mistakes weaken a mapping?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>3 in almost every cell</td>\n<td>The matrix says nothing about emphasis</td>\n<td>Use 1, 2 and 3 to show real differences</td>\n</tr>\n<tr>\n<td>A CO that no question assesses</td>\n<td>The CO cannot be shown as attained</td>\n<td>Add an assessment or reword the CO</td>\n</tr>\n<tr>\n<td>A matrix copied from another course</td>\n<td>Entries do not match what is taught</td>\n<td>Rebuild it from your CO statements</td>\n</tr>\n<tr>\n<td>PO wording that differs from the programme&#39;s list</td>\n<td>Mismatch with the programme documents</td>\n<td>Copy PO text from your programme&#39;s own list</td>\n</tr>\n<tr>\n<td>Entries with no evidence</td>\n<td>Cannot be defended if asked</td>\n<td>Keep a line of evidence per entry</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "Reviewer checklist",
+                "content": "<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>Why</th>\n<th>How to fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Strength scale stated (1/2/3 and what each means)</td>\n<td>Readers need the key</td>\n<td>Add a line under the matrix</td>\n</tr>\n<tr>\n<td>Each CO has at least one entry</td>\n<td>A CO that maps nowhere is unusual</td>\n<td>Review the CO or the PO list</td>\n</tr>\n<tr>\n<td>Each entry has evidence</td>\n<td>Entries can be defended</td>\n<td>Add the unit and the assessment</td>\n</tr>\n<tr>\n<td>Each CO appears on the question paper</td>\n<td>The mapping is assessed</td>\n<td>Tag questions with CO</td>\n</tr>\n<tr>\n<td>PO text matches your programme</td>\n<td>Consistency across course files</td>\n<td>Paste from the programme list</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How do I turn the matrix into PO attainment?",
+                "content": "<p>Weight each CO&#39;s attainment by its entry in the matrix and combine them per PO. The arithmetic, with a worked example, is in <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a>.</p>"
+            },
+            {
+                "heading": "How does BigChalkBox fit in?",
+                "content": "<p>BigChalkBox provides CO-PO reports. They are built from the course outcomes and the CO-PO matrix your institution supplies, and show the CO-PO correlation matrix and attainment-style figures. The mapping itself is your institution&#39;s decision. See <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a> and <a href=\"/products/qp-generation\">QP Generation</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.13, 14, 21-24 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. The policy dates from 2018; check current documents.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a> · <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a> · <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to build better test papers for fair student assessment</a></p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What do 1, 2 and 3 mean in a CO-PO matrix?",
+                "answer": "In this article, 1 means low, 2 medium and 3 high contribution of a course outcome to a programme outcome. Check the scale your accreditation documents use, and state the scale you use in the course file."
+            },
+            {
+                "question": "How many course outcomes should a course have?",
+                "answer": "This article gives no number. The count is your institution's choice; write as many as the course genuinely teaches and assesses."
+            },
+            {
+                "question": "Can one course outcome map to several programme outcomes?",
+                "answer": "Yes. Map a course outcome to every programme outcome it genuinely helps build, and keep one line of evidence for each entry, such as where it is taught and how it is assessed."
+            },
+            {
+                "question": "Do I have to map every programme outcome in every course?",
+                "answer": "No. A single course normally supports only some programme outcomes. Leave the others blank and make sure the whole programme covers all of them across its courses."
+            },
+            {
+                "question": "What is a PSO and where does it go?",
+                "answer": "A programme-specific outcome (PSO) is an outcome set for a particular programme. In a CO-PO-PSO matrix it is an extra column group beside the POs, mapped with the same 1, 2 or 3 scale."
+            },
+            {
+                "question": "Does BigChalkBox generate CO-PO mapping?",
+                "answer": "BigChalkBox provides CO-PO reports. They are built from the course outcomes and the CO-PO matrix your institution supplies, and show the CO-PO correlation matrix and attainment-style figures."
+            }
+        ]
+    },
+    {
+        "slug": "co-attainment-calculation-excel",
+        "isHtml": true,
+        "title": "CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas",
+        "metaTitle": "CO Attainment Calculation in Excel: Free Workbook | BigChalkBox",
+        "description": "Download a free Excel workbook for CO attainment: enter marks per question, get CO levels, a direct and indirect blend, and PO attainment. Formulas shown.",
+        "category": "Tools",
+        "tags": [
+            "CO attainment Excel",
+            "CO attainment template",
+            "CO PO attainment excel format",
+            "course outcomes",
+            "Excel workbook"
+        ],
+        "publishedAt": "2026-12-15",
+        "updatedAt": "2026-12-15",
+        "readTime": "7 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "To calculate CO attainment in Excel, tag each question with a course outcome, enter every student's marks per question, count the share of students above your target score for each outcome, then convert that share to a level. Blend direct and indirect results using weights you set and record. The free workbook below does this with visible formulas.",
+        "sections": [
+            {
+                "heading": "",
+                "content": "<p><strong><a href=\"/downloads/co-attainment-template.xlsx\">Download the workbook (co-attainment-template.xlsx)</a></strong>. Free to download and use. No sign-up, no macros. The sample data in it is illustrative; replace it with your own.</p>\n<p>This page is about the file. For why each step exists and what the numbers mean, see the <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation guide</a> (method explained).</p>"
+            },
+            {
+                "heading": "What does the workbook contain?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Sheet</th>\n<th>What you enter</th>\n<th>What it returns</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Start here</td>\n<td>Nothing</td>\n<td>Instructions</td>\n</tr>\n<tr>\n<td>Setup</td>\n<td>Target score, level bands, direct and indirect weights</td>\n<td>The values every other sheet uses</td>\n</tr>\n<tr>\n<td>Question_CO_Map</td>\n<td>Each question&#39;s maximum marks and CO tag</td>\n<td>The question-to-CO map</td>\n</tr>\n<tr>\n<td>Marks</td>\n<td>Each student&#39;s marks per question; AB for absent</td>\n<td>Nothing (it is the data)</td>\n</tr>\n<tr>\n<td>CO_Marks</td>\n<td>Nothing</td>\n<td>Each student&#39;s marks per CO</td>\n</tr>\n<tr>\n<td>CO_Result</td>\n<td>The indirect level for each CO (0 to 3)</td>\n<td>Direct attainment %, direct level, and the blended CO attainment</td>\n</tr>\n<tr>\n<td>CO_PO_Matrix</td>\n<td>1, 2 or 3 where a CO supports a PO or PSO</td>\n<td>PO and PSO attainment for the course</td>\n</tr>\n</tbody></table>\n<p>Limits: 6 COs, 12 questions and 100 students per file, one course at a time.</p>"
+            },
+            {
+                "heading": "How do I fill it in, step by step?",
+                "content": "<ol>\n<li><strong>Setup.</strong> Set the target (a student attains a CO at or above this share of the CO&#39;s marks), the three level bands and the direct weight. The sample uses 60%, bands of 70/60/50% and an 80:20 split.</li>\n<li><strong>Question_CO_Map.</strong> For each question enter the maximum marks and one CO tag (CO1 to CO6). If a question serves two COs, split its marks into two parts and tag each part.</li>\n<li><strong>Marks.</strong> One row per student, one column per question. Type <code>AB</code> in column B for an absent student; that student is left out of every count. Leave a question cell blank only when the student scored zero.</li>\n<li><strong>CO_Result.</strong> Read the direct attainment and level. Type each CO&#39;s indirect level (from your course-exit survey, converted to 0 to 3) in the yellow column.</li>\n<li><strong>CO_PO_Matrix.</strong> Enter the mapping strengths and read the PO row at the bottom.</li>\n</ol>"
+            },
+            {
+                "heading": "Which formulas does it use?",
+                "content": "<p>All formulas are plain Excel and visible. No macros.</p>\n<table>\n<thead>\n<tr>\n<th>Where</th>\n<th>Formula</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO_Marks!B2</td>\n<td><code>=SUMIF(Question_CO_Map!$C$2:$C$13,B$3,Question_CO_Map!$B$2:$B$13)</code></td>\n<td>Maximum marks available for the CO</td>\n</tr>\n<tr>\n<td>CO_Marks!B4</td>\n<td><code>=IF(OR(Marks!$A4=&quot;&quot;,Marks!$B4=&quot;AB&quot;,B$2=0),&quot;&quot;,SUMIF(Marks!$C$3:$N$3,B$3,Marks!$C4:$N4))</code></td>\n<td>One student&#39;s marks on the CO; blank if absent</td>\n</tr>\n<tr>\n<td>CO_Result!C2</td>\n<td><code>=IF(B2=0,&quot;&quot;,COUNT(CO_Marks!B4:B103))</code></td>\n<td>Students assessed</td>\n</tr>\n<tr>\n<td>CO_Result!D2</td>\n<td><code>=IF(B2=0,&quot;&quot;,COUNTIF(CO_Marks!B4:B103,&quot;&gt;=&quot;&amp;ROUND(Setup!$B$3*B2,6)))</code></td>\n<td>Students at or above the target</td>\n</tr>\n<tr>\n<td>CO_Result!E2</td>\n<td><code>=IF(OR(B2=0,C2=0),&quot;&quot;,D2/C2)</code></td>\n<td>Direct attainment %</td>\n</tr>\n<tr>\n<td>CO_Result!F2</td>\n<td><code>=IF(E2=&quot;&quot;,&quot;&quot;,IF(E2&gt;=Setup!$B$4,3,IF(E2&gt;=Setup!$B$5,2,IF(E2&gt;=Setup!$B$6,1,0))))</code></td>\n<td>Direct level from your bands</td>\n</tr>\n<tr>\n<td>CO_Result!H2</td>\n<td><code>=IF(OR(F2=&quot;&quot;,G2=&quot;&quot;),&quot;&quot;,Setup!$B$7*F2+Setup!$B$8*G2)</code></td>\n<td>Blend of direct and indirect</td>\n</tr>\n<tr>\n<td>CO_PO_Matrix!B9</td>\n<td><code>=IF(SUMPRODUCT(B2:B7,--ISNUMBER(CO_Result!$H$2:$H$7))=0,&quot;&quot;,SUMPRODUCT(B2:B7,CO_Result!$H$2:$H$7)/SUMPRODUCT(B2:B7,--ISNUMBER(CO_Result!$H$2:$H$7)))</code></td>\n<td>Weighted average of CO attainment for one PO</td>\n</tr>\n</tbody></table>\n<p>Each row&#39;s formula is copied down for the other COs and across for the other POs. The formulas implement the method in the <a href=\"/blog/co-po-attainment-calculation\">guide</a>; they are this workbook&#39;s convention, not a regulator&#39;s format.</p>"
+            },
+            {
+                "heading": "How do I change the target, bands and weights?",
+                "content": "<p>Edit the yellow cells on Setup. These are your institution&#39;s choices; the workbook ships with example values only. Set them before the exam, record what you adopted, and keep them from year to year so results are comparable. The guide explains why.</p>\n<table>\n<thead>\n<tr>\n<th>Input cell</th>\n<th>Example in the file</th>\n<th>Your choice</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Setup!B3 target share</td>\n<td>60%</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Setup!B4 to B6 level bands</td>\n<td>70%, 60%, 50%</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Setup!B7 direct weight</td>\n<td>80% (indirect is 1 minus this)</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>CO_PO_Matrix entries</td>\n<td>1, 2 or 3</td>\n<td>Yes</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "Can I paste marks from my own sheet?",
+                "content": "<p>Yes, into the Marks sheet starting at row 4. Keep one row per student, one column per question, in the order of Question_CO_Map. Do not merge cells. Do not put totals inside the question columns. Use <code>AB</code> in column B for absent students instead of zeros. All questions should be marked on the same scale as the maximum marks you entered.</p>"
+            },
+            {
+                "heading": "How do I check the result is right?",
+                "content": "<p>The file opens with sample data: 40 students, one 50-mark paper with six questions. <em>Illustrative, not real data.</em> If you enter the same values, you should see:</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Students at or above target (of 40)</th>\n<th>Direct attainment</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Blend 80:20</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>34</td>\n<td>85%</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>30</td>\n<td>75%</td>\n<td>3</td>\n<td>2</td>\n<td>2.80</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>22</td>\n<td>55%</td>\n<td>1</td>\n<td>2</td>\n<td>1.20</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>28</td>\n<td>70%</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n</tr>\n</tbody></table>\n<p>With the sample CO-PO matrix (three POs), the PO results are PO1 = 2.93, PO2 = 2.40 and PO3 = 2.48 (2.475 rounded). These are the same numbers as the worked example in the guide, so the two pages agree. Check one student by hand: Student 001 scores 7 of 10 on CO1, 13 of 20 on CO2, 5 of 10 on CO3 and 8 of 10 on CO4.</p>\n<h3>Common errors</h3>\n<table>\n<thead>\n<tr>\n<th>Error</th>\n<th>Cause</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Result is blank for a CO</td>\n<td>No question is tagged to it</td>\n<td>Tag at least one question</td>\n</tr>\n<tr>\n<td>Attainment looks too low</td>\n<td>Absent students typed as 0</td>\n<td>Type <code>AB</code> in column B</td>\n</tr>\n<tr>\n<td>Odd results after pasting</td>\n<td>Merged cells or a total column inside the marks</td>\n<td>Paste values only, one row per student</td>\n</tr>\n<tr>\n<td>Numbers do not match the guide</td>\n<td>Different target, bands or weights in Setup</td>\n<td>Reset Setup to the example values</td>\n</tr>\n<tr>\n<td>Marks double-counted</td>\n<td>One question tagged to two COs without splitting its marks</td>\n<td>Split the marks and tag each part</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "What are the limits of an Excel file?",
+                "content": "<ul>\n<li>One course at a time, and every semester starts from a copy.</li>\n<li>Marks have to be copied in from wherever they are kept, by hand.</li>\n<li>Versions drift when files are emailed between faculty and the IQAC coordinator.</li>\n<li>The workbook does not check that your question paper assesses every CO; see the <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a> for that.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, built from the outcomes and the CO-PO matrix your institution supplies. Its reports also include a question-wise analysis; see <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>. The Excel file is free and separate.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<ol>\n<li>AICTE, <em>Examination Reform Policy</em>, November 2018, pp.13, 14 and Appendix C: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a>. It describes POs and COs and links assessment questions to them (pp.13-14), and its model question papers tag each question with a CO (Appendix C, e.g. p.42). The policy dates from 2018; check current documents. The level bands, 60% target and 80:20 weights in the workbook are example values, not taken from this document.</li>\n</ol>\n<p>Related reading: <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation (method explained)</a> · <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a> · <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a></p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "Is the CO attainment Excel file free?",
+                "answer": "Yes. The workbook is free to download and use."
+            },
+            {
+                "question": "Does the workbook follow an NBA or NAAC format?",
+                "answer": "No regulator format is claimed. Institutions choose their own targets, level bands and direct-to-indirect weights. Set them in the input cells and keep a record of what you adopted."
+            },
+            {
+                "question": "Can I change the target score and the weights?",
+                "answer": "Yes. Target percentage, level bands and the direct and indirect weights are input cells on the Setup sheet."
+            },
+            {
+                "question": "How are absent students handled?",
+                "answer": "Type AB in column B of the Marks sheet. That student is left out of every count for the course. This is the workbook's own convention, not a rule from a regulator."
+            },
+            {
+                "question": "Does the workbook calculate PO attainment as well?",
+                "answer": "Yes. After CO attainment, the CO_PO_Matrix sheet weights each outcome's result by your 1, 2 or 3 entries to give a PO figure for the course. See the method guide for the formula."
+            },
+            {
+                "question": "Do I need macros?",
+                "answer": "No. The workbook uses plain formulas and no macros."
+            },
+            {
+                "question": "Does BigChalkBox generate CO-PO reports?",
+                "answer": "BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate."
             }
         ]
     },
