@@ -28,6 +28,27 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
+URL: https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation
+Updated: 2026-12-18
+
+Onscreen marking (OSM) means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. Manual evaluation means marking the physical booklet by hand. OSM changes where marks are recorded and checked, not who judges the answer. To compare them, look at the workflow, the record, review and security, and test on your own scripts.
+
+#### What is onscreen marking?
+Onscreen marking means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. The marks are recorded digitally against each question.
+
+#### Is onscreen marking the same as digital evaluation?
+The terms overlap and vendors use them differently. In this article, onscreen marking means the examiner marks every answer on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does.
+
+#### Does onscreen marking use AI?
+Not by definition. The examiner marks the answers; some products add AI assistance. Ask the vendor which one you are buying.
+
+#### What do I need before moving from manual to onscreen evaluation?
+Scanned booklets in a readable format, a way to allocate scripts to examiners, a way to record and check marks, a logged record of changes, and examiner training. Test these in a pilot on your own scripts.
+
+#### Does BigChalkBox offer onscreen marking?
+BigChalkBox's evaluation is AI-assisted: it reads scanned handwritten sheets and marks each answer against the rubric, and faculty can change any mark. The first AI mark stays on record.
+
 ### How to Choose a Digital Evaluation System in India: A Buyer's Checklist
 URL: https://bigchalkbox.com/blog/best-exam-grading-software-india-2026
 Updated: 2026-12-15
