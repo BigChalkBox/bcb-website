@@ -548,7 +548,7 @@ export const articles = [
             "buyer's checklist"
         ],
         "publishedAt": "2026-03-30",
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-18",
         "readTime": "7 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -586,7 +586,7 @@ export const articles = [
             },
             {
                 "heading": "Where does BigChalkBox fit?",
-                "content": "<p><a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a> reads scanned handwritten sheets (one PDF per student, uploaded in a batch), matches each answer to its question, marks it against the rubric criterion by criterion, and annotates the marks and reasons on the scan. Faculty can change any mark, and the first AI mark stays on record. It handles OR-choice questions. Multi-student PDFs are split automatically and regional Indian scripts are read; test both on your own sample. Rubrics are drafted from faculty model answers, and faculty review, edit and approve each rubric before grading. The audit log records every mark adjustment, and BigChalkBox provides eight reports including CO and CO-PO mapping. Students see their own results and can raise score queries. All data is encrypted at rest and in transit.</p>\n<p>Evaluation is priced in INR by package and institution size. BigChalkBox offers a free pilot to institutions. BigChalkBox is in paid use at two universities and one coaching institute in India.</p>\n<p>Test it on your own papers: <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or see <a href=\"/pricing\">pricing</a>.</p>"
+                "content": "<p><a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a> reads scanned handwritten sheets (one PDF per student, uploaded in a batch), matches each answer to its question, marks it against the rubric criterion by criterion, and annotates the marks and reasons on the scan. Faculty can change any mark, and the first AI mark stays on record. It handles OR-choice questions. Multi-student PDFs are split automatically and regional Indian scripts are read; test both on your own sample. Rubrics are drafted from faculty model answers, and faculty review, edit and approve each rubric before grading. The audit log records every mark adjustment, and BigChalkBox provides eight reports including CO and CO-PO mapping. Students see their own results and can raise score queries. All data is encrypted at rest and in transit.</p>\n<p>BigChalkBox's evaluation is planned to handle about 900 answer sheets a day per GPU, and capacity grows as GPUs are added. Here an answer sheet is one student's scanned answer booklet, and 900 is a planning figure, not a guarantee; ask any vendor, including us, to show capacity on your own scripts. Evaluation is priced in INR by package and institution size. BigChalkBox offers a free pilot to institutions. BigChalkBox is in paid use at two universities and one coaching institute in India.</p>\n<p>Test it on your own papers: <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or see <a href=\"/pricing\">pricing</a>.</p>"
             },
             {
                 "heading": "Related reading",
