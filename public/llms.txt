@@ -35,6 +35,7 @@
 
 ## Blog
 
+- https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation — Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
 - https://bigchalkbox.com/blog/best-exam-grading-software-india-2026 — How to Choose a Digital Evaluation System in India: A Buyer's Checklist
 - https://bigchalkbox.com/blog/co-po-mapping-examples — CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
 - https://bigchalkbox.com/blog/co-attainment-calculation-excel — CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas

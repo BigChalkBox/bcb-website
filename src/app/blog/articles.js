@@ -562,7 +562,7 @@ export const articles = [
             },
             {
                 "heading": "What should a digital evaluation system do, end to end?",
-                "content": "<ol>\n<li><strong>Scan and upload</strong> the booklets, usually one PDF per student.</li>\n<li><strong>Read and match</strong> each answer to the question it answers.</li>\n<li><strong>Mark</strong> against a scheme or rubric.</li>\n<li><strong>Review:</strong> an examiner checks and changes marks.</li>\n<li><strong>Publish</strong> results and reports, with a record of changes.</li>\n</ol>\n<p>A tool that does steps 1 to 3 but leaves review and records weak will cause trouble at result time.</p>"
+                "content": "<ol>\n<li><strong>Scan and upload</strong> the booklets, usually one PDF per student.</li>\n<li><strong>Read and match</strong> each answer to the question it answers.</li>\n<li><strong>Mark</strong> against a scheme or rubric.</li>\n<li><strong>Review:</strong> an examiner checks and changes marks.</li>\n<li><strong>Publish</strong> results and reports, with a record of changes.</li>\n</ol>\n<p>A tool that does steps 1 to 3 but leaves review and records weak will cause trouble at result time.</p>\n<p>For how the two ways of marking differ, see <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>.</p>"
             },
             {
                 "heading": "Which criteria matter most?",
@@ -724,7 +724,7 @@ export const articles = [
             },
             {
                 "heading": "What does the digital workflow look like?",
-                "content": "<p>After scanning, evaluation works from the digital copy.</p>\n<table>\n<thead>\n<tr>\n<th>Aspect</th>\n<th>Physical process</th>\n<th>Digital process</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Where faculty work</td>\n<td>At a central hall</td>\n<td>Faculty review the scans in BigChalkBox</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Each answer read and scored by hand</td>\n<td>Each answer marked criterion by criterion against the rubric</td>\n</tr>\n<tr>\n<td>Tracing changes</td>\n<td>Hard to trace who changed which mark</td>\n<td>The audit log records sign-ins, sheet uploads and deletions, and every mark change with the old and new total</td>\n</tr>\n</tbody></table>\n<p>This removes the transport and hall logistics from the evaluation cycle.</p>"
+                "content": "<p>After scanning, evaluation works from the digital copy.</p>\n<table>\n<thead>\n<tr>\n<th>Aspect</th>\n<th>Physical process</th>\n<th>Digital process</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Where faculty work</td>\n<td>At a central hall</td>\n<td>Faculty review the scans in BigChalkBox</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Each answer read and scored by hand</td>\n<td>Each answer marked criterion by criterion against the rubric</td>\n</tr>\n<tr>\n<td>Tracing changes</td>\n<td>Hard to trace who changed which mark</td>\n<td>The audit log records sign-ins, sheet uploads and deletions, and every mark change with the old and new total</td>\n</tr>\n</tbody></table>\n<p>This removes the transport and hall logistics from the evaluation cycle.</p>\n<p>For a step-by-step comparison with paper marking, see <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>.</p>"
             },
             {
                 "heading": "Worked example: one cycle across many colleges",
@@ -767,6 +767,89 @@ export const articles = [
             {
                 "question": "What record is kept?",
                 "answer": "The audit log records sign-ins, paper, question and rubric edits, sheet uploads and deletions, every mark change with the old and new total, and user and role changes. The first AI mark stays on record."
+            }
+        ]
+    },
+    {
+        "slug": "onscreen-marking-vs-manual-evaluation",
+        "isHtml": true,
+        "title": "Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System",
+        "metaTitle": "Onscreen Marking vs Manual Evaluation: What Changes",
+        "description": "Onscreen marking vs manual evaluation of answer scripts: definitions, a step-by-step comparison, and the questions to ask before you adopt a system.",
+        "category": "Comparison",
+        "tags": [
+            "onscreen marking",
+            "OSM",
+            "manual evaluation",
+            "digital evaluation",
+            "answer script evaluation"
+        ],
+        "publishedAt": "2026-12-18",
+        "updatedAt": "2026-12-18",
+        "readTime": "6 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Onscreen marking (OSM) means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. Manual evaluation means marking the physical booklet by hand. OSM changes where marks are recorded and checked, not who judges the answer. To compare them, look at the workflow, the record, review and security, and test on your own scripts.",
+        "sections": [
+            {
+                "heading": "What is onscreen marking?",
+                "content": "<p>In onscreen marking, answer booklets are scanned, and an examiner reads each script on a screen and enters marks there. The marks are recorded digitally against each question. The examiner still makes the judgement; the system holds the script, the marks and the record. Vendors and institutions use several names for this, such as digital evaluation or onscreen evaluation, so ask each vendor exactly what its product covers.</p>"
+            },
+            {
+                "heading": "How does manual evaluation work, and where can it get stuck?",
+                "content": "<p>In manual evaluation, the physical booklets are moved to examiners, marked by hand, and the marks are totalled and transcribed. Points where a paper process can slow down or lose information:</p>\n<ul>\n<li>Booklets have to be physically moved and tracked.</li>\n<li>Totals and transcriptions are done by hand and can contain arithmetic errors.</li>\n<li>Moderation needs the booklet to be at hand.</li>\n<li>The record of who marked what, and what changed, depends on paper notes.</li>\n</ul>\n<p>This is a description of the process, not a measure of how often any of these happen.</p>"
+            },
+            {
+                "heading": "How do onscreen marking and manual evaluation compare, step by step?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Step</th>\n<th>Manual evaluation</th>\n<th>Onscreen marking</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Collecting scripts</td>\n<td>Physical booklets are gathered and moved</td>\n<td>Booklets are scanned once, then viewed on screen</td>\n</tr>\n<tr>\n<td>Allocating to examiners</td>\n<td>Booklets are handed out</td>\n<td>Scripts are assigned in the system</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>The examiner writes marks on the paper</td>\n<td>The examiner enters marks on screen</td>\n</tr>\n<tr>\n<td>Totalling</td>\n<td>Added by hand</td>\n<td>Added by the system</td>\n</tr>\n<tr>\n<td>Moderation or second look</td>\n<td>Needs the booklet</td>\n<td>A second examiner can open the same scan</td>\n</tr>\n<tr>\n<td>Record of changes</td>\n<td>Paper notes</td>\n<td>Recorded in the system, if the system keeps a log</td>\n</tr>\n<tr>\n<td>Result and queries</td>\n<td>Transcribed to a mark list</td>\n<td>Marks come from the same record</td>\n</tr>\n</tbody></table>\n<p>The scan is the dependency: if a page is unreadable on screen, the examiner cannot mark it fairly. Check scan quality before you judge any system.</p>"
+            },
+            {
+                "heading": "What changes for the examiner, the Controller of Examinations and the student?",
+                "content": "<ul>\n<li><strong>Examiner:</strong> reads on a screen, not paper. Training on the screen and a trial on real scripts matter.</li>\n<li><strong>Controller of Examinations (COE):</strong> can see allocation and progress in one place, if the system provides it, and depends on the scan pipeline.</li>\n<li><strong>Student:</strong> may see results and raise queries through a defined route, if the system provides one. Ask how re-evaluation requests are handled.</li>\n</ul>"
+            },
+            {
+                "heading": "Where does AI-assisted evaluation fit?",
+                "content": "<p>Onscreen marking has the examiner mark every answer. In AI-assisted evaluation, software reads the scanned script, matches each answer to its question and proposes marks against a rubric, and faculty review them. These are different categories: ask a vendor which one it sells. For the criteria table and pilot plan, see the <a href=\"/blog/best-exam-grading-software-india-2026\">digital evaluation buyer&#39;s checklist</a>. For how AI marking compares with manual marking on time and effort, see <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">answer sheet evaluation vs manual grading</a>.</p>"
+            },
+            {
+                "heading": "What should I ask before adopting an onscreen system?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Question to ask</th>\n<th>Why it matters</th>\n<th>How to test it</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>How are scans checked for readability?</td>\n<td>Unreadable pages cannot be marked fairly</td>\n<td>Scan a sample of your own booklets</td>\n</tr>\n<tr>\n<td>Can an examiner see the question paper and scheme beside the script?</td>\n<td>Marking needs the scheme in front of the examiner</td>\n<td>Mark a few scripts yourself</td>\n</tr>\n<tr>\n<td>How are marks totalled and checked?</td>\n<td>Arithmetic errors can occur in a paper process</td>\n<td>Compare the system total with a hand total on a sample</td>\n</tr>\n<tr>\n<td>What is logged, and who can see it?</td>\n<td>You need a record at appeal time</td>\n<td>Ask for the log from your pilot</td>\n</tr>\n<tr>\n<td>How are second marking and moderation done?</td>\n<td>Moderation needs a second view</td>\n<td>Run one moderation round in the pilot</td>\n</tr>\n<tr>\n<td>How do students raise and track queries?</td>\n<td>Re-evaluation needs a route</td>\n<td>Walk through it as a student</td>\n</tr>\n<tr>\n<td>How is data protected, and what are the exit terms?</td>\n<td>You hold exam records</td>\n<td>Ask for the terms in writing</td>\n</tr>\n<tr>\n<td>Can a pilot run on our scripts before we buy?</td>\n<td>A vendor&#39;s demo scripts tell you little about yours</td>\n<td>Agree the pilot in writing</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How should we compare the two on our own scripts?",
+                "content": "<ol>\n<li>Pick two or three courses, including one with OR-choice questions.</li>\n<li>Mark a sample by hand as you do today, and record the time and the marks.</li>\n<li>Scan the same booklets and have examiners mark them on screen.</li>\n<li>Compare the marks, the totals, the time taken and the record you end up with.</li>\n<li>Log every difference with its reason before deciding.</li>\n</ol>\n<p>Use your own measured results. This article gives no time or accuracy figure for either method.</p>"
+            },
+            {
+                "heading": "What mistakes should we avoid?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Judging on a vendor demo</td>\n<td>Surprises on real scripts</td>\n<td>Pilot on your own scripts</td>\n</tr>\n<tr>\n<td>Ignoring scan quality</td>\n<td>Unreadable pages</td>\n<td>Test scanning first</td>\n</tr>\n<tr>\n<td>No training for examiners</td>\n<td>Slow or inconsistent marking</td>\n<td>Train and run a trial</td>\n</tr>\n<tr>\n<td>No record of changes</td>\n<td>Cannot explain a mark at appeal</td>\n<td>Check what is logged</td>\n</tr>\n<tr>\n<td>Treating onscreen marking as automatic</td>\n<td>Examiners still judge every answer</td>\n<td>Be clear which category you are buying</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How does BigChalkBox fit in?",
+                "content": "<p>BigChalkBox&#39;s <a href=\"/products/dases\">evaluation</a> is the AI-assisted category. It reads scanned handwritten sheets (one PDF per student, uploaded in a batch), matches each answer to its question, marks it against the rubric criterion by criterion, and annotates the marks and reasons on the scan. Faculty can change any mark, and the first AI mark stays on record. The audit log records every mark adjustment with the old and new total. For the end-to-end workflow, see <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">how to manage answer sheet evaluation</a> and <a href=\"/blog/automated-exam-evaluation-software-india\">automated exam evaluation software in India</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is onscreen marking?",
+                "answer": "Onscreen marking means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. The marks are recorded digitally against each question."
+            },
+            {
+                "question": "Is onscreen marking the same as digital evaluation?",
+                "answer": "The terms overlap and vendors use them differently. In this article, onscreen marking means the examiner marks every answer on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does."
+            },
+            {
+                "question": "Does onscreen marking use AI?",
+                "answer": "Not by definition. The examiner marks the answers; some products add AI assistance. Ask the vendor which one you are buying."
+            },
+            {
+                "question": "What do I need before moving from manual to onscreen evaluation?",
+                "answer": "Scanned booklets in a readable format, a way to allocate scripts to examiners, a way to record and check marks, a logged record of changes, and examiner training. Test these in a pilot on your own scripts."
+            },
+            {
+                "question": "Does BigChalkBox offer onscreen marking?",
+                "answer": "BigChalkBox's evaluation is AI-assisted: it reads scanned handwritten sheets and marks each answer against the rubric, and faculty can change any mark. The first AI mark stays on record."
             }
         ]
     },
