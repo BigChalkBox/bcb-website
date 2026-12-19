@@ -20,7 +20,7 @@ const FadeIn = ({ children, delay = 0, className = "" }) => (
 )
 import './DASESLanding.css'
 
-export default function DASESLanding() {
+export default function DASESLanding({ answer = null }) {
     const [openFaq, setOpenFaq] = useState(1)
     const [activeStep, setActiveStep] = useState(2)
 
@@ -290,6 +290,8 @@ export default function DASESLanding() {
                             </div>
                         </FadeIn>
                     </section >
+
+                    {answer}
 
                     {/* ==================== FAQ ==================== */}
                     < section className="lp-faq" id="faq" >

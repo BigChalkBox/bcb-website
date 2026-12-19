@@ -1,5 +1,7 @@
 // Server wrapper to provide metadata for the 'use client' Question Paper Moderation page
 import QPModerationPage from './client-page'
+import ProductAnswer from '../../../components/products/ProductAnswer'
+import { qpModerationFaq, faqPageLd } from '../../../data/productFaq'
 
 export const metadata = {
     title: { absolute: "AI Question Paper Moderation for Indian Universities" },
@@ -63,6 +65,7 @@ const jsonLd = {
                 },
             ],
         },
+        faqPageLd(qpModerationFaq),
     ],
 }
 
@@ -73,7 +76,7 @@ export default function QPModerationServerPage() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
-            <QPModerationPage />
+            <QPModerationPage answer={<ProductAnswer faq={qpModerationFaq} />} />
         </>
     )
 }
