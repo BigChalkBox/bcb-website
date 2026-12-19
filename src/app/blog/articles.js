@@ -36,11 +36,11 @@ export const articles = [
             },
             {
                 "heading": "Step 2: Write the rubric as markable criteria",
-                "content": "<p>A rubric breaks a 10-mark question into the elements that earn marks, so paper number 1 and paper number 500 are marked to the same standard. Write criteria that can be checked (&quot;states the definition&quot;, &quot;gives two causes&quot;), not impressions (&quot;good answer&quot;). Marking against criteria means the evaluator decides mark by mark instead of by impression.</p>\n<p><em>Illustrative, not real data.</em> A 10-mark question might be split: definition (2), two causes (4), an example (2), conclusion (2).</p>"
+                "content": "<p>A rubric breaks a 10-mark question into the elements that earn marks, so paper number 1 and paper number 500 are marked to the same standard. Write criteria that can be checked (&quot;states the definition&quot;, &quot;gives two causes&quot;), not impressions (&quot;good answer&quot;). Marking against criteria means the evaluator decides mark by mark instead of by impression.</p>\n<p><em>Illustrative, not real data.</em> A 10-mark question might be split: definition (2), two causes (4), an example (2), conclusion (2).</p>\n<p>For how to write the key itself, see <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">how to create an accurate answer key</a>.</p>"
             },
             {
                 "heading": "Step 3: Mark each answer against the rubric",
-                "content": "<p>BigChalkBox marks each answer against the rubric, criterion by criterion. For example, if the rubric awards 2 marks for a specific legal definition, each answer is read and checked against that criterion, and the mark and reason are shown on the scan. The faculty member then reviews marks that are already broken down by criterion, instead of reading every answer from scratch. See <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">AI vs manual grading</a> and <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>"
+                "content": "<p>BigChalkBox marks each answer against the rubric, criterion by criterion. For example, if the rubric awards 2 marks for a specific legal definition, each answer is read and checked against that criterion, and the mark and reason are shown on the scan. The faculty member then reviews marks that are already broken down by criterion, instead of reading every answer from scratch. See <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">AI vs manual grading</a> and <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>\n<p>For what a rubric means here, see <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric in AI is</a>.</p>"
             },
             {
                 "heading": "Step 4: Faculty review",
@@ -60,7 +60,7 @@ export const articles = [
             },
             {
                 "heading": "Next step",
-                "content": "<p>To see how handwritten answer evaluation works in BigChalkBox, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">handwritten answer evaluation</a>.</p>"
+                "content": "<p>To see how handwritten answer evaluation works in BigChalkBox, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">handwritten answer evaluation</a>.</p>\n<p>If you are comparing tools, see <a href=\"/blog/gradescope-alternative-india\">choosing a Gradescope alternative in India</a>.</p>"
             }
         ],
         "faqItems": [
@@ -115,7 +115,7 @@ export const articles = [
             },
             {
                 "heading": "What changes when AI marks first?",
-                "content": "<p>With AI-assisted marking, each answer is marked against the rubric automatically, and faculty review the result.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Manual grading</th>\n<th>With BigChalkBox</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Who reads every answer</td>\n<td>Faculty</td>\n<td>The AI reads and marks against the rubric; faculty review</td>\n</tr>\n<tr>\n<td>How a mark is built</td>\n<td>Often one overall judgement</td>\n<td>Criterion by criterion, with reasons annotated on the scan</td>\n</tr>\n<tr>\n<td>Changing a mark</td>\n<td>Overwrite on paper</td>\n<td>Faculty can change any mark; the first AI mark stays on record</td>\n</tr>\n<tr>\n<td>Record of changes</td>\n<td>Often none</td>\n<td>The audit log records every mark change with the old and new total</td>\n</tr>\n<tr>\n<td>Reports</td>\n<td>Built by hand</td>\n<td>Eight reports, including a student report with the marked sheet and question-wise analysis</td>\n</tr>\n</tbody></table>\n<p>Faculty can then spend their time on unusual answers and on the papers most likely to be disputed.</p>"
+                "content": "<p>With AI-assisted marking, each answer is marked against the rubric automatically, and faculty review the result.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Manual grading</th>\n<th>With BigChalkBox</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Who reads every answer</td>\n<td>Faculty</td>\n<td>The AI reads and marks against the rubric; faculty review</td>\n</tr>\n<tr>\n<td>How a mark is built</td>\n<td>Often one overall judgement</td>\n<td>Criterion by criterion, with reasons annotated on the scan</td>\n</tr>\n<tr>\n<td>Changing a mark</td>\n<td>Overwrite on paper</td>\n<td>Faculty can change any mark; the first AI mark stays on record</td>\n</tr>\n<tr>\n<td>Record of changes</td>\n<td>Often none</td>\n<td>The audit log records every mark change with the old and new total</td>\n</tr>\n<tr>\n<td>Reports</td>\n<td>Built by hand</td>\n<td>Eight reports, including a student report with the marked sheet and question-wise analysis</td>\n</tr>\n</tbody></table>\n<p>Faculty can then spend their time on unusual answers and on the papers most likely to be disputed.</p>\n<p>For what a rubric means here, see <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric in AI is</a>.</p>"
             },
             {
                 "heading": "Worked example: one question, two ways",
@@ -123,7 +123,7 @@ export const articles = [
             },
             {
                 "heading": "What does the workflow look like?",
-                "content": "<p>Faculty move from &quot;checker&quot; to &quot;auditor&quot;. Sheets are scanned, one PDF per student, and uploaded in a batch. Each answer is marked against the rubric, and the marks and reasons are annotated on the scan. If the AI missed a nuance, faculty change the mark; the first AI mark stays on record. This keeps academic judgment with faculty while cutting repetitive reading.</p>"
+                "content": "<p>Faculty move from &quot;checker&quot; to &quot;auditor&quot;. Sheets are scanned, one PDF per student, and uploaded in a batch. Each answer is marked against the rubric, and the marks and reasons are annotated on the scan. If the AI missed a nuance, faculty change the mark; the first AI mark stays on record. This keeps academic judgment with faculty while cutting repetitive reading.</p>\n<p>For a step-by-step comparison, see <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>.</p>"
             },
             {
                 "heading": "Mistakes to avoid",
@@ -135,7 +135,7 @@ export const articles = [
             },
             {
                 "heading": "Man versus machine?",
-                "content": "<p>The question is not man versus machine; it is how to protect faculty time while keeping marking fair. Automating the repetitive reading leaves academic judgment with faculty. To see how it works, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">handwritten answer evaluation</a>. See also <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>"
+                "content": "<p>The question is not man versus machine; it is how to protect faculty time while keeping marking fair. Automating the repetitive reading leaves academic judgment with faculty. To see how it works, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">handwritten answer evaluation</a>. See also <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>\n<p>If you are comparing tools, see <a href=\"/blog/gradescope-alternative-india\">choosing a Gradescope alternative in India</a>.</p>"
             }
         ],
         "faqItems": [
@@ -282,7 +282,7 @@ export const articles = [
             },
             {
                 "heading": "Next step",
-                "content": "<p>An LMS is core infrastructure, but it is not built to mark descriptive answers. To see marking against your rubric on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
+                "content": "<p>An LMS is core infrastructure, but it is not built to mark descriptive answers. To see marking against your rubric on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>\n<p>For a plain explanation, see <a href=\"/blog/automated-exam-evaluation-software-india\">what automated evaluation means</a>.</p>"
             }
         ],
         "faqItems": [
@@ -337,11 +337,11 @@ export const articles = [
             },
             {
                 "heading": "What changes with digital evaluation?",
-                "content": "<table>\n<thead>\n<tr>\n<th>Step</th>\n<th>Manual</th>\n<th>With BigChalkBox</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Transport</td>\n<td>Papers move to central hubs</td>\n<td>Sheets scanned and uploaded in a batch, one PDF per student</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Faculty read and score every answer</td>\n<td>Each answer marked against the rubric, criterion by criterion; marks and reasons on the scan</td>\n</tr>\n<tr>\n<td>Review</td>\n<td>Re-checking means re-reading the paper</td>\n<td>Faculty can change any mark; the first AI mark stays on record</td>\n</tr>\n<tr>\n<td>Records</td>\n<td>Marks typed in by clerks</td>\n<td>Marks sheet and evaluation status reports; audit log of every mark change</td>\n</tr>\n</tbody></table>\n<p>Removing the physical movement of paper takes days out of the result timeline.</p>"
+                "content": "<table>\n<thead>\n<tr>\n<th>Step</th>\n<th>Manual</th>\n<th>With BigChalkBox</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Transport</td>\n<td>Papers move to central hubs</td>\n<td>Sheets scanned and uploaded in a batch, one PDF per student</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Faculty read and score every answer</td>\n<td>Each answer marked against the rubric, criterion by criterion; marks and reasons on the scan</td>\n</tr>\n<tr>\n<td>Review</td>\n<td>Re-checking means re-reading the paper</td>\n<td>Faculty can change any mark; the first AI mark stays on record</td>\n</tr>\n<tr>\n<td>Records</td>\n<td>Marks typed in by clerks</td>\n<td>Marks sheet and evaluation status reports; audit log of every mark change</td>\n</tr>\n</tbody></table>\n<p>Removing the physical movement of paper takes days out of the result timeline.</p>\n<p>For a plain explanation, see <a href=\"/blog/automated-exam-evaluation-software-india\">what automated evaluation means</a>.</p>"
             },
             {
                 "heading": "Worked example: one paper, two workflows",
-                "content": "<p><em>Illustrative, not real data.</em> A first-year paper is written at 10 colleges.</p>\n<ul>\n<li><strong>Manual:</strong> sealed boxes travel to a central hub, faculty travel to mark, and clerks type the marks in.</li>\n<li><strong>Digital:</strong> each college scans the booklets, one PDF per student, and uploads them in a batch; each answer is marked against the rubric; faculty review the marks and reasons on the scan and change any they disagree with; the marks sheet and reports come from the reviewed marks.</li>\n</ul>\n<p>The digital route removes the transport and re-typing steps. This example gives no timings.</p>"
+                "content": "<p><em>Illustrative, not real data.</em> A first-year paper is written at 10 colleges.</p>\n<ul>\n<li><strong>Manual:</strong> sealed boxes travel to a central hub, faculty travel to mark, and clerks type the marks in.</li>\n<li><strong>Digital:</strong> each college scans the booklets, one PDF per student, and uploads them in a batch; each answer is marked against the rubric; faculty review the marks and reasons on the scan and change any they disagree with; the marks sheet and reports come from the reviewed marks.</li>\n</ul>\n<p>The digital route removes the transport and re-typing steps. This example gives no timings.</p>\n<p>For a step-by-step comparison, see <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>.</p>"
             },
             {
                 "heading": "Why faculty review stays essential",
@@ -661,7 +661,7 @@ export const articles = [
             },
             {
                 "heading": "Which rules should be decided before marking starts?",
-                "content": "<p>Write these down in the marking scheme and in the exam instructions, so every evaluator applies the same rule:</p>\n<ol>\n<li><strong>Both options of an OR attempted:</strong> mark both and count the higher, mark only the first, or refer to the examiner?</li>\n<li><strong>More than N answers in &quot;any N of M&quot;:</strong> count the first N, count the best N, or ignore the extras?</li>\n<li><strong>Missing question number:</strong> is the answer matched by content, or marked zero?</li>\n<li><strong>Unreadable or ambiguous page:</strong> who decides, and how is it recorded?</li>\n</ol>\n<p>This article does not say which rule is right. It is a policy for each institution to set, and it must be the same for every student in the cohort.</p>"
+                "content": "<p>Write these down in the marking scheme and in the exam instructions, so every evaluator applies the same rule:</p>\n<ol>\n<li><strong>Both options of an OR attempted:</strong> mark both and count the higher, mark only the first, or refer to the examiner?</li>\n<li><strong>More than N answers in &quot;any N of M&quot;:</strong> count the first N, count the best N, or ignore the extras?</li>\n<li><strong>Missing question number:</strong> is the answer matched by content, or marked zero?</li>\n<li><strong>Unreadable or ambiguous page:</strong> who decides, and how is it recorded?</li>\n</ol>\n<p>This article does not say which rule is right. It is a policy for each institution to set, and it must be the same for every student in the cohort.</p>\n<p>For the key that goes with these rules, see <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">how to create an accurate answer key</a>.</p>"
             },
             {
                 "heading": "Worked example: \"Attempt any 3 of 5\"",
@@ -977,7 +977,7 @@ export const articles = [
             },
             {
                 "heading": "How do I check the balance across the whole paper?",
-                "content": "<p>Compare the marks-per-level total with the split you decided on before the paper was set. This article does not prescribe a split; decide it with the course team and write it down. AICTE&#39;s policy notes that the levels normally assessed in written exams are the lower ones (levels 1 to 3, sometimes 4, p.23). Decide where Levels 5 and 6 will be assessed (for example in assignments) rather than leaving them out by accident.</p>\n<p>A balance check is only useful if the tags were made while drafting. Tagging after the exam means reverse-engineering the mapping from the paper, which is slow and easy to get wrong.</p>"
+                "content": "<p>Compare the marks-per-level total with the split you decided on before the paper was set. This article does not prescribe a split; decide it with the course team and write it down. AICTE&#39;s policy notes that the levels normally assessed in written exams are the lower ones (levels 1 to 3, sometimes 4, p.23). Decide where Levels 5 and 6 will be assessed (for example in assignments) rather than leaving them out by accident.</p>\n<p>A balance check is only useful if the tags were made while drafting. Tagging after the exam means reverse-engineering the mapping from the paper, which is slow and easy to get wrong.</p>\n<p>To plan the balance before the paper is set, use the <a href=\"/blog/question-paper-blueprint-template\">blueprint template</a>.</p>"
             },
             {
                 "heading": "How do I link Bloom's levels to course outcomes?",
@@ -1132,7 +1132,7 @@ export const articles = [
             },
             {
                 "heading": "Build a blueprint before writing the paper",
-                "content": "<p>A test paper blueprint is a planning document that controls coverage, marks, difficulty and cognitive demand. Without a blueprint, paper setting often becomes subjective. With a blueprint, departments can see whether the paper is balanced before students ever sit for the exam.</p>\n<table>\n<thead>\n<tr>\n<th>Blueprint element</th>\n<th>What to define</th>\n<th>How it improves fairness</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Syllabus coverage</td>\n<td>Units, modules or topics included</td>\n<td>Prevents overrepresentation of one part of the course</td>\n</tr>\n<tr>\n<td>Marks distribution</td>\n<td>Marks assigned to each unit or outcome</td>\n<td>Ensures assessment weight matches academic importance</td>\n</tr>\n<tr>\n<td>Cognitive level</td>\n<td>Recall, understanding, application, analysis or evaluation</td>\n<td>Avoids papers that are too memory-heavy or unexpectedly difficult</td>\n</tr>\n<tr>\n<td>Difficulty level</td>\n<td>Easy, moderate and challenging questions</td>\n<td>Supports a fair spread across student ability levels</td>\n</tr>\n<tr>\n<td>Question type</td>\n<td>Short answer, essay, problem, case, numerical or practical</td>\n<td>Matches the question format to the skill being tested</td>\n</tr>\n<tr>\n<td>Internal choice</td>\n<td>Optional questions and alternative sets</td>\n<td>Ensures choices are equivalent in difficulty and scope</td>\n</tr>\n<tr>\n<td>Time requirement</td>\n<td>Expected time per question</td>\n<td>Prevents papers that are theoretically correct but practically impossible</td>\n</tr>\n</tbody></table>\n<p>A blueprint does not make assessment mechanical. It gives faculty a shared academic framework. Experienced educators still make judgment calls, but they do so within a structure that reduces accidental bias and imbalance.</p>\n<p>For a worked 100-mark example of a blueprint turned into a paper, see <a href=\"https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically\">how to generate university question papers from a syllabus</a>.</p>"
+                "content": "<p>A test paper blueprint is a planning document that controls coverage, marks, difficulty and cognitive demand. Without a blueprint, paper setting often becomes subjective. With a blueprint, departments can see whether the paper is balanced before students ever sit for the exam.</p>\n<table>\n<thead>\n<tr>\n<th>Blueprint element</th>\n<th>What to define</th>\n<th>How it improves fairness</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Syllabus coverage</td>\n<td>Units, modules or topics included</td>\n<td>Prevents overrepresentation of one part of the course</td>\n</tr>\n<tr>\n<td>Marks distribution</td>\n<td>Marks assigned to each unit or outcome</td>\n<td>Ensures assessment weight matches academic importance</td>\n</tr>\n<tr>\n<td>Cognitive level</td>\n<td>Recall, understanding, application, analysis or evaluation</td>\n<td>Avoids papers that are too memory-heavy or unexpectedly difficult</td>\n</tr>\n<tr>\n<td>Difficulty level</td>\n<td>Easy, moderate and challenging questions</td>\n<td>Supports a fair spread across student ability levels</td>\n</tr>\n<tr>\n<td>Question type</td>\n<td>Short answer, essay, problem, case, numerical or practical</td>\n<td>Matches the question format to the skill being tested</td>\n</tr>\n<tr>\n<td>Internal choice</td>\n<td>Optional questions and alternative sets</td>\n<td>Ensures choices are equivalent in difficulty and scope</td>\n</tr>\n<tr>\n<td>Time requirement</td>\n<td>Expected time per question</td>\n<td>Prevents papers that are theoretically correct but practically impossible</td>\n</tr>\n</tbody></table>\n<p>A blueprint does not make assessment mechanical. It gives faculty a shared academic framework. Experienced educators still make judgment calls, but they do so within a structure that reduces accidental bias and imbalance.</p>\n<p>For a worked 100-mark example of a blueprint turned into a paper, see <a href=\"https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically\">how to generate university question papers from a syllabus</a>.</p>\n<p>To draft your own, use the <a href=\"/blog/question-paper-blueprint-template\">blueprint template</a>.</p>"
             },
             {
                 "heading": "Map questions to cognitive demand",
@@ -1815,15 +1815,35 @@ export function getArticleBySlug(slug) {
 
 // Up to n other posts on the same topic: shared tags first, then same category, then newest.
 // Returns only the fields the related-posts cards show.
+// Topic clusters for the related-post block. Within a cluster each post shows the next posts in this
+// order (wrapping round), so every post gets the same number of related-block links from its cluster.
+const CLUSTERS = [
+    ['ai-grading-handwritten-exams', 'how-does-ai-exam-grading-work', 'automated-exam-evaluation-software-india',
+        'what-is-a-rubric-in-ai', 'answer-sheet-evaluation-vs-manual-grading', 'onscreen-marking-vs-manual-evaluation',
+        'exam-checking-software-for-universities', 'how-to-manage-answer-sheet-evaluation', 'best-exam-grading-software-india-2026',
+        'gradescope-alternative-india', 'lms-vs-ai-grading-software', 'how-to-evaluate-or-question-exams',
+        'how-to-create-accurate-answer-key-university-exams'],
+    ['how-to-generate-university-question-papers-automatically', 'question-paper-blueprint-template',
+        'how-to-map-exam-questions-to-blooms-taxonomy', 'question-paper-moderation-checklist',
+        'how-to-build-better-test-papers-for-fair-student-assessment'],
+    ['co-po-attainment-calculation', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment'],
+]
+
 export function getRelatedArticles(article, n = 3) {
+    const bySlug = new Map(articles.map(a => [a.slug, a]))
+    const cluster = CLUSTERS.find(c => c.includes(article.slug)) || []
+    const k = cluster.indexOf(article.slug)
+    const picked = cluster.length ? [1, 2, 3].slice(0, n).map(d => cluster[(k + d) % cluster.length]).filter(s => s !== article.slug && bySlug.has(s)) : []
+    // fill any remaining places by shared tags, then category, then recency (posts outside a cluster)
     const tags = new Set((article.tags || []).map(t => t.toLowerCase()))
     const score = a => (a.tags || []).filter(t => tags.has(t.toLowerCase())).length * 2 + (a.category === article.category ? 1 : 0)
-    return articles
-        .filter(a => a.slug !== article.slug)
+    const rest = articles
+        .filter(a => a.slug !== article.slug && !picked.includes(a.slug))
         .map(a => ({ a, s: score(a), d: a.updatedAt || a.publishedAt || '' }))
         .sort((x, y) => y.s - x.s || y.d.localeCompare(x.d))
-        .slice(0, n)
-        .map(({ a }) => ({ slug: a.slug, title: a.title, description: a.description, category: a.category }))
+        .map(({ a }) => a)
+    return [...new Set(picked)].map(s => bySlug.get(s)).concat(rest).slice(0, n)
+        .map(a => ({ slug: a.slug, title: a.title, description: a.description, category: a.category }))
 }
 
 export function getAllSlugs() {
