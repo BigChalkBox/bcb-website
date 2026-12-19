@@ -19,6 +19,13 @@
 - Reports: Eight reports, including a student report with the marked sheet, question-wise analysis, class performance, and CO and CO-PO mapping built from the outcomes and matrix the institution supplies.
 - Security: An audit log of sign-ins, edits, sheet uploads and deletions, and every mark change with the old and new total; roles for COE, HOD and Faculty; students see only their own results.
 
+## Product and Company Pages
+
+- https://bigchalkbox.com/products/dases — AI handwritten answer sheet evaluation
+- https://bigchalkbox.com/products/qp-generation — Question paper generator: blueprint, Set A/B
+- https://bigchalkbox.com/products/qp-moderation — AI question paper moderation
+- https://bigchalkbox.com/careers — Careers at BCBX Innovations
+
 ## Contact
 
 - Email: admin@bigchalkbox.com
