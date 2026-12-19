@@ -43,7 +43,7 @@ const jsonLd = {
             '@type': 'Organization',
             '@id': 'https://bigchalkbox.com/#organization',
             name: 'BCBX Innovations Private Limited',
-            alternateName: 'BigChalkBox',
+            alternateName: ['BigChalkBox', 'BCBX'],
             url: 'https://bigchalkbox.com',
             email: 'admin@bigchalkbox.com',
             telephone: '+917529836117',

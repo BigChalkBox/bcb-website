@@ -1,7 +1,7 @@
 import LandingPage from '../components/landing/LandingPage'
 
 export const metadata = {
-    title: { absolute: "BigChalkBox AI Examination Suite for Indian Universities" },
+    title: { absolute: "BigChalkBox by BCBX: AI Exam Suite for Indian Universities" },
     description:
         "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
     alternates: {
@@ -38,7 +38,7 @@ const jsonLd = {
             '@type': 'Organization',
             '@id': 'https://bigchalkbox.com/#organization',
             name: 'BCBX Innovations Private Limited',
-            alternateName: 'BigChalkBox',
+            alternateName: ['BigChalkBox', 'BCBX'],
             url: 'https://bigchalkbox.com',
             logo: {
                 '@type': 'ImageObject',
@@ -47,7 +47,7 @@ const jsonLd = {
                 height: 600,
             },
             description:
-                'BCBX Innovations Private Limited builds BigChalkBox, an examination suite for Indian universities and colleges.',
+                'BCBX Innovations Private Limited (BCBX) builds BigChalkBox, an examination suite for Indian universities and colleges.',
             email: 'admin@bigchalkbox.com',
             telephone: '+917529836117',
             address: {

@@ -328,7 +328,7 @@ export default function LandingPage() {
                         </motion.h1>
 
                         <motion.p variants={fadeUp} className="hero-subhead mt-6 text-lg text-[var(--color-cream-dark)] opacity-90 max-w-xl leading-relaxed">
-                            An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.
+                            BigChalkBox, from BCBX Innovations Private Limited (BCBX), is an exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.
                         </motion.p>
                         
                         <motion.div variants={fadeUp}>
