@@ -6,14 +6,14 @@ import { qpModerationFaq, faqPageLd } from '../../../data/productFaq'
 export const metadata = {
     title: { absolute: "AI Question Paper Moderation for Indian Universities" },
     description:
-        "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
+        "Question paper moderation from BigChalkBox: check a draft paper before the exam. Book a demo to see it on your own papers.",
     alternates: {
         canonical: 'https://bigchalkbox.com/products/qp-moderation',
     },
     openGraph: {
         title: "Question Paper Moderation | BigChalkBox",
         description:
-            "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
+            "Question paper moderation from BigChalkBox: check a draft paper before the exam. Book a demo to see it on your own papers.",
         url: 'https://bigchalkbox.com/products/qp-moderation',
         type: 'website',
         images: [
@@ -29,7 +29,7 @@ export const metadata = {
         card: 'summary_large_image',
         title: "Question Paper Moderation | BigChalkBox",
         description:
-            "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
+            "Question paper moderation from BigChalkBox: check a draft paper before the exam. Book a demo to see it on your own papers.",
         images: ['/logo/og-image.png'],
     },
 }
@@ -44,7 +44,7 @@ const jsonLd = {
             operatingSystem: 'Web Browser',
             url: 'https://bigchalkbox.com/products/qp-moderation',
             description:
-                "Question paper moderation from BigChalkBox. Book a demo to see it on your own papers.",
+                "Question paper moderation from BigChalkBox: check a draft paper before the exam. Book a demo to see it on your own papers.",
             brand: { '@type': 'Brand', name: 'BigChalkBox' },
             publisher: {
                 '@type': 'Organization',
