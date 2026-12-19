@@ -1015,7 +1015,8 @@ export const articles = [
         "slug": "how-to-create-accurate-answer-key-university-exams",
         "isHtml": true,
         "title": "How to Create an Accurate Answer Key for University Exams",
-        "metaTitle": "How to Create an Accurate Answer Key for University Exams",
+        "metaTitle": "Answer Key for University Exams: Anatomy, Example, Checklist",
+        "metaDescription": "Build an answer key two evaluators can apply the same way: expected response, mark split, alternatives, misconceptions, a 10-mark example and a checklist.",
         "description": "Build an answer key that two evaluators can apply the same way: expected response, mark distribution, alternatives and common misconceptions, with a worked example.",
         "category": "Guide",
         "tags": [
@@ -1189,7 +1190,8 @@ export const articles = [
         "slug": "co-po-attainment-calculation",
         "isHtml": true,
         "title": "CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example",
-        "metaTitle": "CO-PO Attainment Calculation with a Worked Example | BigChalkBox",
+        "metaTitle": "CO-PO Attainment Calculation: Formula, Steps, Worked Example",
+        "metaDescription": "Calculate CO and PO attainment step by step: the formula, a direct and indirect blend, a CO-PO matrix and a fully worked example with illustrative numbers.",
         "description": "How to calculate CO attainment and PO attainment: the formula, direct and indirect blending, a CO-PO matrix and a fully worked illustrative example.",
         "category": "Guide",
         "tags": [
@@ -1745,8 +1747,8 @@ export const articles = [
         "slug": "what-is-a-rubric-in-ai",
         "isHtml": true,
         "title": "What is a Rubric in AI? Meaning & How It Works",
-        "metaTitle": "What Is a Rubric in AI? Meaning and How It Works | BigChalkBox",
-        "metaDescription": "A rubric in AI is a set of criteria an AI model uses to score subjective answers. Learn what it means and how rubric-based AI grading works, step by step.",
+        "metaTitle": "What Is a Rubric in AI? Meaning and a Worked Example",
+        "metaDescription": "A rubric in AI is a set of criteria used to score an answer criterion by criterion. See the definition, a worked example and how it works step by step.",
         "description": "A rubric in AI is a structured set of evaluation criteria that an artificial intelligence model uses to score and grade subjective content. Learn the meaning, definition, and how rubric-based AI grading works.",
         "category": "Glossary & Definitions",
         "tags": [
