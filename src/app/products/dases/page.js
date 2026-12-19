@@ -1,4 +1,6 @@
 import DASESLanding from '../../../components/products/DASESLanding'
+import ProductAnswer from '../../../components/products/ProductAnswer'
+import { dasesFaq, faqPageLd } from '../../../data/productFaq'
 
 export const metadata = {
     title: { absolute: "AI Handwritten Answer Sheet Evaluation | BigChalkBox" },
@@ -87,6 +89,7 @@ const jsonLd = {
                 },
             ],
         },
+        faqPageLd(dasesFaq),
     ],
 }
 
@@ -97,7 +100,7 @@ export default function DasesPage() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
-            <DASESLanding />
+            <DASESLanding answer={<ProductAnswer faq={dasesFaq} />} />
         </>
     )
 }

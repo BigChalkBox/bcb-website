@@ -17,7 +17,7 @@ const Reveal = ({ children, delay = 0 }) => (
   </motion.div>
 )
 
-export default function QPModerationPage() {
+export default function QPModerationPage({ answer = null }) {
   const [openFaq, setOpenFaq] = useState(null)
 
   return (
@@ -120,6 +120,8 @@ export default function QPModerationPage() {
           </p>
         </div>
       </section>
+
+      {answer}
 
       <div id="demo" style={{ background: 'var(--color-cream)' }}><BookDemoForm /></div>
       <SiteFooter />
