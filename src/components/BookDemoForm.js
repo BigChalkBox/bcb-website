@@ -38,6 +38,8 @@ export default function BookDemoForm() {
             })
             if (res.ok) {
                 setFormStatus({ success: true, message: 'Request submitted successfully! We will contact you soon.' })
+                // GA4 key event: demo/contact request stored (no personal data sent to GA4)
+                window.gtag?.('event', 'demo_booked', { form_location: window.location.pathname })
                 fireConfetti()
                 e.target.reset()
             } else {
