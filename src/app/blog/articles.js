@@ -161,8 +161,8 @@ export const articles = [
         "slug": "gradescope-alternative-india",
         "isHtml": true,
         "title": "Gradescope Alternative for Indian Universities: What to Check",
-        "metaTitle": "Gradescope Alternative for Indian Exams: OR Choice & Rubrics",
-        "metaDescription": "Need a Gradescope alternative for Indian university exams? Check handwritten booklets, OR-choice questions, rubric marking and faculty review.",
+        "metaTitle": "Gradescope Alternative in India: What to Check First",
+        "metaDescription": "Looking for a Gradescope alternative for Indian university exams? Check handwritten booklets, OR-choice questions, rubric marking and faculty control.",
         "description": "What Indian universities should check in a handwritten answer evaluation tool: OR-choice questions, rubric marking, faculty review and reports.",
         "category": "Comparison",
         "tags": [
@@ -636,8 +636,8 @@ export const articles = [
         "slug": "how-to-evaluate-or-question-exams",
         "isHtml": true,
         "title": "How to Evaluate 'OR' Choice Questions in Handwritten Exams",
-        "metaTitle": "How to Evaluate OR Choice Questions in Exams | BigChalkBox",
-        "description": "How to handle OR-choice and 'any N of M' questions when marking handwritten papers: rules to set in advance, a worked example and common mistakes.",
+        "metaTitle": "How to Evaluate OR-Choice Questions: Rules and Example",
+        "description": "Set the counting rule before marking: what counts when a student answers both OR options, or more than 'any N'. Rules to set, a worked example, mistakes.",
         "category": "Technology",
         "tags": [
             "OR choice questions",
@@ -940,8 +940,8 @@ export const articles = [
         "slug": "how-to-map-exam-questions-to-blooms-taxonomy",
         "isHtml": true,
         "title": "How to Map Exam Questions to Bloom's Taxonomy",
-        "metaTitle": "How to Map Exam Questions to Bloom's Taxonomy | BigChalkBox",
-        "description": "Map each exam question to one of the six Bloom's levels, tag it with a course outcome, and check the balance of the whole paper. Steps and a worked example.",
+        "metaTitle": "Map Exam Questions to Bloom's Taxonomy: Steps and Example",
+        "description": "Match each exam question to one of the six Bloom's levels, tag it with a course outcome and check the paper's balance. Steps, a worked example, mistakes.",
         "category": "Tutorial",
         "tags": [
             "Bloom's taxonomy",
@@ -1775,8 +1775,12 @@ export const articles = [
         "heroAnswer": "A rubric in AI is a structured set of evaluation criteria that an AI model uses to score subjective answers. In education, an AI rubric tells the grading model what to look for, such as concept accuracy, application or clarity, and how many marks each criterion carries, so an answer is marked criterion by criterion instead of with one overall score.",
         "sections": [
             {
-                "heading": "Introduction",
-                "content": "<p>If you are exploring automated grading systems or educational technology, you have likely encountered the term \"AI rubric\" or \"rubric-based AI grading.\" But what exactly does this mean, and how does it differ from a standard rubric?</p>\n<p>In this glossary guide, we explain the meaning of a rubric in AI and how AI uses these criteria to mark subjective answers criterion by criterion.</p>"
+                "heading": "What is a rubric in AI?",
+                "content": "<p>A rubric in AI is a set of criteria that an AI model uses to score an answer criterion by criterion, with marks for each criterion, instead of one overall score. In exam marking, the rubric says what a good answer must show and how many marks each point carries.</p>"
+            },
+            {
+                "heading": "Where does this fit in evaluation?",
+                "content": "<ul>\n<li>How a rubric is used when scanned answer sheets are marked: <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a></li>\n<li>What the software automates and what faculty keep: <a href=\"/blog/automated-exam-evaluation-software-india\">automated exam evaluation</a></li>\n<li>Rubric-based marking with OR-choice questions: <a href=\"/blog/how-to-evaluate-or-question-exams\">how to evaluate OR-choice questions</a></li>\n<li>Choosing a system: <a href=\"/blog/best-exam-grading-software-india-2026\">buyer&#39;s checklist</a></li>\n<li>BigChalkBox&#39;s evaluation: <a href=\"/products/dases\">see the product</a></li>\n</ul>"
             },
             {
                 "heading": "The Meaning of a Rubric in AI",
