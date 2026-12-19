@@ -35,6 +35,7 @@
 
 ## Blog
 
+- https://bigchalkbox.com/blog/automated-exam-evaluation-software-india — Automated Exam Evaluation: What the Software Does and What Faculty Keep
 - https://bigchalkbox.com/blog/best-exam-grading-software-india-2026 — How to Choose a Digital Evaluation System in India: A Buyer's Checklist
 - https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation — Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
 - https://bigchalkbox.com/blog/co-po-mapping-examples — CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
@@ -49,7 +50,6 @@
 - https://bigchalkbox.com/blog/ai-grading-handwritten-exams — How to Grade Handwritten Exams Faster Without Losing Fairness
 - https://bigchalkbox.com/blog/gradescope-alternative-india — Gradescope Alternative for Indian Universities: What to Check
 - https://bigchalkbox.com/blog/how-does-ai-exam-grading-work — How Does AI Exam Grading Work? The Steps From Scan to Final Mark
-- https://bigchalkbox.com/blog/automated-exam-evaluation-software-india — Automated Exam Evaluation Software in India: What to Look For
 - https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams — How to Evaluate 'OR' Choice Questions in Handwritten Exams
 - https://bigchalkbox.com/blog/how-to-create-accurate-answer-key-university-exams — How to Create an Accurate Answer Key for University Exams
 - https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically — How to Generate University Question Papers From a Syllabus

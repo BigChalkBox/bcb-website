@@ -28,6 +28,33 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### Automated Exam Evaluation: What the Software Does and What Faculty Keep
+URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
+Updated: 2026-12-19
+
+Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. It does not replace examiners: faculty review the marks and can change any of them. The software handles the repetitive work (reading, matching and first marking); academic judgement and final marks stay with faculty.
+
+#### What is automated exam evaluation?
+Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. Faculty review the marks and can change any of them.
+
+#### Does automated evaluation replace examiners?
+No. In BigChalkBox, faculty can change any mark and the first AI mark stays on record, so the final marks remain a faculty decision.
+
+#### Can it handle OR-choice questions?
+BigChalkBox's evaluation handles OR-choice questions. Check the counting rule on your own paper before relying on any tool.
+
+#### What do we need to scan?
+Each student's booklet is scanned as one PDF and uploaded in a batch. BigChalkBox also splits PDFs that contain several students.
+
+#### Who sets the rubric?
+Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
+
+#### Can it read messy handwriting?
+Scanned handwritten sheets are read and matched to the question. If a page is hard to read, faculty review it and can change any mark.
+
+#### How is student data protected?
+BigChalkBox keeps an audit log of sign-ins, sheet uploads and deletions, and every mark change. Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, and sheet links expire.
+
 ### How to Choose a Digital Evaluation System in India: A Buyer's Checklist
 URL: https://bigchalkbox.com/blog/best-exam-grading-software-india-2026
 Updated: 2026-12-18
@@ -330,27 +357,6 @@ BigChalkBox's audit log records every mark adjustment with the old and new total
 
 #### Does the system mark against a rubric?
 Yes, criterion by criterion, using the rubric for each question.
-
-### Automated Exam Evaluation Software in India: What to Look For
-URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
-Updated: 2026-12-08
-
-Automated exam evaluation software for Indian universities should read scanned handwritten sheets, match each answer to its question, mark it against the rubric criterion by criterion, handle OR-choice questions, and leave faculty the final say. BigChalkBox's evaluation works this way.
-
-#### Does it handle "Best 5 of 8" and OR choices?
-Yes. BigChalkBox's evaluation handles OR-choice questions. Write the counting rule (for example, best 5 of 8) into your marking scheme and review the result; faculty can change any mark.
-
-#### What do we need to set up?
-The answer sheets need to be scanned, one PDF per student, and uploaded in a batch. Ask BigChalkBox about the setup your institution needs.
-
-#### Can it read messy handwriting?
-Scanned handwritten sheets are read and matched to the question. If a page is hard to read, faculty review it and can change any mark.
-
-#### Does the system finalise marks without faculty?
-No. Each answer is marked against your rubric, and faculty can change any mark. The first AI mark stays on record, and faculty keep the final say.
-
-#### How is student data protected?
-BigChalkBox keeps an audit log of sign-ins, sheet uploads and deletions, and every mark change. Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, and sheet links expire.
 
 ### How to Evaluate 'OR' Choice Questions in Handwritten Exams
 URL: https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams

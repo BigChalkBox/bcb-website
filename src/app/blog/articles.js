@@ -408,7 +408,7 @@ export const articles = [
             },
             {
                 "heading": "What are the steps, in order?",
-                "content": "<ol>\n<li><strong>Scan and upload.</strong> One PDF per student, uploaded as a batch.</li>\n<li><strong>Read and match.</strong> The answers are read and matched to the question each one answers.</li>\n<li><strong>Mark against the rubric,</strong> criterion by criterion, not as one overall impression.</li>\n<li><strong>Annotate.</strong> The marks and the reasons for them appear on the scan itself.</li>\n<li><strong>Faculty review.</strong> Faculty can change any mark. The first AI mark stays on record, so the change is visible.</li>\n</ol>"
+                "content": "<ol>\n<li><strong>Scan and upload.</strong> One PDF per student, uploaded as a batch.</li>\n<li><strong>Read and match.</strong> The answers are read and matched to the question each one answers.</li>\n<li><strong>Mark against the rubric,</strong> criterion by criterion, not as one overall impression.</li>\n<li><strong>Annotate.</strong> The marks and the reasons for them appear on the scan itself.</li>\n<li><strong>Faculty review.</strong> Faculty can change any mark. The first AI mark stays on record, so the change is visible.</li>\n</ol>\n<p>For the wider picture, see <a href=\"/blog/automated-exam-evaluation-software-india\">what automated evaluation means</a>.</p>"
             },
             {
                 "heading": "Worked example: one answer, marked criterion by criterion",
@@ -457,75 +457,83 @@ export const articles = [
     {
         "slug": "automated-exam-evaluation-software-india",
         "isHtml": true,
-        "title": "Automated Exam Evaluation Software in India: What to Look For",
-        "metaTitle": "Automated Exam Evaluation Software for Indian Colleges",
-        "description": "Automated evaluation for Indian colleges: scanned handwritten sheets marked against the rubric, OR-choice questions handled, and faculty keep the final say.",
+        "title": "Automated Exam Evaluation: What the Software Does and What Faculty Keep",
+        "metaTitle": "Automated Exam Evaluation: What Is Automated, What Isn't",
+        "description": "Automated exam evaluation explained: what the software does with scanned handwritten sheets, and what stays with faculty, including every final mark.",
         "category": "Technology",
         "tags": [
-            "automated evaluation",
-            "Indian exams",
-            "OR choice questions",
+            "automated exam evaluation",
+            "AI-assisted evaluation",
             "handwritten answer sheets",
-            "exam branch"
+            "OR choice questions",
+            "faculty review"
         ],
         "publishedAt": "2026-03-28",
-        "updatedAt": "2026-12-08",
-        "readTime": "4 min read",
+        "updatedAt": "2026-12-19",
+        "readTime": "5 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "Automated exam evaluation software for Indian universities should read scanned handwritten sheets, match each answer to its question, mark it against the rubric criterion by criterion, handle OR-choice questions, and leave faculty the final say. BigChalkBox's evaluation works this way.",
+        "heroAnswer": "Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. It does not replace examiners: faculty review the marks and can change any of them. The software handles the repetitive work (reading, matching and first marking); academic judgement and final marks stay with faculty.",
         "sections": [
             {
-                "heading": "",
-                "content": "<p>An automated evaluation tool built for Indian exams, such as <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>, reads scanned handwritten sheets, matches each answer to its question and marks it against the rubric, criterion by criterion. The same rubric is applied to every script, and faculty can change any mark; the first AI mark stays on record.</p>"
+                "heading": "What is automated exam evaluation?",
+                "content": "<p>It is a way of marking descriptive handwritten answers in which software does the first pass. The answer sheet is scanned, each answer is read and matched to its question, and the software proposes marks against a rubric. People then review. For the mechanism inside, see <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>. To choose a system, see the <a href=\"/blog/best-exam-grading-software-india-2026\">buyer&#39;s checklist</a>.</p>"
             },
             {
-                "heading": "Why is volume the problem in Indian exams?",
-                "content": "<p>A single core subject might involve 5,000 students writing 20-page descriptive answer booklets. Tools built for short assignments or typed submissions are not always set up for long handwritten booklets or for &quot;OR&quot; formats such as &quot;Attempt any 5 out of 8&quot;, which are common in Indian papers. Automating parts of evaluation can help an exam branch keep to its results calendar.</p>"
+                "heading": "What does the software automate, and what stays with faculty?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Task</th>\n<th>Automated</th>\n<th>Faculty</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Reading scanned handwritten sheets</td>\n<td>The software reads each sheet</td>\n<td>Reviews the sheet and the marks</td>\n</tr>\n<tr>\n<td>Matching answers to questions</td>\n<td>Each answer is matched to the question it answers; PDFs with several students are split automatically</td>\n<td>Checks the matching on the scan</td>\n</tr>\n<tr>\n<td>Rubric</td>\n<td>BigChalkBox can draft a rubric from the faculty&#39;s model answers</td>\n<td>Faculty review, edit and approve each rubric before grading</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Each answer is marked against the rubric, criterion by criterion (the first AI mark)</td>\n<td>Faculty review the marks and reasons</td>\n</tr>\n<tr>\n<td>Marks and reasons</td>\n<td>Annotated on the scan</td>\n<td>Faculty read them on the original scan</td>\n</tr>\n<tr>\n<td>OR-choice questions</td>\n<td>Handled</td>\n<td>Faculty set the counting rule in the marking scheme and review the result</td>\n</tr>\n<tr>\n<td>Changing a mark</td>\n<td></td>\n<td>Faculty can change any mark</td>\n</tr>\n<tr>\n<td>Final marks</td>\n<td></td>\n<td>Faculty keep the final say on every mark</td>\n</tr>\n<tr>\n<td>Record</td>\n<td>The first AI mark stays on record, and the audit log records every mark adjustment with the old and new total</td>\n<td>Kept for appeals and audits</td>\n</tr>\n</tbody></table>\n<p>If a row is not in this table, this article does not claim it.</p>"
             },
             {
-                "heading": "What should an evaluation tool do?",
-                "content": "<table>\n<thead>\n<tr>\n<th>Requirement</th>\n<th>What to look for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>OR-choice questions</td>\n<td>Evaluation handles OR-choice questions; set your counting rule in the marking scheme</td>\n</tr>\n<tr>\n<td>Reading answers</td>\n<td>Answers are read and matched to the question they answer</td>\n</tr>\n<tr>\n<td>Marking</td>\n<td>Marked against the rubric, criterion by criterion</td>\n</tr>\n<tr>\n<td>Progress</td>\n<td>The evaluation status report shows progress</td>\n</tr>\n<tr>\n<td>Totals</td>\n<td>Marks are added up criterion by criterion, and each mark change is logged with the old and new total</td>\n</tr>\n</tbody></table>\n<p>This leaves more faculty time for academic review.</p>\n<p>Choice questions need agreed rules before marking starts. See <a href=\"https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams\">how to evaluate OR choice questions in handwritten exams</a>.</p>"
+                "heading": "How does an evaluation run, stage by stage?",
+                "content": "<ol>\n<li><strong>Scan and upload:</strong> each student&#39;s booklet becomes one PDF, uploaded as a batch.</li>\n<li><strong>Rubric approved:</strong> faculty approve the rubric for each question before grading.</li>\n<li><strong>Evaluation:</strong> each answer is read, matched to its question and marked against the rubric, criterion by criterion.</li>\n<li><strong>Faculty review:</strong> marks and reasons appear on the scan. Faculty change any mark they disagree with, and the first AI mark stays on record.</li>\n<li><strong>Reports:</strong> the marks sheet, evaluation status and student reports are produced from the reviewed marks.</li>\n</ol>\n<p>This article gives no timings. Check the stages against your own papers in a pilot.</p>"
             },
             {
-                "heading": "Worked example: the steps for one course",
-                "content": "<p><em>Illustrative, not real data.</em> An exam branch evaluates one course&#39;s scripts.</p>\n<ol>\n<li><strong>Scan:</strong> each student&#39;s booklet becomes one PDF, uploaded as a batch.</li>\n<li><strong>Mark:</strong> each answer is read, matched to its question and marked against the rubric, criterion by criterion.</li>\n<li><strong>Review:</strong> marks and reasons appear on the scan; faculty change any mark they disagree with, and the first AI mark stays on record.</li>\n<li><strong>Report:</strong> the marks sheet, evaluation status and student reports are produced from the reviewed marks.</li>\n</ol>\n<p>This article gives no timings.</p>"
+                "heading": "What should we ask about volume and formats?",
+                "content": "<p>Large cohorts and long handwritten booklets are a fair reason to look at automation. They are also a reason to ask questions rather than assume. Ask any tool: does it read long handwritten booklets, not only short typed answers? Does it handle &quot;OR&quot; formats such as &quot;Attempt any 5 out of 8&quot;? Can it run a whole batch of sheets together? Automating parts of evaluation can help an exam branch keep to its results calendar, but this article gives no figure for any tool.</p>"
             },
             {
-                "heading": "Why faculty keep the final say",
-                "content": "<p>In BigChalkBox, each answer is marked against the rubric, criterion by criterion. Faculty see the marks and reasons annotated on the original scan and can change any mark. The first AI mark stays on record, and the audit log records every change with the old and new total. Faculty keep the final say on every mark.</p>\n<p>To see where faculty review fits in the marking sequence, read <a href=\"https://bigchalkbox.com/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>"
+                "heading": "Why do faculty keep the final say?",
+                "content": "<p>Students&#39; answers vary, so a human educator should keep authority over the final mark. In BigChalkBox, each answer is marked against the rubric criterion by criterion. Faculty see the marks and reasons annotated on the original scan and can change any mark. The first AI mark stays on record, and the audit log records every change with the old and new total. Roles (COE, HOD, Faculty) carry set permissions, and students see only their own results.</p>"
             },
             {
-                "heading": "Mistakes to avoid",
-                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Scanning without a feeder for booklets</td>\n<td>Slow, damaged sheets</td>\n<td>Use scanners with an automatic document feeder</td>\n</tr>\n<tr>\n<td>Not anonymising scripts where policy needs it</td>\n<td>Bias risk</td>\n<td>Follow your anonymisation policy before upload</td>\n</tr>\n<tr>\n<td>Skipping faculty training</td>\n<td>Marks are not reviewed properly</td>\n<td>Train senior faculty on reviewing and changing marks</td>\n</tr>\n<tr>\n<td>Assuming any text-recognition tool reads every handwriting style</td>\n<td>Unreadable pages</td>\n<td>Test with sample sheets first</td>\n</tr>\n</tbody></table>"
+                "heading": "What mistakes should we avoid?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Not anonymising scripts where policy needs it</td>\n<td>Bias risk</td>\n<td>Follow your anonymisation policy before upload</td>\n</tr>\n<tr>\n<td>Skipping faculty training</td>\n<td>Marks are not reviewed properly</td>\n<td>Train faculty to review and change marks</td>\n</tr>\n<tr>\n<td>Assuming any text-recognition tool reads every handwriting style</td>\n<td>Unreadable pages</td>\n<td>Test with sample sheets first</td>\n</tr>\n<tr>\n<td>Not checking scan quality</td>\n<td>Unreadable pages</td>\n<td>Check scans before upload</td>\n</tr>\n</tbody></table>"
             },
             {
-                "heading": "Readiness checklist",
-                "content": "<ul>\n<li>The university has scanners with an automatic document feeder that can handle stapled booklets.</li>\n<li>Rubrics are defined before the exam.</li>\n<li>OR-choice counting rules (&quot;best of&quot;) are written into the marking scheme.</li>\n<li>Faculty are trained to review marks.</li>\n<li>Someone is named for vendor support.</li>\n</ul>\n<p>Checking these points first reduces the risk of delays at result time.</p>"
+                "heading": "Are we ready?",
+                "content": "<ul>\n<li>Rubrics are defined before the exam.</li>\n<li>OR-choice counting rules (&quot;best of&quot;) are written into the marking scheme.</li>\n<li>Booklets can be scanned, one PDF per student.</li>\n<li>Faculty are trained to review marks.</li>\n<li>A sample of your own sheets has been tested.</li>\n</ul>\n<p>Checking these points first reduces the risk of delays at result time.</p>"
             },
             {
-                "heading": "Next step",
-                "content": "<p>By adopting an automated system designed for Indian exam formats, universities can reduce repetitive marking work and keep a record of every mark change. To learn more, explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>\n<p>Comparing systems? Use the <a href=\"/blog/best-exam-grading-software-india-2026\">digital evaluation buyer's checklist</a>.</p>"
+                "heading": "Where next?",
+                "content": "<ul>\n<li>Choosing a system: the <a href=\"/blog/best-exam-grading-software-india-2026\">buyer&#39;s checklist</a>.</li>\n<li>How AI marking works inside: <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</li>\n<li>Manual vs AI marking: <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">answer sheet evaluation vs manual grading</a>.</li>\n<li>Running an evaluation cycle: <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">how to manage answer sheet evaluation</a>.</li>\n<li>OR choices: <a href=\"/blog/how-to-evaluate-or-question-exams\">how to evaluate OR-choice questions</a> and <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric is</a>.</li>\n</ul>\n<p>BigChalkBox also provides CO-PO reports, built from the outcomes and matrix your institution supplies; see <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a>. To see the evaluation on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
             }
         ],
         "faqItems": [
             {
-                "question": "Does it handle \"Best 5 of 8\" and OR choices?",
-                "answer": "Yes. BigChalkBox's evaluation handles OR-choice questions. Write the counting rule (for example, best 5 of 8) into your marking scheme and review the result; faculty can change any mark."
+                "question": "What is automated exam evaluation?",
+                "answer": "Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. Faculty review the marks and can change any of them."
             },
             {
-                "question": "What do we need to set up?",
-                "answer": "The answer sheets need to be scanned, one PDF per student, and uploaded in a batch. Ask BigChalkBox about the setup your institution needs."
+                "question": "Does automated evaluation replace examiners?",
+                "answer": "No. In BigChalkBox, faculty can change any mark and the first AI mark stays on record, so the final marks remain a faculty decision."
+            },
+            {
+                "question": "Can it handle OR-choice questions?",
+                "answer": "BigChalkBox's evaluation handles OR-choice questions. Check the counting rule on your own paper before relying on any tool."
+            },
+            {
+                "question": "What do we need to scan?",
+                "answer": "Each student's booklet is scanned as one PDF and uploaded in a batch. BigChalkBox also splits PDFs that contain several students."
+            },
+            {
+                "question": "Who sets the rubric?",
+                "answer": "Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading."
             },
             {
                 "question": "Can it read messy handwriting?",
                 "answer": "Scanned handwritten sheets are read and matched to the question. If a page is hard to read, faculty review it and can change any mark."
-            },
-            {
-                "question": "Does the system finalise marks without faculty?",
-                "answer": "No. Each answer is marked against your rubric, and faculty can change any mark. The first AI mark stays on record, and faculty keep the final say."
             },
             {
                 "question": "How is student data protected?",
@@ -562,7 +570,7 @@ export const articles = [
             },
             {
                 "heading": "What should a digital evaluation system do, end to end?",
-                "content": "<ol>\n<li><strong>Scan and upload</strong> the booklets, usually one PDF per student.</li>\n<li><strong>Read and match</strong> each answer to the question it answers.</li>\n<li><strong>Mark</strong> against a scheme or rubric.</li>\n<li><strong>Review:</strong> an examiner checks and changes marks.</li>\n<li><strong>Publish</strong> results and reports, with a record of changes.</li>\n</ol>\n<p>A tool that does steps 1 to 3 but leaves review and records weak will cause trouble at result time.</p>\n<p>For how the two ways of marking differ, see <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>.</p>"
+                "content": "<ol>\n<li><strong>Scan and upload</strong> the booklets, usually one PDF per student.</li>\n<li><strong>Read and match</strong> each answer to the question it answers.</li>\n<li><strong>Mark</strong> against a scheme or rubric.</li>\n<li><strong>Review:</strong> an examiner checks and changes marks.</li>\n<li><strong>Publish</strong> results and reports, with a record of changes.</li>\n</ol>\n<p>A tool that does steps 1 to 3 but leaves review and records weak will cause trouble at result time.</p>\n<p>For how the two ways of marking differ, see <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>.</p>\n<p>For a plain explanation, see <a href=\"/blog/automated-exam-evaluation-software-india\">what automated evaluation means</a>.</p>"
             },
             {
                 "heading": "Which criteria matter most?",
