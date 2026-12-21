@@ -1809,6 +1809,260 @@ export const articles = [
                 "answer": "Holistic AI grading gives one overall score. Rubric-based AI grading breaks the score down by criterion, so each mark can be traced to a criterion and explained to the student."
             }
         ]
+    },
+    {
+        "slug": "what-is-question-paper-moderation",
+        "isHtml": true,
+        "title": "What Is Question Paper Moderation? Meaning, Steps and an Example",
+        "metaTitle": "What Is Question Paper Moderation? Meaning and an Example",
+        "description": "Question paper moderation is an independent review of a finished paper before approval. See what it checks, who does it and a short worked example.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "question paper moderation",
+            "moderation meaning",
+            "exam paper review"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Question paper moderation is a review of a finished question paper by someone other than the setter, before the paper is approved for the exam. The moderator checks that the paper is within the syllabus, clearly worded, fair across choices and arithmetically correct, and records what was changed.",
+        "sections": [
+            {
+                "heading": "What does moderation mean for a question paper?",
+                "content": "<p>It is a second pair of eyes before the exam. A setter writes the paper. A moderator, for example a Head of Department or a senior faculty member, reviews it. An approver, for example the Controller of Examinations, releases it. Your institution may name or combine these roles differently.</p>"
+            },
+            {
+                "heading": "What does a moderator check?",
+                "content": "<ul>\n<li><strong>Syllabus coverage:</strong> every question belongs to a unit of the approved syllabus.</li>\n<li><strong>Clear wording:</strong> a student can tell exactly what is asked.</li>\n<li><strong>OR-choice parity:</strong> the options of an OR pair test the same thing for the same marks.</li>\n<li><strong>Marks and totals:</strong> sub-part marks add up to the question marks, and question marks add up to the paper total.</li>\n<li><strong>Marking scheme:</strong> another evaluator would award the same marks.</li>\n</ul>"
+            },
+            {
+                "heading": "What does a moderation check look like? An example",
+                "content": "<p><em>Illustrative, not real data.</em> A question is printed as &quot;Q3 (12 marks)&quot; with parts (a) 4, (b) 3 and (c) 3 marks. The parts add up to 10, not 12. The moderator flags it, the setter fixes the total or the parts, and the change is recorded with the date.</p>"
+            },
+            {
+                "heading": "Is moderation the same as evaluation?",
+                "content": "<p>No. Moderation reviews the <strong>question paper before the exam</strong>. Evaluation marks the <strong>answer sheets after it</strong>. Some institutions also use the word &quot;moderation&quot; for reviewing marks after marking; this page covers the question-paper meaning only.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>For the full eight-item checklist and a sign-off record, see the <a href=\"/blog/question-paper-moderation-checklist\">question paper moderation checklist</a>. For tagging questions, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">how to map exam questions to Bloom&#39;s Taxonomy</a> and <a href=\"/blog/question-paper-blueprint-template\">the question paper blueprint template</a>. For how BigChalkBox fits, see the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is question paper moderation?",
+                "answer": "Question paper moderation is a review of a finished question paper by someone other than the setter, before the paper is approved for the exam."
+            },
+            {
+                "question": "Who does question paper moderation?",
+                "answer": "A moderator, for example a Head of Department or senior faculty member, reviews the paper the setter wrote. Your institution may name or combine these roles differently."
+            },
+            {
+                "question": "Is question paper moderation the same as evaluation?",
+                "answer": "No. Moderation reviews the question paper before the exam. Evaluation marks the answer sheets after it."
+            },
+            {
+                "question": "Is there a regulator form for moderation?",
+                "answer": "This article does not claim that any rule prescribes a form. Use the checklist your institution already follows."
+            }
+        ]
+    },
+    {
+        "slug": "what-is-co-po-attainment",
+        "isHtml": true,
+        "title": "What Is CO-PO Attainment? Meaning in Plain Words",
+        "metaTitle": "What Is CO-PO Attainment? Meaning and a Simple Example",
+        "description": "CO-PO attainment shows how far students reached each course outcome and how that rolls up to programme outcomes. Meaning, terms and a small example.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "CO PO attainment",
+            "course outcome attainment",
+            "what is CO attainment"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "CO-PO attainment measures how far students reached each course outcome (CO), and how those results roll up to the programme outcomes (PO) they are mapped to. CO attainment is worked out per course from assessment results. PO attainment combines the CO attainments mapped to each PO.",
+        "sections": [
+            {
+                "heading": "What are COs and POs?",
+                "content": "<p>A <strong>course outcome (CO)</strong> says what a student should be able to do after one course. A <strong>programme outcome (PO)</strong> says what a graduate should be able to do after the whole programme. In outcome-based education, POs come first and COs are designed to support them; students show achievement of COs through assessment (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.13).</p>"
+            },
+            {
+                "heading": "What does attainment mean?",
+                "content": "<p>Attainment is a measured result: how well the cohort reached an outcome. <strong>CO attainment</strong> comes from the marks on questions tagged to that CO. <strong>PO attainment</strong> combines the attainment of the COs mapped to that PO, using the CO-PO matrix. Direct attainment uses assessment marks. Indirect attainment uses other evidence such as surveys.</p>"
+            },
+            {
+                "heading": "What does it look like? A small example",
+                "content": "<p><em>Illustrative, not real data.</em> A target is set at 60% of the marks on the questions mapped to CO1. Of 50 students, 40 reach it. CO1 attainment is 40 out of 50 = 80% reaching the target. Your scheme then turns that share into a level; this article sets no bands. PO attainment then takes the weighted average of the CO levels mapped to the PO. If CO1 (weight 3) is at level 2.4 and CO2 (weight 2) is at level 2.0, the PO level is (2.4 x 3 + 2.0 x 2) / 5 = 2.24.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>For every step and a full worked example, see the <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation guide</a>. For the direct and indirect blend, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment</a>. To calculate it in a spreadsheet, use the <a href=\"/blog/co-attainment-calculation-excel\">free Excel template</a>. For the matrix, see <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a>. BigChalkBox provides CO-PO reports, built from the outcomes and matrix your institution supplies; to see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<p>AICTE, Examination Reform Policy, Nov 2018: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a> (p.13 as cited). Dated 2018; check current documents.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is CO-PO attainment?",
+                "answer": "CO-PO attainment measures how far students reached each course outcome, and how those results roll up to the programme outcomes they are mapped to."
+            },
+            {
+                "question": "What is the difference between a CO and a PO?",
+                "answer": "A course outcome describes what a student can do after one course. A programme outcome describes what a graduate can do after the whole programme."
+            },
+            {
+                "question": "What is direct and indirect attainment?",
+                "answer": "Direct attainment uses assessment marks. Indirect attainment uses other evidence such as surveys. The weighting between them is a choice your institution makes and documents."
+            },
+            {
+                "question": "How is PO attainment worked out?",
+                "answer": "PO attainment combines the attainment of the COs mapped to that PO, using the CO-PO matrix. The guide linked above shows a full worked example."
+            }
+        ]
+    },
+    {
+        "slug": "what-is-outcome-based-education",
+        "isHtml": true,
+        "title": "What Is Outcome-Based Education (OBE)? Meaning for Colleges",
+        "metaTitle": "What Is Outcome-Based Education (OBE)? Simple Meaning",
+        "description": "Outcome-based education (OBE) designs teaching and assessment backwards from what students should be able to do. Meaning, the PO-CO chain and an example.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "outcome based education",
+            "OBE meaning",
+            "program outcomes",
+            "course outcomes"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Outcome-based education (OBE) is a way of designing a programme backwards from what students should be able to do at the end. Programme outcomes (POs) are set first, course outcomes (COs) are written to support them, and assessments are designed to show whether each CO was achieved.",
+        "sections": [
+            {
+                "heading": "What does outcome-based education mean?",
+                "content": "<p>Instead of starting from the topics to be taught, OBE starts from the abilities a graduate should have. Teaching, assessment and review are then planned to build and check those abilities. AICTE&#39;s Examination Reform Policy says that NBA has made OBE mandatory for engineering institutions for curriculum design, delivery and assessment (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.12). That policy dates from 2018, so check the current AICTE and NBA documents for your programme.</p>"
+            },
+            {
+                "heading": "How do POs, COs and assessments connect?",
+                "content": "<ol>\n<li><strong>Programme outcomes (POs)</strong> come from the graduate attributes the programme aims for.</li>\n<li><strong>Course outcomes (COs)</strong> are written for each course so that together they support the POs.</li>\n<li><strong>Assessments</strong> (exam questions, assignments) are where students show their achievement of each CO (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.13). Tag each question to a CO so results show whether each CO was achieved.</li>\n</ol>"
+            },
+            {
+                "heading": "What does the chain look like? An example",
+                "content": "<p><em>Illustrative, not real data.</em> A programme outcome says graduates can analyse a problem. A course outcome says that after Data Structures a student can choose a suitable data structure for a given problem. An exam question asks the student to pick and justify one. The question is tagged to that CO, and the CO is mapped to that PO.</p>"
+            },
+            {
+                "heading": "What does OBE change for exams?",
+                "content": "<p>Each question carries a CO tag, and marks are recorded per question, so results can be summed per outcome rather than only as a total. AICTE notes that without proper mapping between programme outcomes and assessment tools, attainment cannot be measured reliably (p.12).</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>See <a href=\"/blog/what-is-co-po-attainment\">what CO-PO attainment is</a>, the <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a> and the <a href=\"/blog/co-po-attainment-calculation\">attainment calculation guide</a>. BigChalkBox provides CO-PO reports, built from the outcomes and matrix your institution supplies; to see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<p>AICTE, Examination Reform Policy, Nov 2018: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a> (pp.12-13 as cited). Dated 2018; check current documents.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is outcome-based education?",
+                "answer": "Outcome-based education is a way of designing a programme backwards from what students should be able to do at the end, then planning teaching and assessment to build and check those abilities."
+            },
+            {
+                "question": "What is the difference between a PO and a CO?",
+                "answer": "A programme outcome describes what a graduate can do after the whole programme. A course outcome describes what a student can do after one course, written to support the programme outcomes."
+            },
+            {
+                "question": "Is OBE mandatory?",
+                "answer": "AICTE's 2018 Examination Reform Policy says NBA has made OBE mandatory for engineering institutions. The policy dates from 2018, so check the current AICTE and NBA documents for your programme."
+            },
+            {
+                "question": "How do exams fit into OBE?",
+                "answer": "Each question is tagged to a course outcome and marks are recorded per question, so results can be summed per outcome."
+            }
+        ]
+    },
+    {
+        "slug": "what-are-rubric-criteria",
+        "isHtml": true,
+        "title": "What Are Rubric Criteria? Meaning, Marks and an Example",
+        "metaTitle": "What Are Rubric Criteria? Meaning and a Marks Example",
+        "description": "Rubric criteria are the separate things an answer is marked on, each with its own marks. See what they are, how to write them and a worked 6-mark example.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "rubric criteria",
+            "rubric meaning",
+            "marking criteria",
+            "scoring rubric"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Rubric criteria are the separate qualities an answer is marked on, such as concept accuracy, application or clarity. Each criterion carries its own marks, so a total is built up criterion by criterion instead of being given as one overall impression. The rubric is the set of criteria; each criterion is one line of it.",
+        "sections": [
+            {
+                "heading": "What is a criterion, and how is it different from a rubric?",
+                "content": "<p>A <strong>criterion</strong> is one thing the marker looks for, with a mark value. A <strong>rubric</strong> is the full set of criteria for a question. For the wider meaning, including how rubrics are used in AI marking, see <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric in AI is</a>.</p>"
+            },
+            {
+                "heading": "How do I write good criteria?",
+                "content": "<ul>\n<li>Make each criterion <strong>one observable thing</strong>, not two (&quot;states the definition&quot;, not &quot;states and applies&quot;).</li>\n<li>Give each its own <strong>marks</strong>, and check they add up to the question total.</li>\n<li>Describe <strong>what earns the marks</strong>, so two markers reach the same result.</li>\n<li>Decide in advance what a <strong>partly correct</strong> answer earns.</li>\n</ul>\n<p>AICTE&#39;s Examination Reform Policy lists using scoring rubrics as a way to assess student work for attainment of course outcomes (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.25).</p>"
+            },
+            {
+                "heading": "What does a rubric look like? A 6-mark example",
+                "content": "<p><em>Illustrative, not real data.</em> Question: &quot;Explain why binary search needs a sorted list.&quot;</p>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>What earns the marks</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Concept</td>\n<td>States that each step discards half the list using the order</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Reason</td>\n<td>Explains that without order the discarded half may hold the target</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Clarity</td>\n<td>Answer is clear and in logical order</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>6</strong></td>\n</tr>\n</tbody></table>\n<p>An answer with the concept and the reason but a muddled layout scores 3 + 2 + 0 = 5. Each mark can be traced to a criterion.</p>"
+            },
+            {
+                "heading": "Who writes the criteria?",
+                "content": "<p>The faculty, with the model answer. In BigChalkBox, a rubric can be drafted from the faculty&#39;s model answers, and faculty review, edit and approve it before grading.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>See <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric in AI is</a>, <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">how to create an accurate answer key</a> and <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<p>AICTE, Examination Reform Policy, Nov 2018: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a> (p.25 as cited). Dated 2018; check current documents.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What are rubric criteria?",
+                "answer": "Rubric criteria are the separate qualities an answer is marked on, each with its own marks, so the total is built up criterion by criterion."
+            },
+            {
+                "question": "What is the difference between a rubric and a criterion?",
+                "answer": "A criterion is one thing the marker looks for, with a mark value. A rubric is the full set of criteria for a question."
+            },
+            {
+                "question": "How many criteria should a question have?",
+                "answer": "This article gives no fixed number. Use as many as there are separate things worth marks, and check that the marks add up to the question total."
+            },
+            {
+                "question": "Who sets the rubric in BigChalkBox?",
+                "answer": "Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading."
+            }
+        ]
     }
 ];
 
@@ -1823,14 +2077,14 @@ export function getArticleBySlug(slug) {
 // order (wrapping round), so every post gets the same number of related-block links from its cluster.
 const CLUSTERS = [
     ['ai-grading-handwritten-exams', 'how-does-ai-exam-grading-work', 'automated-exam-evaluation-software-india',
-        'what-is-a-rubric-in-ai', 'answer-sheet-evaluation-vs-manual-grading', 'onscreen-marking-vs-manual-evaluation',
+        'what-is-a-rubric-in-ai', 'what-are-rubric-criteria', 'answer-sheet-evaluation-vs-manual-grading', 'onscreen-marking-vs-manual-evaluation',
         'exam-checking-software-for-universities', 'how-to-manage-answer-sheet-evaluation', 'best-exam-grading-software-india-2026',
         'gradescope-alternative-india', 'lms-vs-ai-grading-software', 'how-to-evaluate-or-question-exams',
         'how-to-create-accurate-answer-key-university-exams'],
     ['how-to-generate-university-question-papers-automatically', 'question-paper-blueprint-template',
-        'how-to-map-exam-questions-to-blooms-taxonomy', 'question-paper-moderation-checklist',
+        'how-to-map-exam-questions-to-blooms-taxonomy', 'question-paper-moderation-checklist', 'what-is-question-paper-moderation',
         'how-to-build-better-test-papers-for-fair-student-assessment'],
-    ['co-po-attainment-calculation', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment'],
+    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-outcome-based-education'],
 ]
 
 export function getRelatedArticles(article, n = 3) {
