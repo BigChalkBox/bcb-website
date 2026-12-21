@@ -68,6 +68,12 @@ export default function sitemap() {
             priority: 0.8,
         },
         {
+            url: `${baseUrl}/tools/question-paper-blueprint-builder`,
+            lastModified: new Date('2026-12-21'),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
             url: `${baseUrl}/blog`,
             lastModified: new Date(),
             changeFrequency: 'weekly',
