@@ -26,6 +26,7 @@ export function rubricToTsv(question, total, criteria) {
     if (clean(question)) lines.push(`Question\t${clean(question)}`)
     lines.push(['Criterion', 'What earns the marks', 'Partly correct earns', 'Marks', 'Marks awarded'].join('\t'))
     for (const c of criteria) lines.push([clean(c.name), clean(c.earns), clean(c.partial), clean(c.marks), ''].join('\t'))
-    lines.push(['Total', '', '', clean(total), ''].join('\t'))
+    const sum = Math.round(criteria.reduce((s, c) => s + (Number(c.marks) || 0), 0) * 100) / 100
+    lines.push(['Total', '', '', String(sum), ''].join('\t'))
     return lines.join('\n')
 }
