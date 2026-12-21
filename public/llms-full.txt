@@ -28,6 +28,78 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### What Is Question Paper Moderation? Meaning, Steps and an Example
+URL: https://bigchalkbox.com/blog/what-is-question-paper-moderation
+Updated: 2026-12-21
+
+Question paper moderation is a review of a finished question paper by someone other than the setter, before the paper is approved for the exam. The moderator checks that the paper is within the syllabus, clearly worded, fair across choices and arithmetically correct, and records what was changed.
+
+#### What is question paper moderation?
+Question paper moderation is a review of a finished question paper by someone other than the setter, before the paper is approved for the exam.
+
+#### Who does question paper moderation?
+A moderator, for example a Head of Department or senior faculty member, reviews the paper the setter wrote. Your institution may name or combine these roles differently.
+
+#### Is question paper moderation the same as evaluation?
+No. Moderation reviews the question paper before the exam. Evaluation marks the answer sheets after it.
+
+#### Is there a regulator form for moderation?
+This article does not claim that any rule prescribes a form. Use the checklist your institution already follows.
+
+### What Is CO-PO Attainment? Meaning in Plain Words
+URL: https://bigchalkbox.com/blog/what-is-co-po-attainment
+Updated: 2026-12-21
+
+CO-PO attainment measures how far students reached each course outcome (CO), and how those results roll up to the programme outcomes (PO) they are mapped to. CO attainment is worked out per course from assessment results. PO attainment combines the CO attainments mapped to each PO.
+
+#### What is CO-PO attainment?
+CO-PO attainment measures how far students reached each course outcome, and how those results roll up to the programme outcomes they are mapped to.
+
+#### What is the difference between a CO and a PO?
+A course outcome describes what a student can do after one course. A programme outcome describes what a graduate can do after the whole programme.
+
+#### What is direct and indirect attainment?
+Direct attainment uses assessment marks. Indirect attainment uses other evidence such as surveys. The weighting between them is a choice your institution makes and documents.
+
+#### How is PO attainment worked out?
+PO attainment combines the attainment of the COs mapped to that PO, using the CO-PO matrix. The guide linked above shows a full worked example.
+
+### What Is Outcome-Based Education (OBE)? Meaning for Colleges
+URL: https://bigchalkbox.com/blog/what-is-outcome-based-education
+Updated: 2026-12-21
+
+Outcome-based education (OBE) is a way of designing a programme backwards from what students should be able to do at the end. Programme outcomes (POs) are set first, course outcomes (COs) are written to support them, and assessments are designed to show whether each CO was achieved.
+
+#### What is outcome-based education?
+Outcome-based education is a way of designing a programme backwards from what students should be able to do at the end, then planning teaching and assessment to build and check those abilities.
+
+#### What is the difference between a PO and a CO?
+A programme outcome describes what a graduate can do after the whole programme. A course outcome describes what a student can do after one course, written to support the programme outcomes.
+
+#### Is OBE mandatory?
+AICTE's 2018 Examination Reform Policy says NBA has made OBE mandatory for engineering institutions. The policy dates from 2018, so check the current AICTE and NBA documents for your programme.
+
+#### How do exams fit into OBE?
+Each question is tagged to a course outcome and marks are recorded per question, so results can be summed per outcome.
+
+### What Are Rubric Criteria? Meaning, Marks and an Example
+URL: https://bigchalkbox.com/blog/what-are-rubric-criteria
+Updated: 2026-12-21
+
+Rubric criteria are the separate qualities an answer is marked on, such as concept accuracy, application or clarity. Each criterion carries its own marks, so a total is built up criterion by criterion instead of being given as one overall impression. The rubric is the set of criteria; each criterion is one line of it.
+
+#### What are rubric criteria?
+Rubric criteria are the separate qualities an answer is marked on, each with its own marks, so the total is built up criterion by criterion.
+
+#### What is the difference between a rubric and a criterion?
+A criterion is one thing the marker looks for, with a mark value. A rubric is the full set of criteria for a question.
+
+#### How many criteria should a question have?
+This article gives no fixed number. Use as many as there are separate things worth marks, and check that the marks add up to the question total.
+
+#### Who sets the rubric in BigChalkBox?
+Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
+
 ### Automated Exam Evaluation: What the Software Does and What Faculty Keep
 URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
 Updated: 2026-12-19
