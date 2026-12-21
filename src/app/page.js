@@ -67,6 +67,7 @@ const jsonLd = {
             '@type': 'WebSite',
             '@id': 'https://bigchalkbox.com/#website',
             name: 'BigChalkBox',
+            alternateName: ['BCBX', 'Big Chalk Box'],
             url: 'https://bigchalkbox.com',
             publisher: { '@id': 'https://bigchalkbox.com/#organization' },
             description: 'AI-powered academic examination suite for Indian universities and colleges.',
