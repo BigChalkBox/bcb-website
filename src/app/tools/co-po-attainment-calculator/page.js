@@ -56,8 +56,9 @@ export default function Page() {
                     <p className={styles.lead}>
                         This free calculator works out direct CO attainment, its 0 to 3 level, the blend with indirect (survey)
                         results and PO attainment from your CO-PO matrix. It uses the method in our{' '}
-                        <Link href="/blog/co-po-attainment-calculation">CO-PO attainment guide</Link> and gives the same results
-                        as the <Link href="/blog/co-attainment-calculation-excel">free Excel workbook</Link>. Nothing you type
+                        <Link href="/blog/co-po-attainment-calculation">CO-PO attainment guide</Link> and the{' '}
+                        <Link href="/blog/co-attainment-calculation-excel">free Excel workbook</Link>, and gives the same results as
+                        both on the guide&apos;s example. Nothing you type
                         leaves your browser.
                     </p>
 
@@ -77,7 +78,7 @@ export default function Page() {
                             bands of 70%, 60% and 50%, and an 80:20 blend. It should show PO1 = 2.93, PO2 = 2.40 and PO3 = 2.48.
                         </p>
                         <p>
-                            This is a worked method with example values, not a format that any accreditation body requires. Check the
+                            This is a worked method with example values. This page does not state a format that any accreditation body requires. Check the
                             current documents of the body you report to, and record the targets and weights you adopt.
                         </p>
                         <p>
