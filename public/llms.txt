@@ -29,6 +29,7 @@
 ## Free Tools
 
 - https://bigchalkbox.com/tools/co-po-attainment-calculator — CO-PO Attainment Calculator: direct and indirect CO attainment, PO attainment from a CO-PO matrix
+- https://bigchalkbox.com/tools/rubric-template-generator — Rubric Template Generator: criteria, what earns each mark, total check, printable
 
 ## Contact
 
