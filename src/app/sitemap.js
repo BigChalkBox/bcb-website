@@ -56,6 +56,12 @@ export default function sitemap() {
             priority: 0.5,
         },
         {
+            url: `${baseUrl}/tools/co-po-attainment-calculator`,
+            lastModified: new Date('2026-12-21'),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
             url: `${baseUrl}/blog`,
             lastModified: new Date(),
             changeFrequency: 'weekly',

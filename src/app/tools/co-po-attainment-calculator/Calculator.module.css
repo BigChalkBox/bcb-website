@@ -1,0 +1,168 @@
+.page {
+  background: var(--color-cream-dark);
+  padding: 7rem 1rem 4rem;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  color: var(--color-ink);
+}
+
+.h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 1rem;
+}
+
+.lead {
+  font-size: 1.075rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+  margin: 0 0 1.5rem;
+}
+
+.calc {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+  margin: 0 0 0.75rem;
+}
+
+.warn {
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.field input,
+.field textarea,
+.table input,
+.table select {
+  font: inherit;
+  font-weight: 400;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.4rem 0.5rem;
+  background: #fff;
+  color: var(--color-ink);
+}
+
+.field textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.table input {
+  width: 5.5rem;
+}
+
+.scroll {
+  overflow-x: auto;
+  margin-bottom: 0.75rem;
+}
+
+.table {
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  min-width: 100%;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table thead th {
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+
+.table tfoot th,
+.table tfoot td {
+  border-bottom: none;
+  border-top: 2px solid var(--color-ink);
+}
+
+.result {
+  font-weight: 700;
+  color: var(--color-gold);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tab,
+.tabOn,
+.clear {
+  font: inherit;
+  font-size: 0.9rem;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+  border: 1px solid var(--color-border);
+  background: #fff;
+  color: var(--color-ink);
+}
+
+.tabOn {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: #fff;
+}
+
+.method {
+  line-height: 1.6;
+}
+
+.method ol {
+  padding-left: 1.25rem;
+}
+
+.method a,
+.lead a {
+  color: var(--color-gold);
+  text-decoration: underline;
+}
