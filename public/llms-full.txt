@@ -100,6 +100,78 @@ This article gives no fixed number. Use as many as there are separate things wor
 #### Who sets the rubric in BigChalkBox?
 Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
 
+### What Is a Question Paper Blueprint? Meaning and an Example
+URL: https://bigchalkbox.com/blog/what-is-a-question-paper-blueprint
+Updated: 2026-12-21
+
+A question paper blueprint is the plan for a paper, written before any question is chosen. It sets how the marks are split by difficulty, by Bloom's level and by syllabus unit, so each split totals 100%. Questions are then picked or checked against the plan, which makes the paper easier to defend later.
+
+#### What is a question paper blueprint?
+A question paper blueprint is the plan for a paper, written before any question is chosen. It splits the marks by difficulty, Bloom's level and syllabus unit.
+
+#### What should a blueprint total?
+Each split, by difficulty, by Bloom's level and by unit, should total 100% of the paper's marks.
+
+#### Is a blueprint required by a regulator?
+This article does not claim that any rule requires one. It is a practical planning tool.
+
+#### Where can I build one?
+The free question paper blueprint builder on this site checks that each split totals 100% and compares your questions with the plan.
+
+### What Are Bloom's Taxonomy Levels? The Six Levels Explained
+URL: https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels
+Updated: 2026-12-21
+
+Bloom's taxonomy describes six levels of thinking, from Remember at the bottom to Create at the top. In exams, each question is matched to the level of thinking it asks for, so a paper can be balanced between recall and higher-order questions. AICTE's Examination Reform Policy uses the revised taxonomy, levels 1 to 6, to design and balance questions.
+
+#### What are the six levels of Bloom's taxonomy?
+Remember, Understand, Apply, Analyse, Evaluate and Create, numbered 1 to 6 in the revised taxonomy.
+
+#### Are Bloom's levels a hierarchy?
+Yes. AICTE's Examination Reform Policy (Nov 2018, p.22) describes the taxonomy as hierarchical: learning at a higher level requires the skills at the lower levels. This article sets no target share for any level.
+
+#### How do I tell a question's level?
+Read what the student must do, not the topic. The command verb is a first clue, but the verb alone is not enough.
+
+#### Where can I plan the split for a paper?
+The free question paper blueprint builder on this site lets you set a Bloom's split and check that it totals 100%.
+
+### Rubric Template for Exam Answers: How to Build One in 5 Steps
+URL: https://bigchalkbox.com/blog/rubric-template-for-exam-answers
+Updated: 2026-12-21
+
+To build a rubric for an exam answer, list the separate things the answer must show, give each its own marks, describe what earns those marks, decide what a partly correct answer gets, and check that the marks add up to the question total. A table with one row per criterion is the template.
+
+#### What goes in a rubric template for exam answers?
+One row per criterion, with what earns the marks and the marks for it, and a total row that matches the question total.
+
+#### How do I handle partial credit in a rubric?
+Decide in advance what a partly correct answer earns, and write it into the rubric so every marker applies the same rule.
+
+#### How many criteria should a rubric have?
+This article gives no fixed number. Use one criterion for each separate thing worth marks.
+
+#### Can software draft the rubric?
+In BigChalkBox, a rubric can be drafted from the faculty's model answers, and faculty review, edit and approve it before grading.
+
+### What Is Direct and Indirect Attainment? Meaning and an Example
+URL: https://bigchalkbox.com/blog/what-is-direct-and-indirect-attainment
+Updated: 2026-12-21
+
+Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students say about their learning, for example in a course-exit survey. The two can be reported together, blended with weights the institution chooses and records.
+
+#### What is direct attainment?
+Direct attainment of a course outcome is measured from student work, such as marks on exam, assignment and lab questions tagged to that outcome.
+
+#### What is indirect attainment?
+Indirect attainment is measured from what students or others say, for example a course-exit survey where students rate how well each outcome was met.
+
+#### What weights should I use to blend them?
+The weights are a choice your institution makes. Fix them before you see the results and record them. This article does not prescribe a ratio.
+
+#### Where can I try a calculation?
+The free CO-PO attainment calculator on this site lets you enter your own numbers and weights.
+
 ### Automated Exam Evaluation: What the Software Does and What Faculty Keep
 URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
 Updated: 2026-12-19

@@ -2063,6 +2063,239 @@ export const articles = [
                 "answer": "Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading."
             }
         ]
+    },
+    {
+        "slug": "what-is-a-question-paper-blueprint",
+        "isHtml": true,
+        "title": "What Is a Question Paper Blueprint? Meaning and an Example",
+        "metaTitle": "What Is a Question Paper Blueprint? Meaning and Example",
+        "description": "A question paper blueprint is the plan for a paper before any question is chosen: difficulty, Bloom's levels and marks per unit. Meaning and example.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "question paper blueprint",
+            "blueprint meaning",
+            "exam paper design"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "A question paper blueprint is the plan for a paper, written before any question is chosen. It sets how the marks are split by difficulty, by Bloom's level and by syllabus unit, so each split totals 100%. Questions are then picked or checked against the plan, which makes the paper easier to defend later.",
+        "sections": [
+            {
+                "heading": "What does a blueprint contain?",
+                "content": "<p>Three splits, each totalling 100%:</p>\n<ul>\n<li><strong>Difficulty:</strong> the share of marks that are easy, medium and hard.</li>\n<li><strong>Bloom&#39;s levels:</strong> the share of marks at each cognitive level.</li>\n<li><strong>Units:</strong> the share of marks drawn from each syllabus unit.</li>\n</ul>"
+            },
+            {
+                "heading": "What does a blueprint look like? An example",
+                "content": "<p><em>Illustrative, not real data.</em> For a 100-mark paper:</p>\n<table>\n<thead>\n<tr>\n<th>Difficulty</th>\n<th>Share</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Easy</td>\n<td>30%</td>\n<td>30</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>50%</td>\n<td>50</td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>20%</td>\n<td>20</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n<td><strong>100</strong></td>\n</tr>\n</tbody></table>\n<p>Unit shares work the same way: for example 25, 25, 20, 15 and 15% across five units, again totalling 100%. A question that fits no unit, or a paper whose hard questions add up to 35 marks instead of 20, does not match the blueprint and gets fixed before approval.</p>"
+            },
+            {
+                "heading": "Why write it first?",
+                "content": "<p>It turns &quot;is this paper balanced?&quot; from an opinion into a check. A moderator can add up the marks per level and per unit and compare them with the plan.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>Build one with the <a href=\"/tools/question-paper-blueprint-builder\">free question paper blueprint builder</a>; it checks that each split totals 100%. For a fuller template, see the <a href=\"/blog/question-paper-blueprint-template\">question paper blueprint template</a>. For checking a finished paper, see <a href=\"/blog/what-is-question-paper-moderation\">what question paper moderation is</a> and the <a href=\"/blog/question-paper-moderation-checklist\">moderation checklist</a>. For levels, see <a href=\"/blog/what-are-blooms-taxonomy-levels\">what Bloom&#39;s levels are</a>. BigChalkBox&#39;s paper generation works from a blueprint with a difficulty split, Bloom&#39;s levels and a share per unit; to see it, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is a question paper blueprint?",
+                "answer": "A question paper blueprint is the plan for a paper, written before any question is chosen. It splits the marks by difficulty, Bloom's level and syllabus unit."
+            },
+            {
+                "question": "What should a blueprint total?",
+                "answer": "Each split, by difficulty, by Bloom's level and by unit, should total 100% of the paper's marks."
+            },
+            {
+                "question": "Is a blueprint required by a regulator?",
+                "answer": "This article does not claim that any rule requires one. It is a practical planning tool."
+            },
+            {
+                "question": "Where can I build one?",
+                "answer": "The free question paper blueprint builder on this site checks that each split totals 100% and compares your questions with the plan."
+            }
+        ]
+    },
+    {
+        "slug": "what-are-blooms-taxonomy-levels",
+        "isHtml": true,
+        "title": "What Are Bloom's Taxonomy Levels? The Six Levels Explained",
+        "metaTitle": "Bloom's Taxonomy Levels: The Six Levels With Examples",
+        "description": "Bloom's taxonomy has six levels, from Remember to Create. See what each level asks a student to do, with example questions and how to balance a paper.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "Bloom's taxonomy levels",
+            "Bloom's levels meaning",
+            "exam question levels"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Bloom's taxonomy describes six levels of thinking, from Remember at the bottom to Create at the top. In exams, each question is matched to the level of thinking it asks for, so a paper can be balanced between recall and higher-order questions. AICTE's Examination Reform Policy uses the revised taxonomy, levels 1 to 6, to design and balance questions.",
+        "sections": [
+            {
+                "heading": "What are the six levels?",
+                "content": "<p>AICTE, <em>Examination Reform Policy</em>, Nov 2018, pp.21-24 uses the revised Bloom&#39;s taxonomy, levels 1 to 6. The example questions below are illustrative, not from any paper.</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Name</th>\n<th>What the student does</th>\n<th>Example question</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Remember</td>\n<td>Recalls facts</td>\n<td>Define a primary key.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Understand</td>\n<td>Explains in own words</td>\n<td>Explain why a table needs a primary key.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Apply</td>\n<td>Uses an idea in a new case</td>\n<td>Choose a primary key for a given student table.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Analyse</td>\n<td>Breaks a case into parts</td>\n<td>Compare two candidate keys for this table.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Evaluate</td>\n<td>Judges and justifies</td>\n<td>Justify which key suits a large database.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Create</td>\n<td>Designs something new</td>\n<td>Design a schema for a library, with keys.</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How do I know which level a question is?",
+                "content": "<p>Read what the student must do, not the topic. The verb is a first clue (&quot;define&quot; points to Remember, &quot;justify&quot; to Evaluate), but the verb alone is not enough: a question that says &quot;explain&quot; can still only ask for recall if the answer is memorised.</p>"
+            },
+            {
+                "heading": "How are the levels used to balance a paper?",
+                "content": "<p>Add up the marks per level and compare the split with your plan. A paper with almost all marks at levels 1 and 2 asks students mainly to recall and explain. The right mix depends on the course, so this article sets no target split.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>To tag a real paper, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">how to map exam questions to Bloom&#39;s Taxonomy</a>. To set the split for a paper, use the <a href=\"/tools/question-paper-blueprint-builder\">free blueprint builder</a> and read <a href=\"/blog/what-is-a-question-paper-blueprint\">what a question paper blueprint is</a>. Moderators check the mix too; see the <a href=\"/blog/question-paper-moderation-checklist\">moderation checklist</a>. BigChalkBox&#39;s question bank shows a Bloom&#39;s level and difficulty for each question; to see it, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<p>AICTE, Examination Reform Policy, Nov 2018: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a> (pp.21-24 as cited). Dated 2018; check current documents.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What are the six levels of Bloom's taxonomy?",
+                "answer": "Remember, Understand, Apply, Analyse, Evaluate and Create, numbered 1 to 6 in the revised taxonomy."
+            },
+            {
+                "question": "Are Bloom's levels a hierarchy?",
+                "answer": "Yes. AICTE's Examination Reform Policy (Nov 2018, p.22) describes the taxonomy as hierarchical: learning at a higher level requires the skills at the lower levels. This article sets no target share for any level."
+            },
+            {
+                "question": "How do I tell a question's level?",
+                "answer": "Read what the student must do, not the topic. The command verb is a first clue, but the verb alone is not enough."
+            },
+            {
+                "question": "Where can I plan the split for a paper?",
+                "answer": "The free question paper blueprint builder on this site lets you set a Bloom's split and check that it totals 100%."
+            }
+        ]
+    },
+    {
+        "slug": "rubric-template-for-exam-answers",
+        "isHtml": true,
+        "title": "Rubric Template for Exam Answers: How to Build One in 5 Steps",
+        "metaTitle": "Rubric Template for Exam Answers: 5 Steps and Example",
+        "description": "Build a rubric for descriptive exam answers in five steps: list criteria, assign marks, describe what earns them, handle partial answers, check the total.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "rubric template",
+            "exam rubric",
+            "marking rubric template",
+            "scoring rubric"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "To build a rubric for an exam answer, list the separate things the answer must show, give each its own marks, describe what earns those marks, decide what a partly correct answer gets, and check that the marks add up to the question total. A table with one row per criterion is the template.",
+        "sections": [
+            {
+                "heading": "What is the template?",
+                "content": "<p>A table with one row per criterion and three columns: the criterion, what earns the marks, and the marks.</p>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>What earns the marks</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>(one thing to look for)</td>\n<td>(what a marker should see)</td>\n<td>(number)</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td>(must equal the question total)</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How do I fill it in, step by step?",
+                "content": "<ol>\n<li><strong>List the criteria.</strong> One observable thing per row, for example &quot;states the definition&quot;.</li>\n<li><strong>Give each its marks.</strong> Spend marks where the question asks for the most.</li>\n<li><strong>Describe what earns them.</strong> Write it so two markers would agree.</li>\n<li><strong>Decide partial credit.</strong> State what an answer that is half right earns.</li>\n<li><strong>Check the total.</strong> The marks must add up to the question&#39;s total.</li>\n</ol>"
+            },
+            {
+                "heading": "What does a filled template look like?",
+                "content": "<p><em>Illustrative, not real data.</em> Question: &quot;Define a primary key and explain why it must be unique.&quot; (5 marks)</p>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>What earns the marks</th>\n<th>Marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Definition</td>\n<td>States that it identifies each row</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Uniqueness</td>\n<td>Explains that duplicates would make rows indistinguishable</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Clarity</td>\n<td>Clear, ordered answer</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>5</strong></td>\n</tr>\n</tbody></table>\n<p>A student who gives the definition and a half-correct reason, in a clear answer, might score 2 + 1 + 1 = 4 under a partial-credit rule written in advance.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>Generate and print yours with the <a href=\"/tools/rubric-template-generator\">free rubric template generator</a>; it checks that your marks add up to the total. For the meaning of each part, see <a href=\"/blog/what-are-rubric-criteria\">what rubric criteria are</a> and <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric in AI is</a>. For answer keys, see <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">how to create an accurate answer key</a>. In BigChalkBox, a rubric can be drafted from the faculty&#39;s model answers, and faculty review, edit and approve it before grading; to see it, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What goes in a rubric template for exam answers?",
+                "answer": "One row per criterion, with what earns the marks and the marks for it, and a total row that matches the question total."
+            },
+            {
+                "question": "How do I handle partial credit in a rubric?",
+                "answer": "Decide in advance what a partly correct answer earns, and write it into the rubric so every marker applies the same rule."
+            },
+            {
+                "question": "How many criteria should a rubric have?",
+                "answer": "This article gives no fixed number. Use one criterion for each separate thing worth marks."
+            },
+            {
+                "question": "Can software draft the rubric?",
+                "answer": "In BigChalkBox, a rubric can be drafted from the faculty's model answers, and faculty review, edit and approve it before grading."
+            }
+        ]
+    },
+    {
+        "slug": "what-is-direct-and-indirect-attainment",
+        "isHtml": true,
+        "title": "What Is Direct and Indirect Attainment? Meaning and an Example",
+        "metaTitle": "Direct vs Indirect Attainment: Meaning and an Example",
+        "description": "Direct attainment comes from assessment marks; indirect attainment from what students say, such as a survey. Meaning, evidence and a small blend example.",
+        "category": "Glossary & Definitions",
+        "tags": [
+            "direct attainment",
+            "indirect attainment",
+            "CO attainment meaning"
+        ],
+        "publishedAt": "2026-12-21",
+        "updatedAt": "2026-12-21",
+        "readTime": "2 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students say about their learning, for example in a course-exit survey. The two can be reported together, blended with weights the institution chooses and records.",
+        "sections": [
+            {
+                "heading": "What is direct attainment?",
+                "content": "<p>Direct attainment is measured from student work: marks on questions tagged to a course outcome (CO). It answers &quot;what did students actually show in the assessment?&quot;</p>"
+            },
+            {
+                "heading": "What is indirect attainment?",
+                "content": "<p>Indirect attainment is measured from opinion or perception, for example a course-exit survey where students rate how well they think each CO was met. It answers &quot;what do students say about their learning?&quot;</p>"
+            },
+            {
+                "heading": "What does the blend look like? An example",
+                "content": "<p><em>Illustrative, not real data.</em> For one CO, direct attainment works out at level 2.0 and the survey result, converted to the same scale, is level 3.0. The institution has chosen weights of 70% direct and 30% indirect. Blended attainment is 0.7 x 2.0 + 0.3 x 3.0 = 1.4 + 0.9 = 2.3. With 80:20 weights the same inputs give 2.2. The weights are a choice, so fix them before you see the results and write them down.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>Use the <a href=\"/tools/co-po-attainment-calculator\">free CO-PO attainment calculator</a> to try your own numbers. For the survey conversion, the weights and what to record, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment</a>. For the full method, see the <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation guide</a>; for the basics, see <a href=\"/blog/what-is-co-po-attainment\">what CO-PO attainment is</a> and <a href=\"/blog/what-is-outcome-based-education\">what outcome-based education is</a>. BigChalkBox provides CO-PO reports, built from the outcomes and matrix your institution supplies; to see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is direct attainment?",
+                "answer": "Direct attainment of a course outcome is measured from student work, such as marks on exam, assignment and lab questions tagged to that outcome."
+            },
+            {
+                "question": "What is indirect attainment?",
+                "answer": "Indirect attainment is measured from what students or others say, for example a course-exit survey where students rate how well each outcome was met."
+            },
+            {
+                "question": "What weights should I use to blend them?",
+                "answer": "The weights are a choice your institution makes. Fix them before you see the results and record them. This article does not prescribe a ratio."
+            },
+            {
+                "question": "Where can I try a calculation?",
+                "answer": "The free CO-PO attainment calculator on this site lets you enter your own numbers and weights."
+            }
+        ]
     }
 ];
 
@@ -2077,14 +2310,14 @@ export function getArticleBySlug(slug) {
 // order (wrapping round), so every post gets the same number of related-block links from its cluster.
 const CLUSTERS = [
     ['ai-grading-handwritten-exams', 'how-does-ai-exam-grading-work', 'automated-exam-evaluation-software-india',
-        'what-is-a-rubric-in-ai', 'what-are-rubric-criteria', 'answer-sheet-evaluation-vs-manual-grading', 'onscreen-marking-vs-manual-evaluation',
+        'what-is-a-rubric-in-ai', 'what-are-rubric-criteria', 'rubric-template-for-exam-answers', 'answer-sheet-evaluation-vs-manual-grading', 'onscreen-marking-vs-manual-evaluation',
         'exam-checking-software-for-universities', 'how-to-manage-answer-sheet-evaluation', 'best-exam-grading-software-india-2026',
         'gradescope-alternative-india', 'lms-vs-ai-grading-software', 'how-to-evaluate-or-question-exams',
         'how-to-create-accurate-answer-key-university-exams'],
-    ['how-to-generate-university-question-papers-automatically', 'question-paper-blueprint-template',
-        'how-to-map-exam-questions-to-blooms-taxonomy', 'question-paper-moderation-checklist', 'what-is-question-paper-moderation',
+    ['how-to-generate-university-question-papers-automatically', 'question-paper-blueprint-template', 'what-is-a-question-paper-blueprint',
+        'how-to-map-exam-questions-to-blooms-taxonomy', 'what-are-blooms-taxonomy-levels', 'question-paper-moderation-checklist', 'what-is-question-paper-moderation',
         'how-to-build-better-test-papers-for-fair-student-assessment'],
-    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-outcome-based-education'],
+    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-direct-and-indirect-attainment', 'what-is-outcome-based-education'],
 ]
 
 export function getRelatedArticles(article, n = 3) {
