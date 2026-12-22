@@ -32,7 +32,7 @@ export default function TeacherNotesPage() {
               <Reveal delay={0.05}>
                 <h1 style={{ fontFamily: "'Fraunces', serif", fontSize: 'clamp(2.5rem, 4.5vw, 4.5rem)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-0.04em', marginBottom: '1.5rem' }}>
                   Lecture notes,<br />
-                  <span style={{ background: 'linear-gradient(135deg, #1C5F20 0%, #BF9B30 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>written in seconds.</span>
+                  <span style={{ background: 'linear-gradient(135deg, #1C5F20 0%, #BF9B30 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>in development.</span>
                 </h1>
               </Reveal>
               <Reveal delay={0.1}>
