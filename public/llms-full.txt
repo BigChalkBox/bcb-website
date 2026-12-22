@@ -154,24 +154,6 @@ This article gives no fixed number. Use one criterion for each separate thing wo
 #### Can software draft the rubric?
 In BigChalkBox, a rubric can be drafted from the faculty's model answers, and faculty review, edit and approve it before grading.
 
-### What Is Direct and Indirect Attainment? Meaning and an Example
-URL: https://bigchalkbox.com/blog/what-is-direct-and-indirect-attainment
-Updated: 2026-12-21
-
-Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students say about their learning, for example in a course-exit survey. The two can be reported together, blended with weights the institution chooses and records.
-
-#### What is direct attainment?
-Direct attainment of a course outcome is measured from student work, such as marks on exam, assignment and lab questions tagged to that outcome.
-
-#### What is indirect attainment?
-Indirect attainment is measured from what students or others say, for example a course-exit survey where students rate how well each outcome was met.
-
-#### What weights should I use to blend them?
-The weights are a choice your institution makes. Fix them before you see the results and record them. This article does not prescribe a ratio.
-
-#### Where can I try a calculation?
-The free CO-PO attainment calculator on this site lets you enter your own numbers and weights.
-
 ### Automated Exam Evaluation: What the Software Does and What Faculty Keep
 URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
 Updated: 2026-12-19

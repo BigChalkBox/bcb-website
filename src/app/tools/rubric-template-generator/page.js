@@ -8,10 +8,10 @@ import styles from '../co-po-attainment-calculator/Calculator.module.css'
 const PAGE_URL = 'https://bigchalkbox.com/tools/rubric-template-generator'
 const TITLE = 'Rubric Template Generator (Free, Printable)'
 const DESCRIPTION =
-    'Free rubric template generator: list the criteria for a question, say what earns each mark, check the marks add up to the question total, then print it or copy it into Word or a spreadsheet.'
+    'Free rubric template generator: list each criterion, say what earns its marks, check they add up to the question total, then print or copy it.'
 
 export const metadata = {
-    title: `${TITLE} | BigChalkBox`,
+    title: TITLE, // the layout template adds ' | BigChalkBox'
     description: DESCRIPTION,
     alternates: { canonical: PAGE_URL },
     openGraph: { images: OG_IMAGES, title: TITLE, description: DESCRIPTION, url: PAGE_URL, type: 'website' },

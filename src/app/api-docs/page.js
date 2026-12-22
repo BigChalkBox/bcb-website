@@ -6,7 +6,7 @@ import ThemeToggle from '@/components/api-docs/ThemeToggle';
 import CodeBox from '@/components/api-docs/CodeBox';
 
 export const metadata = {
-    title: 'Partner API Reference | BigChalkBox Developers',
+    title: { absolute: 'Partner API Reference | BigChalkBox Developers' },
     description: 'Complete API Reference and Integration Guide for the BigChalkBox Partner API v1.3.',
 };
 

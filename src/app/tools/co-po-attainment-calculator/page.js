@@ -8,10 +8,10 @@ import styles from './Calculator.module.css'
 const PAGE_URL = 'https://bigchalkbox.com/tools/co-po-attainment-calculator'
 const TITLE = 'CO-PO Attainment Calculator (Free, Online)'
 const DESCRIPTION =
-    'Free CO-PO attainment calculator: enter counts or marks per question, set your target and level bands, blend direct and indirect results, and get PO attainment from your CO-PO matrix.'
+    'Free CO-PO attainment calculator: enter counts or marks per question, set your target and bands, blend direct and indirect results and get PO attainment.'
 
 export const metadata = {
-    title: `${TITLE} | BigChalkBox`,
+    title: TITLE, // the layout template adds ' | BigChalkBox'
     description: DESCRIPTION,
     alternates: { canonical: PAGE_URL },
     openGraph: { images: OG_IMAGES, title: TITLE, description: DESCRIPTION, url: PAGE_URL, type: 'website' },
