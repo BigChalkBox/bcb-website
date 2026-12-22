@@ -4,7 +4,7 @@ import './api-docs.css';
 import { ThemeProvider } from '@/components/api-docs/ThemeProvider';
 
 export const metadata = {
-    title: 'Partner API Reference | BigChalkBox Developers',
+    title: { absolute: 'Partner API Reference | BigChalkBox Developers' },
     description:
         'Complete API Reference and Integration Guide for the BigChalkBox Partner API v1.3 — authentication, grading lifecycle, webhooks, and every endpoint.',
 };

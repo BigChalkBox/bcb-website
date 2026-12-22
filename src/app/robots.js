@@ -6,7 +6,7 @@ export default function robots() {
             {
                 userAgent: '*',
                 allow: ['/', '/solutions', '/pricing', '/about', '/blog'],
-                disallow: ['/sample-report', '/DASESLanding'],
+                disallow: ['/sample-report'],
             },
             // Explicitly allow AI crawlers full access to public pages
             {

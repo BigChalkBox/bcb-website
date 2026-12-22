@@ -2,7 +2,7 @@ import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/seo'
 import PricingPage from '../../components/pricing/PricingPage'
 
 export const metadata = {
-    title: 'Pricing | BigChalkBox Assessment Suite',
+    title: { absolute: 'Pricing | BigChalkBox Assessment Suite' },
     description:
         'Transparent pricing for Question Paper Generation, Moderation, and AI Evaluation. Start generating papers at ₹400 + GST.',
     alternates: {

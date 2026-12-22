@@ -2239,63 +2239,6 @@ export const articles = [
                 "answer": "In BigChalkBox, a rubric can be drafted from the faculty's model answers, and faculty review, edit and approve it before grading."
             }
         ]
-    },
-    {
-        "slug": "what-is-direct-and-indirect-attainment",
-        "isHtml": true,
-        "title": "What Is Direct and Indirect Attainment? Meaning and an Example",
-        "metaTitle": "Direct vs Indirect Attainment: Meaning and an Example",
-        "description": "Direct attainment comes from assessment marks; indirect attainment from what students say, such as a survey. Meaning, evidence and a small blend example.",
-        "category": "Glossary & Definitions",
-        "tags": [
-            "direct attainment",
-            "indirect attainment",
-            "CO attainment meaning"
-        ],
-        "publishedAt": "2026-12-21",
-        "updatedAt": "2026-12-21",
-        "readTime": "2 min read",
-        "author": {
-            "name": "BigChalkBox Team",
-            "type": "Organization"
-        },
-        "heroAnswer": "Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students say about their learning, for example in a course-exit survey. The two can be reported together, blended with weights the institution chooses and records.",
-        "sections": [
-            {
-                "heading": "What is direct attainment?",
-                "content": "<p>Direct attainment is measured from student work: marks on questions tagged to a course outcome (CO). It answers &quot;what did students actually show in the assessment?&quot;</p>"
-            },
-            {
-                "heading": "What is indirect attainment?",
-                "content": "<p>Indirect attainment is measured from opinion or perception, for example a course-exit survey where students rate how well they think each CO was met. It answers &quot;what do students say about their learning?&quot;</p>"
-            },
-            {
-                "heading": "What does the blend look like? An example",
-                "content": "<p><em>Illustrative, not real data.</em> For one CO, direct attainment works out at level 2.0 and the survey result, converted to the same scale, is level 3.0. The institution has chosen weights of 70% direct and 30% indirect. Blended attainment is 0.7 x 2.0 + 0.3 x 3.0 = 1.4 + 0.9 = 2.3. With 80:20 weights the same inputs give 2.2. The weights are a choice, so fix them before you see the results and write them down.</p>"
-            },
-            {
-                "heading": "Where next?",
-                "content": "<p>Use the <a href=\"/tools/co-po-attainment-calculator\">free CO-PO attainment calculator</a> to try your own numbers. For the survey conversion, the weights and what to record, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment</a>. For the full method, see the <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation guide</a>; for the basics, see <a href=\"/blog/what-is-co-po-attainment\">what CO-PO attainment is</a> and <a href=\"/blog/what-is-outcome-based-education\">what outcome-based education is</a>. BigChalkBox provides CO-PO reports, built from the outcomes and matrix your institution supplies; to see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
-            }
-        ],
-        "faqItems": [
-            {
-                "question": "What is direct attainment?",
-                "answer": "Direct attainment of a course outcome is measured from student work, such as marks on exam, assignment and lab questions tagged to that outcome."
-            },
-            {
-                "question": "What is indirect attainment?",
-                "answer": "Indirect attainment is measured from what students or others say, for example a course-exit survey where students rate how well each outcome was met."
-            },
-            {
-                "question": "What weights should I use to blend them?",
-                "answer": "The weights are a choice your institution makes. Fix them before you see the results and record them. This article does not prescribe a ratio."
-            },
-            {
-                "question": "Where can I try a calculation?",
-                "answer": "The free CO-PO attainment calculator on this site lets you enter your own numbers and weights."
-            }
-        ]
     }
 ];
 
@@ -2317,7 +2260,7 @@ const CLUSTERS = [
     ['how-to-generate-university-question-papers-automatically', 'question-paper-blueprint-template', 'what-is-a-question-paper-blueprint',
         'how-to-map-exam-questions-to-blooms-taxonomy', 'what-are-blooms-taxonomy-levels', 'question-paper-moderation-checklist', 'what-is-question-paper-moderation',
         'how-to-build-better-test-papers-for-fair-student-assessment'],
-    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-direct-and-indirect-attainment', 'what-is-outcome-based-education'],
+    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-outcome-based-education'],
 ]
 
 export function getRelatedArticles(article, n = 3) {

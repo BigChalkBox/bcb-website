@@ -8,10 +8,10 @@ import styles from '../co-po-attainment-calculator/Calculator.module.css'
 const PAGE_URL = 'https://bigchalkbox.com/tools/question-paper-blueprint-builder'
 const TITLE = 'Question Paper Blueprint Builder (Free, Printable)'
 const DESCRIPTION =
-    'Free question paper blueprint builder: set the difficulty, Bloom\'s level and unit splits, check each totals 100%, turn shares into marks, and check a finished paper against the blueprint.'
+    'Free question paper blueprint builder: set difficulty, Bloom\'s level and unit splits, turn shares into marks and check a finished paper against them.'
 
 export const metadata = {
-    title: `${TITLE} | BigChalkBox`,
+    title: TITLE, // the layout template adds ' | BigChalkBox'
     description: DESCRIPTION,
     alternates: { canonical: PAGE_URL },
     openGraph: { images: OG_IMAGES, title: TITLE, description: DESCRIPTION, url: PAGE_URL, type: 'website' },

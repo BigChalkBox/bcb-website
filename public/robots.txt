@@ -12,7 +12,6 @@ Allow: /products/*
 Allow: /careers
 Disallow: /admin
 Disallow: /sample-report
-Disallow: /DASESLanding
 
 # Sitemap link for search engines
 Sitemap: https://bigchalkbox.com/sitemap.xml

@@ -24,3 +24,9 @@
 
 # Retired 2026-12-08 (PR-9): Exam Prep post, restore when Exam Prep is described
 /blog/how-to-create-personalized-student-revision-plans   /blog   301
+
+# Duplicate topic (actions-2026-12-22): glossary page → indexed guide (permanent)
+/blog/what-is-direct-and-indirect-attainment   /blog/direct-and-indirect-attainment   301
+
+# Old landing page with unapproved claims (actions-2026-12-22) → product page (permanent)
+/DASESLanding   /products/dases   301
