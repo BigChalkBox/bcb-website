@@ -48,6 +48,11 @@
 
 ## Blog
 
+- https://bigchalkbox.com/blog/co-po-attainment-calculation — How to Calculate CO-PO Attainment: Step-by-Step Method With a Worked Example
+- https://bigchalkbox.com/blog/cie-vs-see-what-each-should-assess — CIE vs SEE: What Each Should Assess, According to AICTE's 2018 Policy
+- https://bigchalkbox.com/blog/co-attainment-for-lab-and-project-courses — CO Attainment for Lab and Project Courses: Using Rubric Scores
+- https://bigchalkbox.com/blog/question-paper-moderation-policy-template — Question Paper Moderation Policy Template: 8 Clauses to Adapt
+- https://bigchalkbox.com/blog/exam-result-delay-causes-and-fixes — Exam Result Delay: Where the Time Goes and How to Fix It
 - https://bigchalkbox.com/blog/what-is-question-paper-moderation — What Is Question Paper Moderation? Meaning, Steps and an Example
 - https://bigchalkbox.com/blog/what-is-co-po-attainment — What Is CO-PO Attainment? Meaning in Plain Words
 - https://bigchalkbox.com/blog/what-is-outcome-based-education — What Is Outcome-Based Education (OBE)? Meaning for Colleges
@@ -74,6 +79,5 @@
 - https://bigchalkbox.com/blog/how-to-create-accurate-answer-key-university-exams — How to Create an Accurate Answer Key for University Exams
 - https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically — How to Generate University Question Papers From a Syllabus
 - https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy — How to Map Exam Questions to Bloom's Taxonomy
-- https://bigchalkbox.com/blog/co-po-attainment-calculation — CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example
 - https://bigchalkbox.com/blog/question-paper-moderation-checklist — Question Paper Moderation Checklist: What to Check Before You Approve a Paper
 - https://bigchalkbox.com/blog/what-is-a-rubric-in-ai — What is a Rubric in AI? Meaning & How It Works

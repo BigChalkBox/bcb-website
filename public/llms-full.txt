@@ -28,6 +28,111 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### How to Calculate CO-PO Attainment: Step-by-Step Method With a Worked Example
+URL: https://bigchalkbox.com/blog/co-po-attainment-calculation
+Updated: 2026-12-23
+
+To calculate CO attainment, count the share of students who reach a target score on the assessments mapped to each course outcome, then convert that share to a level. Blend direct and indirect results with a weighting you choose, for example 80:20. PO attainment is the weighted average of the CO attainments mapped to each programme outcome. Choose your weights and document them.
+
+#### Which attainment formula does NBA mandate?
+This article does not claim that NBA mandates a particular formula. Check the current NBA document for your programme and record the target and weights you adopt.
+
+#### Should the target be 60% or 70% of students?
+This article does not give a recommended figure. Choose, document the approval date, and keep it fixed across cohorts. The example uses 60% for the student threshold and 70% for level 3 only as illustrations.
+
+#### Do I need indirect attainment at all? Is a survey enough?
+A survey measures opinion, not performance, so it tells you something different from marks. This article blends the two as an example; whether your framework requires both is something to confirm in its document.
+
+#### Our COs are tagged per question, not per mark. How do we split marks?
+If a question covers two COs, either split its marks in the paper (for example 6 + 4) and record the split, or tag it to its main CO. Record the rule and apply it to every student.
+
+#### How many POs and PSOs do I map?
+Use the PO and PSO list from the framework your programme follows. This article states no count.
+
+#### How do we handle students who were absent?
+Pick one rule (exclude them from the denominator, or count them as not attaining), write it down and apply it to every student.
+
+#### Does BigChalkBox offer CO-PO reports?
+Yes. BigChalkBox provides CO-PO reports, and the reports show attainment figures: per-CO and per-PO levels. This article does not describe how they are computed.
+
+#### How do you calculate CO attainment?
+Count the share of students who reach a target score on the assessments mapped to each course outcome, convert that share to a level using your bands, and blend it with indirect results using weights you set and record.
+
+#### How do I prove CO attainment to a reviewer?
+Keep, for each course, the marks, the question-to-outcome map, the target and weights you used, and the results. This guide does not claim a format that any regulator requires.
+
+### CIE vs SEE: What Each Should Assess, According to AICTE's 2018 Policy
+URL: https://bigchalkbox.com/blog/cie-vs-see-what-each-should-assess
+Updated: 2026-12-23
+
+Continuous Internal Evaluation (CIE) and the Semester End Examination (SEE) are both time-limited, and AICTE's 2018 Examination Reform Policy says they normally assess the lower Bloom's levels: remembering, understanding, applying and, to some extent, analysing. Analysis, evaluation and creation can be assessed through projects and other extended course work. This applies to technical education; check your own university's scheme.
+
+#### What is the difference between CIE and SEE?
+CIE is Continuous Internal Evaluation, done during the semester. SEE is the Semester End Examination. AICTE's 2018 Examination Reform Policy notes that students have limited time in both, and that both normally assess the lower Bloom's levels.
+
+#### Which Bloom's levels can CIE and SEE assess?
+AICTE's 2018 Examination Reform Policy says the first three levels (remembering, understanding, applying) and to some extent analysing are normally assessed in CIE and SEE. Analysis, evaluation and creation can be assessed through extended course work such as projects.
+
+#### Is there a maximum share for recall questions?
+AICTE gives an example of no more than 40% weightage for knowledge-oriented questions at institution or university level and notes that the share can vary from course to course. It is an example in the policy, not a fixed rule.
+
+#### Does this apply to all universities?
+The policy is AICTE's, written in 2018 for technical education. Other institutions should check their own university's scheme.
+
+### CO Attainment for Lab and Project Courses: Using Rubric Scores
+URL: https://bigchalkbox.com/blog/co-attainment-for-lab-and-project-courses
+Updated: 2026-12-23
+
+To calculate CO attainment for a lab or project course, score each student on a rubric whose criteria are tied to the outcome, count the share who reach your target score, then convert that share to a level using your bands. AICTE's 2018 policy names lab and project rubrics among the methods that match assessment to outcomes.
+
+#### How do you calculate CO attainment for a lab course?
+Score each student on a rubric whose criteria are tied to the course outcome, set a target score, count the share of students who reach it, and convert that share to a level using your own bands.
+
+#### Can rubric scores be used for CO attainment?
+Yes. AICTE's 2018 Examination Reform Policy describes rubrics as a tool for assessing student work for attainment of course outcomes and hence programme outcomes.
+
+#### Can one rubric criterion cover two course outcomes?
+It is cleaner to tag each criterion to one outcome. If a criterion serves two, split it or record how its score is shared, so the attainment can be explained later.
+
+#### How do I treat absent students in lab attainment?
+This guide does not claim a required rule. Decide whether absent students are excluded or counted as not reaching the target, apply it the same way every semester and record it in the course file.
+
+### Question Paper Moderation Policy Template: 8 Clauses to Adapt
+URL: https://bigchalkbox.com/blog/question-paper-moderation-policy-template
+Updated: 2026-12-23
+
+A question paper moderation policy is a short institutional document that says who moderates each paper, what they check, how long they have, how changes are recorded and who gives final approval. The template below covers eight clauses an examination branch can adapt. It is a drafting aid. This page does not state a format that any regulator requires.
+
+#### What is a question paper moderation policy?
+It is an institution's written rule for how question papers are reviewed before use: who moderates, what is checked, the time allowed, how changes are recorded and who approves the final paper.
+
+#### Is a moderation policy required by a regulator?
+This guide does not claim that any regulator requires a specific moderation policy or format. Check your university's own ordinances and your accrediting body's guidance.
+
+#### How is a moderation policy different from a moderation checklist?
+The policy sets the rules for the whole institution. The checklist is the list a moderator works through on one paper.
+
+#### Who should approve the final question paper?
+That is an institutional decision. One arrangement is moderator, then head of department, then the Controller of Examinations, but your own rules decide.
+
+### Exam Result Delay: Where the Time Goes and How to Fix It
+URL: https://bigchalkbox.com/blog/exam-result-delay-causes-and-fixes
+Updated: 2026-12-23
+
+Exam results are late when one stage in the chain holds up the rest: paper setting, conduct, script collection, evaluation, tabulation, approval and publishing. Record the days each stage took for one past exam, find the longest, and fix that first. The worksheet below lets an examination branch do this with its own dates.
+
+#### Why are university exam results delayed?
+Delay comes from one or more stages in the chain: paper setting, script collection, evaluation, tabulation, approval or publishing. The way to find yours is to record the days each stage took for a past exam.
+
+#### How do we find the bottleneck in our results process?
+List each stage, note the planned and actual dates for one past exam, and compare. The stage with the largest gap is the first to fix.
+
+#### Does digital evaluation speed up results?
+Only if evaluation is your bottleneck: a change to one stage does not move the result date when another stage is the delay. Measure first. BigChalkBox's evaluation reads scanned booklets, matches answers to questions and marks them against the rubric, and faculty can change any mark.
+
+#### What should we measure each semester?
+The days taken by each stage, the share of scripts finished by each planned date, and the number of marks changed after review.
+
 ### What Is Question Paper Moderation? Meaning, Steps and an Example
 URL: https://bigchalkbox.com/blog/what-is-question-paper-moderation
 Updated: 2026-12-21
@@ -564,33 +669,6 @@ It is good practice: AICTE's model question papers tag Bloom's level, CO and PO 
 
 #### Does a Bloom's mapping show that a paper is good?
 No. It shows the balance of cognitive demand. Clarity, syllabus coverage and correct marks still need checking.
-
-### CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example
-URL: https://bigchalkbox.com/blog/co-po-attainment-calculation
-Updated: 2026-12-07
-
-CO attainment is the share of students who reach a target score on the assessments mapped to a course outcome. Direct attainment (exam and assignment marks) can be blended with indirect attainment (surveys) using a weighting you choose, for example 80:20. PO attainment is the weighted average of the CO attainments mapped to each programme outcome. Choose your weights and document them.
-
-#### Which attainment formula does NBA mandate?
-This article does not claim that NBA mandates a particular formula. Check the current NBA document for your programme and record the target and weights you adopt.
-
-#### Should the target be 60% or 70% of students?
-This article does not give a recommended figure. Choose, document the approval date, and keep it fixed across cohorts. The example uses 60% for the student threshold and 70% for level 3 only as illustrations.
-
-#### Do I need indirect attainment at all? Is a survey enough?
-A survey measures opinion, not performance, so it tells you something different from marks. This article blends the two as an example; whether your framework requires both is something to confirm in its document.
-
-#### Our COs are tagged per question, not per mark. How do we split marks?
-If a question covers two COs, either split its marks in the paper (for example 6 + 4) and record the split, or tag it to its main CO. Record the rule and apply it to every student.
-
-#### How many POs and PSOs do I map?
-Use the PO and PSO list from the framework your programme follows. This article states no count.
-
-#### How do we handle students who were absent?
-Pick one rule (exclude them from the denominator, or count them as not attaining), write it down and apply it to every student.
-
-#### Does BigChalkBox offer CO-PO reports?
-Yes. BigChalkBox provides CO-PO reports, and the reports show attainment figures: per-CO and per-PO levels. This article does not describe how they are computed.
 
 ### Question Paper Moderation Checklist: What to Check Before You Approve a Paper
 URL: https://bigchalkbox.com/blog/question-paper-moderation-checklist
