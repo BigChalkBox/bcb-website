@@ -1197,9 +1197,8 @@ export const articles = [
     {
         "slug": "co-po-attainment-calculation",
         "isHtml": true,
-        "title": "CO-PO Attainment Calculation: Step-by-Step Method With a Worked Example",
-        "metaTitle": "CO-PO Attainment Calculation: Formula, Steps, Worked Example",
-        "metaDescription": "Calculate CO and PO attainment step by step: the formula, a direct and indirect blend, a CO-PO matrix and a fully worked example with illustrative numbers.",
+        "title": "How to Calculate CO-PO Attainment: Step-by-Step Method With a Worked Example",
+        "metaTitle": "How to Calculate CO-PO Attainment: Formula, Steps, Example",
         "description": "How to calculate CO attainment and PO attainment: the formula, direct and indirect blending, a CO-PO matrix and a fully worked illustrative example.",
         "category": "Guide",
         "tags": [
@@ -1211,13 +1210,13 @@ export const articles = [
             "NAAC"
         ],
         "publishedAt": "2026-12-07",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-23",
         "readTime": "9 min read",
         "author": {
             "name": "BigChalkBox Team (BCBX Innovations)",
             "type": "Organization"
         },
-        "heroAnswer": "<p>CO attainment is the share of students who reach a target score on the assessments mapped to a course outcome. Direct attainment (exam and assignment marks) can be blended with indirect attainment (surveys) using a weighting you choose, for example 80:20. PO attainment is the weighted average of the CO attainments mapped to each programme outcome. Choose your weights and document them.</p>",
+        "heroAnswer": "<p>To calculate CO attainment, count the share of students who reach a target score on the assessments mapped to each course outcome, then convert that share to a level. Blend direct and indirect results with a weighting you choose, for example 80:20. PO attainment is the weighted average of the CO attainments mapped to each programme outcome. Choose your weights and document them.</p>",
         "sections": [
             {
                 "heading": "What is CO-PO attainment, and who asks for it?",
@@ -1225,11 +1224,11 @@ export const articles = [
             },
             {
                 "heading": "How do I calculate CO attainment step by step?",
-                "content": "<ol>\n<li><strong>Map every assessment item to a CO.</strong> Each exam question, assignment or lab task gets one CO tag (or a stated split).</li>\n<li><strong>Sum the marks available per CO.</strong> Add up the maximum marks of all items tagged to that CO.</li>\n<li><strong>Sum each student&#39;s marks per CO.</strong> Same grouping, using the student&#39;s scores.</li>\n<li><strong>Set a student-level threshold.</strong> A student &quot;attains&quot; a CO if their marks on it are at or above the threshold, for example 60% of the CO&#39;s maximum marks.</li>\n<li><strong>Count the students who attain it.</strong> CO result = students at or above threshold ÷ students assessed × 100.</li>\n<li><strong>Convert the percentage to a level.</strong> Use your institution&#39;s bands (example below).</li>\n<li><strong>Blend direct and indirect.</strong> See the next section.</li>\n</ol>\n<p><strong>Formula (direct, per CO):</strong></p>\n<p><code>Direct CO attainment % = (students scoring ≥ threshold on CO) ÷ (students assessed on CO) × 100</code></p>\n<h3>Worked example, step 1 to 3: the question-to-CO marks map</h3>\n<p><em>Illustrative, not real data.</em> One 50-mark internal paper, one student&#39;s scores.</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Max marks</th>\n<th>CO tag</th>\n<th>Student&#39;s marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Q1</td>\n<td>5</td>\n<td>CO1</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Q2</td>\n<td>5</td>\n<td>CO1</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Q3</td>\n<td>10</td>\n<td>CO2</td>\n<td>7</td>\n</tr>\n<tr>\n<td>Q4</td>\n<td>10</td>\n<td>CO2</td>\n<td>6</td>\n</tr>\n<tr>\n<td>Q5</td>\n<td>10</td>\n<td>CO3</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Q6</td>\n<td>10</td>\n<td>CO4</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n<td></td>\n<td><strong>33</strong></td>\n</tr>\n</tbody></table>\n<p>Per CO for this student: CO1 = 7/10 (70%), CO2 = 13/20 (65%), CO3 = 5/10 (50%), CO4 = 8/10 (80%).</p>\n<p>With a 60% threshold, this student attains CO1, CO2 and CO4, but not CO3.</p>\n<p>Repeat for all 40 students. Suppose the counts come out as follows (illustrative):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Students at or above 60%</th>\n<th>Of</th>\n<th>Direct attainment %</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>34</td>\n<td>40</td>\n<td>85%</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>30</td>\n<td>40</td>\n<td>75%</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>22</td>\n<td>40</td>\n<td>55%</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>28</td>\n<td>40</td>\n<td>70%</td>\n</tr>\n</tbody></table>\n<h3>Step 6: CO attainment level</h3>\n<p>One way to report the result is to turn the percentage into a 0 to 3 level. <strong>These bands are examples for this walk-through. Set and document your own.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Students at or above threshold</th>\n<th>Level</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>70% or more</td>\n<td>3</td>\n</tr>\n<tr>\n<td>60% to 69%</td>\n<td>2</td>\n</tr>\n<tr>\n<td>50% to 59%</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Below 50%</td>\n<td>0</td>\n</tr>\n</tbody></table>\n<p>Applied to the example: CO1 = 3, CO2 = 3, CO3 = 1, CO4 = 3 (CO4 at exactly 70% falls in level 3).</p>\n"
+                "content": "<ol>\n<li><strong>Map every assessment item to a CO.</strong> Each exam question, assignment or lab task gets one CO tag (or a stated split).</li>\n<li><strong>Sum the marks available per CO.</strong> Add up the maximum marks of all items tagged to that CO.</li>\n<li><strong>Sum each student&#39;s marks per CO.</strong> Same grouping, using the student&#39;s scores.</li>\n<li><strong>Set a student-level threshold.</strong> A student &quot;attains&quot; a CO if their marks on it are at or above the threshold, for example 60% of the CO&#39;s maximum marks.</li>\n<li><strong>Count the students who attain it.</strong> CO result = students at or above threshold ÷ students assessed × 100.</li>\n<li><strong>Convert the percentage to a level.</strong> Use your institution&#39;s bands (example below).</li>\n<li><strong>Blend direct and indirect.</strong> See the next section.</li>\n</ol>\n<p><strong>Formula (direct, per CO):</strong></p>\n<p><code>Direct CO attainment % = (students scoring ≥ threshold on CO) ÷ (students assessed on CO) × 100</code></p>\n<h3>Worked example, step 1 to 3: the question-to-CO marks map</h3>\n<p><em>Illustrative, not real data.</em> One 50-mark internal paper, one student&#39;s scores.</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Max marks</th>\n<th>CO tag</th>\n<th>Student&#39;s marks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Q1</td>\n<td>5</td>\n<td>CO1</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Q2</td>\n<td>5</td>\n<td>CO1</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Q3</td>\n<td>10</td>\n<td>CO2</td>\n<td>7</td>\n</tr>\n<tr>\n<td>Q4</td>\n<td>10</td>\n<td>CO2</td>\n<td>6</td>\n</tr>\n<tr>\n<td>Q5</td>\n<td>10</td>\n<td>CO3</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Q6</td>\n<td>10</td>\n<td>CO4</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>50</strong></td>\n<td></td>\n<td><strong>33</strong></td>\n</tr>\n</tbody></table>\n<p>Per CO for this student: CO1 = 7/10 (70%), CO2 = 13/20 (65%), CO3 = 5/10 (50%), CO4 = 8/10 (80%).</p>\n<p>With a 60% threshold, this student attains CO1, CO2 and CO4, but not CO3.</p>\n<p>Repeat for all 40 students. Suppose the counts come out as follows (illustrative):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Students at or above 60%</th>\n<th>Of</th>\n<th>Direct attainment %</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>34</td>\n<td>40</td>\n<td>85%</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>30</td>\n<td>40</td>\n<td>75%</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>22</td>\n<td>40</td>\n<td>55%</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>28</td>\n<td>40</td>\n<td>70%</td>\n</tr>\n</tbody></table>\n<h3>Step 6: CO attainment level</h3>\n<p>One way to report the result is to turn the percentage into a 0 to 3 level. <strong>These bands are examples for this walk-through. Set and document your own.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Students at or above threshold</th>\n<th>Level</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>70% or more</td>\n<td>3</td>\n</tr>\n<tr>\n<td>60% to 69%</td>\n<td>2</td>\n</tr>\n<tr>\n<td>50% to 59%</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Below 50%</td>\n<td>0</td>\n</tr>\n</tbody></table>\n<p>Applied to the example: CO1 = 3, CO2 = 3, CO3 = 1, CO4 = 3 (CO4 at exactly 70% falls in level 3).</p>\n\n<p>For courses marked with rubrics, see <a href=\"/blog/co-attainment-for-lab-and-project-courses\">lab and project courses</a>.</p>"
             },
             {
                 "heading": "What is direct vs indirect attainment, and what weights should I use?",
-                "content": "<ul>\n<li><strong>Direct attainment</strong> comes from student performance: internal tests, end-semester exam, assignments, labs.</li>\n<li><strong>Indirect attainment</strong> comes from opinion: course-exit surveys, alumni or employer feedback. Convert survey results to the same 0 to 3 scale before blending.</li>\n</ul>\n<p><strong>Blend formula:</strong></p>\n<p><code>CO attainment = (w_d × direct level) + (w_i × indirect level)</code>, where <code>w_d + w_i = 1</code></p>\n<p>The example below shows 80:20 and 50:50 side by side. Pick a ratio, record it, and apply it every year so results are comparable.</p>\n<p>Same example, with illustrative indirect levels from a course-exit survey (CO1 = 3, CO2 = 2, CO3 = 2, CO4 = 3):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Blend 80:20</th>\n<th>Blend 50:50</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>3</td>\n<td>2</td>\n<td>2.80</td>\n<td>2.50</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>1</td>\n<td>2</td>\n<td>1.20</td>\n<td>1.50</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n</tbody></table>\n<p>Note how CO3, the weak outcome, looks better the more weight the survey gets. That is the reason to fix the ratio in advance and not after seeing the results.</p>\n\n<p>For more detail, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment explained</a>.</p>"
+                "content": "<ul>\n<li><strong>Direct attainment</strong> comes from student performance: internal tests, end-semester exam, assignments, labs.</li>\n<li><strong>Indirect attainment</strong> comes from opinion: course-exit surveys, alumni or employer feedback. Convert survey results to the same 0 to 3 scale before blending.</li>\n</ul>\n<p>Attainment based on internal assessments, such as class tests, assignments and lab work, is part of direct attainment; your institution's course file may name it separately. See the <a href=\"/blog/cie-vs-see-what-each-should-assess\">CIE and SEE assessment plan</a>.</p>\n<p><strong>Blend formula:</strong></p>\n<p><code>CO attainment = (w_d × direct level) + (w_i × indirect level)</code>, where <code>w_d + w_i = 1</code></p>\n<p>The example below shows 80:20 and 50:50 side by side. Pick a ratio, record it, and apply it every year so results are comparable.</p>\n<p>Same example, with illustrative indirect levels from a course-exit survey (CO1 = 3, CO2 = 2, CO3 = 2, CO4 = 3):</p>\n<table>\n<thead>\n<tr>\n<th>CO</th>\n<th>Direct level</th>\n<th>Indirect level</th>\n<th>Blend 80:20</th>\n<th>Blend 50:50</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CO1</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n<tr>\n<td>CO2</td>\n<td>3</td>\n<td>2</td>\n<td>2.80</td>\n<td>2.50</td>\n</tr>\n<tr>\n<td>CO3</td>\n<td>1</td>\n<td>2</td>\n<td>1.20</td>\n<td>1.50</td>\n</tr>\n<tr>\n<td>CO4</td>\n<td>3</td>\n<td>3</td>\n<td>3.00</td>\n<td>3.00</td>\n</tr>\n</tbody></table>\n<p>Note how CO3, the weak outcome, looks better the more weight the survey gets. That is the reason to fix the ratio in advance and not after seeing the results.</p>\n\n<p>For more detail, see <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment explained</a>.</p>"
             },
             {
                 "heading": "How do I calculate PO attainment from CO attainment?",
@@ -1244,8 +1243,8 @@ export const articles = [
                 "content": "<p>The pain is rarely the formula. It is gathering marks that are tagged to COs, per student, per question, for every course.</p>\n<p>Three habits make it manageable:</p>\n<ul>\n<li><strong>Tag questions to COs when the paper is set,</strong> not afterwards.</li>\n<li><strong>Record marks per question,</strong> not just totals. A total cannot be split into COs after the fact.</li>\n<li><strong>Keep one marks sheet per course in a fixed layout,</strong> so the same formulas work every semester.</li>\n</ul>\n<p>BigChalkBox provides CO-PO reports, and those reports show attainment figures: per-CO and per-PO levels. This article does not describe how the reports compute them.</p>\n<p>Related reading: <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">How to map exam questions to Bloom&#39;s Taxonomy</a> · <a href=\"/blog/question-paper-moderation-checklist\">Question paper moderation checklist</a></p>\n\n<p>To run these steps in a spreadsheet, use the free <a href=\"/blog/co-attainment-calculation-excel\">Excel template</a>.</p>"
             },
             {
-                "heading": "What should I keep on file for each course?",
-                "content": "<p>This article does not say what a given accreditation body requires. As practice, keep for each course: (a) the CO list, (b) the question-to-CO mapping, (c) the marks used, (d) the thresholds and weights with the approval date, (e) the result and any action taken. Check the current manual of your accreditation body for what it asks to see.</p>\n"
+                "heading": "How do I prove attainment? What to keep on file for each course",
+                "content": "<p>To show how a result was reached, keep the marks, the question-to-CO map, the targets and weights you used, and the results for each course.</p>\n<p>This article does not say what a given accreditation body requires. As practice, keep for each course: (a) the CO list, (b) the question-to-CO mapping, (c) the marks used, (d) the thresholds and weights with the approval date, (e) the result and any action taken. Check the current manual of your accreditation body for what it asks to see.</p>\n"
             },
             {
                 "heading": "Common mistakes",
@@ -1284,8 +1283,17 @@ export const articles = [
             {
                 "question": "Does BigChalkBox offer CO-PO reports?",
                 "answer": "Yes. BigChalkBox provides CO-PO reports, and the reports show attainment figures: per-CO and per-PO levels. This article does not describe how they are computed."
+            },
+            {
+                "question": "How do you calculate CO attainment?",
+                "answer": "Count the share of students who reach a target score on the assessments mapped to each course outcome, convert that share to a level using your bands, and blend it with indirect results using weights you set and record."
+            },
+            {
+                "question": "How do I prove CO attainment to a reviewer?",
+                "answer": "Keep, for each course, the marks, the question-to-outcome map, the target and weights you used, and the results. This guide does not claim a format that any regulator requires."
             }
-        ]
+        ],
+        "metaDescription": "How to calculate CO and PO attainment step by step: the formula, a direct and indirect blend, a CO-PO matrix and a worked example, illustrative numbers."
     },
     {
         "slug": "co-po-mapping-examples",
@@ -2239,6 +2247,328 @@ export const articles = [
                 "answer": "In BigChalkBox, a rubric can be drafted from the faculty's model answers, and faculty review, edit and approve it before grading."
             }
         ]
+    },
+    {
+        "slug": "cie-vs-see-what-each-should-assess",
+        "isHtml": true,
+        "title": "CIE vs SEE: What Each Should Assess, According to AICTE's 2018 Policy",
+        "metaTitle": "CIE vs SEE: What Each Should Assess (AICTE 2018)",
+        "description": "CIE and SEE are time-limited, and AICTE's 2018 policy says they normally assess the lower Bloom's levels. See what each should assess and how to audit a plan.",
+        "category": "Guide",
+        "tags": [
+            "CIE vs SEE",
+            "continuous internal evaluation",
+            "semester end examination",
+            "assessment plan"
+        ],
+        "publishedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "readTime": "4 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Continuous Internal Evaluation (CIE) and the Semester End Examination (SEE) are both time-limited, and AICTE's 2018 Examination Reform Policy says they normally assess the lower Bloom's levels: remembering, understanding, applying and, to some extent, analysing. Analysis, evaluation and creation can be assessed through projects and other extended course work. This applies to technical education; check your own university's scheme.",
+        "sections": [
+            {
+                "heading": "What are CIE and SEE, and why does the difference matter?",
+                "content": "<p><strong>CIE</strong> is Continuous Internal Evaluation: the assessment done during the semester, such as internal tests and assignments. <strong>SEE</strong> is the Semester End Examination, held at the end. The difference matters because each is a time-limited written format, and a course plan that relies on them alone will leave some outcomes untested.</p>\n<p>This page covers AICTE&#39;s guidance for technical education, written in 2018. It is not a statement about every university; check your own university&#39;s scheme.</p>"
+            },
+            {
+                "heading": "What does AICTE's policy say each should assess?",
+                "content": "<p>According to AICTE, <em>Examination Reform Policy</em>, Nov 2018 (pp.23-24), the levels below are the ones CIE and SEE normally assess, and analysis, evaluation and creation can be assessed through extended work. For what each level means, see <a href=\"/blog/what-are-blooms-taxonomy-levels\">what Bloom&#39;s taxonomy levels are</a>.</p>\n<table>\n<thead>\n<tr>\n<th>Component</th>\n<th>Bloom&#39;s levels, per AICTE</th>\n<th>Source</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>CIE (internal tests, assignments)</td>\n<td>Remember, Understand, Apply, and to some extent Analyse</td>\n<td>AICTE 2018, assessment planning</td>\n</tr>\n<tr>\n<td>SEE (end-semester exam)</td>\n<td>Same as CIE</td>\n<td>AICTE 2018, assessment planning</td>\n</tr>\n<tr>\n<td>Projects and extended course work</td>\n<td>Analyse, Evaluate, Create</td>\n<td>AICTE 2018, assessment planning</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "Why is a written exam alone not enough?",
+                "content": "<p>According to AICTE&#39;s 2018 policy, written examinations assess only a limited range of outcomes, so a wide range of assessment methods is needed. Projects and other extended work can cover what a timed paper cannot.</p>"
+            },
+            {
+                "heading": "What should a course assessment plan contain?",
+                "content": "<p>AICTE&#39;s policy advises an assessment plan for each course covering three things: alignment with the course&#39;s outcomes, the level of learning expected, and the method of assessment.</p>"
+            },
+            {
+                "heading": "How do I audit my present assessment?",
+                "content": "<p>AICTE suggests studying the present pattern. Use these four questions on your own course.</p>\n<table>\n<thead>\n<tr>\n<th>Question to ask</th>\n<th>Where to look</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Are questions aligned to the course outcomes (COs)?</td>\n<td>CO tag on each question</td>\n<td>Tag or rewrite untagged questions</td>\n</tr>\n<tr>\n<td>Is every outcome tested, or are some tested too often?</td>\n<td>Question-to-CO table</td>\n<td>Move marks from over-tested to untested COs</td>\n</tr>\n<tr>\n<td>What share of marks sits at each Bloom&#39;s level?</td>\n<td>Marks-per-level table</td>\n<td>Rebalance against your plan</td>\n</tr>\n<tr>\n<td>Does the method fit the outcome?</td>\n<td>Component list</td>\n<td>Move higher-level outcomes to projects</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "What does a plan look like? A worked example",
+                "content": "<p><em>Illustrative, not real data.</em> A fictional course with five COs:</p>\n<table>\n<thead>\n<tr>\n<th>Component</th>\n<th>COs tested</th>\n<th>Bloom&#39;s levels</th>\n<th>Method</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Internal test 1</td>\n<td>CO1, CO2</td>\n<td>Remember, Understand</td>\n<td>Written</td>\n</tr>\n<tr>\n<td>Assignment</td>\n<td>CO2, CO3</td>\n<td>Apply</td>\n<td>Written</td>\n</tr>\n<tr>\n<td>Mini project</td>\n<td>CO4</td>\n<td>Analyse, Create</td>\n<td>Project, with a rubric</td>\n</tr>\n<tr>\n<td>End-semester exam</td>\n<td>CO1, CO2, CO3</td>\n<td>Remember to Apply</td>\n<td>Written</td>\n</tr>\n</tbody></table>\n<p>Reading it: CO2 is tested in three places, so it is over-tested. CO5 appears nowhere, so it is untested. The fix is to move some CO2 marks to a CO5 question.</p>"
+            },
+            {
+                "heading": "How much weight should lower-level questions get?",
+                "content": "<p>AICTE gives an <em>example</em> of no more than 40% weightage for knowledge-oriented questions at institution or university level, and says the share varies from course to course. It is an example in the policy, not a fixed rule.</p>"
+            },
+            {
+                "heading": "Where do rubrics fit for project work?",
+                "content": "<p>According to AICTE&#39;s policy, a scoring rubric has criteria, descriptors and a scale. See <a href=\"/blog/what-are-rubric-criteria\">what rubric criteria are</a>.</p>"
+            },
+            {
+                "heading": "How does this connect to attainment?",
+                "content": "<p>Results from CIE and SEE are the evidence behind course outcome attainment. For the method, see <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a> and <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment</a>; for the basics, see <a href=\"/blog/what-is-outcome-based-education\">what outcome-based education is</a>.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>Plan the paper with the <a href=\"/blog/question-paper-blueprint-template\">question paper blueprint template</a> or the free <a href=\"/tools/question-paper-blueprint-builder\">blueprint builder</a>, and review it with the <a href=\"/blog/question-paper-moderation-checklist\">moderation checklist</a>. In BigChalkBox, paper generation lets faculty set a blueprint with Bloom&#39;s levels and a share per unit, each totalling 100%, and the printed paper shows the course outcome where mapped. BigChalkBox provides CO-PO reports. To see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<p>AICTE, Examination Reform Policy, Nov 2018: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a> (assessment plans and written exams, p.21; assessment planning, pp.23-24; rubrics, pp.25-26). Technical education; dated 2018. Check current documents.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is the difference between CIE and SEE?",
+                "answer": "CIE is Continuous Internal Evaluation, done during the semester. SEE is the Semester End Examination. AICTE's 2018 Examination Reform Policy notes that students have limited time in both, and that both normally assess the lower Bloom's levels."
+            },
+            {
+                "question": "Which Bloom's levels can CIE and SEE assess?",
+                "answer": "AICTE's 2018 Examination Reform Policy says the first three levels (remembering, understanding, applying) and to some extent analysing are normally assessed in CIE and SEE. Analysis, evaluation and creation can be assessed through extended course work such as projects."
+            },
+            {
+                "question": "Is there a maximum share for recall questions?",
+                "answer": "AICTE gives an example of no more than 40% weightage for knowledge-oriented questions at institution or university level and notes that the share can vary from course to course. It is an example in the policy, not a fixed rule."
+            },
+            {
+                "question": "Does this apply to all universities?",
+                "answer": "The policy is AICTE's, written in 2018 for technical education. Other institutions should check their own university's scheme."
+            }
+        ]
+    },
+    {
+        "slug": "co-attainment-for-lab-and-project-courses",
+        "isHtml": true,
+        "title": "CO Attainment for Lab and Project Courses: Using Rubric Scores",
+        "metaTitle": "CO Attainment for Lab and Project Courses (Rubrics)",
+        "description": "CO attainment for lab and project courses from rubric scores: tag criteria to outcomes, set a target score, count and convert. With a worked example.",
+        "category": "Guide",
+        "tags": [
+            "CO attainment lab course",
+            "project course attainment",
+            "rubric attainment"
+        ],
+        "publishedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "readTime": "5 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "To calculate CO attainment for a lab or project course, score each student on a rubric whose criteria are tied to the outcome, count the share who reach your target score, then convert that share to a level using your bands. AICTE's 2018 policy names lab and project rubrics among the methods that match assessment to outcomes.",
+        "sections": [
+            {
+                "heading": "Why does a lab or project course need a different input from exam marks?",
+                "content": "<p>In a lab or project course the evidence is work, not a written paper: experiments, practicals, viva and project reports. Scoring that work well needs a rubric. According to AICTE, <em>Examination Reform Policy</em>, Nov 2018, rubrics are a tool for assessing student work for attainment of course outcomes and hence programme outcomes. The policy is for technical education and dates from 2018.</p>\n<p>This page shows only what changes when the input is rubric scores. For the formula, bands and level conversion, see the <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation guide</a>.</p>"
+            },
+            {
+                "heading": "How do I link rubric criteria to course outcomes?",
+                "content": "<p>Tag each criterion to one course outcome (CO). Marks are then added per CO, not per course. <em>Illustrative, not from any institution:</em></p>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>Scale</th>\n<th>CO</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Circuit design</td>\n<td>0-4</td>\n<td>CO1</td>\n</tr>\n<tr>\n<td>Implementation</td>\n<td>0-4</td>\n<td>CO1</td>\n</tr>\n<tr>\n<td>Data analysis</td>\n<td>0-4</td>\n<td>CO2</td>\n</tr>\n<tr>\n<td>Report</td>\n<td>0-4</td>\n<td>CO2</td>\n</tr>\n</tbody></table>\n<p>Each CO then has a score out of 8. To write criteria, see <a href=\"/blog/what-are-rubric-criteria\">what rubric criteria are</a> and the <a href=\"/blog/rubric-template-for-exam-answers\">rubric template</a>. An excerpt of one criterion, with four levels, looks like this:</p>\n<table>\n<thead>\n<tr>\n<th>Circuit design</th>\n<th>What earns it</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>4</td>\n<td>Design meets every requirement and is justified</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Meets the requirements, justification thin</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Meets some requirements</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Attempted, does not meet requirements</td>\n</tr>\n<tr>\n<td>0</td>\n<td>Not attempted</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "How do I set a target score on a rubric?",
+                "content": "<p>Choose a score a student must reach to count as attaining the CO, write it down with the date, and keep it fixed across cohorts. No regulator number is claimed here. The example below uses 5 out of 8, which is the example&#39;s own choice.</p>"
+            },
+            {
+                "heading": "How do I calculate the attainment for each CO?",
+                "content": "<ol>\n<li>Add each student&#39;s rubric scores for the criteria tagged to the CO.</li>\n<li>Count the students at or above the target score.</li>\n<li>Divide by the students assessed on that CO. That share is the direct attainment for the CO; convert it to a level with your own bands, as in the guide.</li>\n</ol>"
+            },
+            {
+                "heading": "Worked example: a 10-student lab course",
+                "content": "<p><em>Illustrative, not from any institution.</em> Two outcomes, each scored out of 8, target score 5.</p>\n<table>\n<thead>\n<tr>\n<th>Student</th>\n<th>CO1 score</th>\n<th>CO2 score</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>S1</td>\n<td>7</td>\n<td>5</td>\n</tr>\n<tr>\n<td>S2</td>\n<td>6</td>\n<td>4</td>\n</tr>\n<tr>\n<td>S3</td>\n<td>5</td>\n<td>6</td>\n</tr>\n<tr>\n<td>S4</td>\n<td>8</td>\n<td>7</td>\n</tr>\n<tr>\n<td>S5</td>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>S6</td>\n<td>6</td>\n<td>5</td>\n</tr>\n<tr>\n<td>S7</td>\n<td>3</td>\n<td>4</td>\n</tr>\n<tr>\n<td>S8</td>\n<td>5</td>\n<td>6</td>\n</tr>\n<tr>\n<td>S9</td>\n<td>7</td>\n<td>5</td>\n</tr>\n<tr>\n<td>S10</td>\n<td>6</td>\n<td>4</td>\n</tr>\n</tbody></table>\n<ul>\n<li><strong>CO1:</strong> 8 of 10 students score 5 or more, so attainment is 80%.</li>\n<li><strong>CO2:</strong> 6 of 10 students score 5 or more, so attainment is 60%.</li>\n</ul>\n<p>With the example bands used in the guide (70% or more is level 3; 60% to 69% is level 2), CO1 is level 3 and CO2 is level 2. These bands are examples; set and document your own.</p>"
+            },
+            {
+                "heading": "What about viva, team projects and absent students?",
+                "content": "<p>This guide does not claim a required rule. Decide how each case is handled, apply it the same way every semester and record it in the course file. For a team project, decide whether each student is scored individually on the criteria or the team&#39;s score is shared, and write that down. For absent students, decide whether they are excluded or counted as not reaching the target.</p>"
+            },
+            {
+                "heading": "How do I combine lab and theory components for the same CO?",
+                "content": "<p>If one CO is assessed in both a lab and a written paper, treat them as separate evidence and blend them with weights you fix in advance. See <a href=\"/blog/direct-and-indirect-attainment\">direct and indirect attainment</a>.</p>"
+            },
+            {
+                "heading": "Which mistakes weaken lab attainment?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Effect</th>\n<th>Fix</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>One criterion tagged to several COs</td>\n<td>The score cannot be split back out</td>\n<td>Tag each criterion to one CO, or split it</td>\n</tr>\n<tr>\n<td>Scoring out of total marks, not per outcome</td>\n<td>Attainment per CO is lost</td>\n<td>Record scores per criterion</td>\n</tr>\n<tr>\n<td>No rubric on file</td>\n<td>The result cannot be explained</td>\n<td>Keep the rubric with the course file</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p>Try your own numbers in the free <a href=\"/tools/co-po-attainment-calculator\">CO-PO attainment calculator</a> or the <a href=\"/blog/co-attainment-calculation-excel\">Excel workbook</a>, build a rubric with the <a href=\"/tools/rubric-template-generator\">rubric template generator</a>, and see <a href=\"/blog/co-po-mapping-examples\">CO-PO mapping examples</a> and <a href=\"/blog/what-is-co-po-attainment\">what CO-PO attainment is</a>. BigChalkBox provides CO-PO reports; to see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            },
+            {
+                "heading": "Sources",
+                "content": "<p>AICTE, Examination Reform Policy, Nov 2018: <a href=\"https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf\">https://www.aicte.gov.in/sites/default/files/ExaminationReforms.pdf</a> (p.21, item 2, wide range of assessment methods including course/lab project rubrics; pp.25-26, scoring rubrics). Technical education; dated 2018. Check current documents.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "How do you calculate CO attainment for a lab course?",
+                "answer": "Score each student on a rubric whose criteria are tied to the course outcome, set a target score, count the share of students who reach it, and convert that share to a level using your own bands."
+            },
+            {
+                "question": "Can rubric scores be used for CO attainment?",
+                "answer": "Yes. AICTE's 2018 Examination Reform Policy describes rubrics as a tool for assessing student work for attainment of course outcomes and hence programme outcomes."
+            },
+            {
+                "question": "Can one rubric criterion cover two course outcomes?",
+                "answer": "It is cleaner to tag each criterion to one outcome. If a criterion serves two, split it or record how its score is shared, so the attainment can be explained later."
+            },
+            {
+                "question": "How do I treat absent students in lab attainment?",
+                "answer": "This guide does not claim a required rule. Decide whether absent students are excluded or counted as not reaching the target, apply it the same way every semester and record it in the course file."
+            }
+        ]
+    },
+    {
+        "slug": "question-paper-moderation-policy-template",
+        "isHtml": true,
+        "title": "Question Paper Moderation Policy Template: 8 Clauses to Adapt",
+        "metaTitle": "Question Paper Moderation Policy Template: 8 Clauses",
+        "description": "A fill-in template for a question paper moderation policy: scope, roles, timeline, checks, conflicts, records, confidentiality, review. Durations blank.",
+        "category": "Guide",
+        "tags": [
+            "moderation policy",
+            "question paper moderation policy",
+            "exam policy template"
+        ],
+        "publishedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "readTime": "4 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "A question paper moderation policy is a short institutional document that says who moderates each paper, what they check, how long they have, how changes are recorded and who gives final approval. The template below covers eight clauses an examination branch can adapt. It is a drafting aid. This page does not state a format that any regulator requires.",
+        "sections": [
+            {
+                "heading": "What is a moderation policy, and how is it different from a checklist?",
+                "content": "<p>The policy sets the rules for the whole institution. A checklist is what a moderator works through on one paper. For the per-paper checks, use the <a href=\"/blog/question-paper-moderation-checklist\">moderation checklist</a>; for the meaning of moderation, see <a href=\"/blog/what-is-question-paper-moderation\">what question paper moderation is</a>.</p>"
+            },
+            {
+                "heading": "What clauses should it contain?",
+                "content": "<p>Eight: scope, roles, timeline, what is checked, conflicts and disagreement, records, confidentiality, and review cycle.</p>"
+            },
+            {
+                "heading": "Template: copy and fill in",
+                "content": "<p>Every duration is a blank. Set your own.</p>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>Clause</th>\n<th>What to write</th>\n<th>Blank to fill</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Scope</td>\n<td>Which papers and exams the policy covers</td>\n<td>This policy covers [exams and papers]</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Roles</td>\n<td>Who sets, who moderates, who approves</td>\n<td>The moderator is appointed by [role]; final approval is given by [role]</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Timeline</td>\n<td>When each step must be finished</td>\n<td>Moderation is completed [N] working days before [event]</td>\n</tr>\n<tr>\n<td>4</td>\n<td>What is checked</td>\n<td>The checks, by reference</td>\n<td>The moderator applies [checklist name or version]</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Conflicts and disagreement</td>\n<td>Who may not moderate; what happens if setter and moderator disagree</td>\n<td>A moderator may not review [case]. Disagreements go to [role], then [role]</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Records</td>\n<td>What is kept, where, and for how long</td>\n<td>The signed checklist and the list of changes are kept in [place] for [period]</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Confidentiality</td>\n<td>How the paper is protected while under review</td>\n<td>Papers are shared only through [channel] with [roles]</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Review cycle</td>\n<td>When the policy itself is reviewed</td>\n<td>This policy is reviewed every [period] by [role]</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "What does a filled-in policy look like? An example",
+                "content": "<p><em>Illustrative, not real data; every figure is a blank for you to set.</em> For a fictional &quot;Example University&quot;:</p>\n<ul>\n<li><strong>Scope:</strong> all end-semester theory papers.</li>\n<li><strong>Roles:</strong> the HOD appoints a moderator who did not set the paper; the Controller of Examinations gives final approval.</li>\n<li><strong>Timeline:</strong> moderation is completed [N] working days before the exam.</li>\n<li><strong>Records:</strong> the signed checklist and the change list are filed with the paper.</li>\n</ul>"
+            },
+            {
+                "heading": "What if the moderator and the setter disagree?",
+                "content": "<p>One option is to escalate to the HOD, then to the Controller of Examinations, and to record the decision. Your own rules decide; write the route into clause 5.</p>"
+            },
+            {
+                "heading": "How is the paper kept confidential during moderation?",
+                "content": "<p>Name the channel and the people allowed to see the paper, and keep a record of who received it. In BigChalkBox, Exam Vault holds papers encrypted, with an approval trail and time-locked release.</p>"
+            },
+            {
+                "heading": "How often should the policy be reviewed?",
+                "content": "<p>Set a review period in clause 8, and review sooner if the exam scheme or the approval route changes.</p>"
+            },
+            {
+                "heading": "What mistakes weaken a moderation policy?",
+                "content": "<ul>\n<li>Leaving timelines vague, so moderation happens the night before.</li>\n<li>Letting the setter moderate their own paper.</li>\n<li>Not saying where records are kept.</li>\n<li>Never reviewing the policy.</li>\n</ul>"
+            },
+            {
+                "heading": "How do BigChalkBox tools fit?",
+                "content": "<p>BigChalkBox has roles (COE, HOD, Faculty) with listed permissions, and an audit log that covers paper, question and rubric edits. To see them, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            },
+            {
+                "heading": "Where next?",
+                "content": "<p><a href=\"/blog/how-to-evaluate-or-question-exams\">OR-choice rules</a>, the <a href=\"/blog/question-paper-blueprint-template\">blueprint template</a>, <a href=\"/blog/what-is-a-question-paper-blueprint\">what a blueprint is</a>, the free <a href=\"/tools/question-paper-blueprint-builder\">blueprint builder</a> and <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">building fair test papers</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "What is a question paper moderation policy?",
+                "answer": "It is an institution's written rule for how question papers are reviewed before use: who moderates, what is checked, the time allowed, how changes are recorded and who approves the final paper."
+            },
+            {
+                "question": "Is a moderation policy required by a regulator?",
+                "answer": "This guide does not claim that any regulator requires a specific moderation policy or format. Check your university's own ordinances and your accrediting body's guidance."
+            },
+            {
+                "question": "How is a moderation policy different from a moderation checklist?",
+                "answer": "The policy sets the rules for the whole institution. The checklist is the list a moderator works through on one paper."
+            },
+            {
+                "question": "Who should approve the final question paper?",
+                "answer": "That is an institutional decision. One arrangement is moderator, then head of department, then the Controller of Examinations, but your own rules decide."
+            }
+        ]
+    },
+    {
+        "slug": "exam-result-delay-causes-and-fixes",
+        "isHtml": true,
+        "title": "Exam Result Delay: Where the Time Goes and How to Fix It",
+        "metaTitle": "Exam Result Delay: Where the Time Goes and How to Fix It",
+        "description": "Exam results are late when one stage holds up the chain. Use this worksheet to record days per stage, find your bottleneck and match it to a fix.",
+        "category": "Guide",
+        "tags": [
+            "exam result delay",
+            "result declaration",
+            "examination branch",
+            "bottleneck"
+        ],
+        "publishedAt": "2026-12-23",
+        "updatedAt": "2026-12-23",
+        "readTime": "4 min read",
+        "author": {
+            "name": "BigChalkBox Team",
+            "type": "Organization"
+        },
+        "heroAnswer": "Exam results are late when one stage in the chain holds up the rest: paper setting, conduct, script collection, evaluation, tabulation, approval and publishing. Record the days each stage took for one past exam, find the longest, and fix that first. The worksheet below lets an examination branch do this with its own dates.",
+        "sections": [
+            {
+                "heading": "Where can the time go between exam and result?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>What happens</th>\n<th>Who owns it</th>\n<th>Days: planned / actual</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Paper setting</td>\n<td>Papers set, moderated, approved</td>\n<td>Setters, HOD, COE</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Conduct</td>\n<td>Exam held</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Script collection</td>\n<td>Scripts gathered and packed</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Evaluation</td>\n<td>Scripts marked</td>\n<td>Evaluators</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Tabulation</td>\n<td>Marks entered and checked</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Approval</td>\n<td>Results reviewed and approved</td>\n<td>COE</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Publishing</td>\n<td>Results released</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n</tbody></table>\n<p>Adjust the stage names to how your institution runs the chain.</p>"
+            },
+            {
+                "heading": "How do I find our bottleneck?",
+                "content": "<ol>\n<li>Pick one past exam.</li>\n<li>For each stage, write the planned days and the actual days from your records.</li>\n<li>Subtract planned from actual. The stage with the biggest gap is the first to fix.</li>\n<li>Repeat for one more exam to see whether it is the same stage.</li>\n</ol>"
+            },
+            {
+                "heading": "What does a filled worksheet look like? An example",
+                "content": "<p><em>Illustrative days, not real data; no real institution.</em></p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Planned</th>\n<th>Actual</th>\n<th>Gap</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Paper setting</td>\n<td>10</td>\n<td>10</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Conduct</td>\n<td>15</td>\n<td>15</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Script collection</td>\n<td>3</td>\n<td>4</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Evaluation</td>\n<td>12</td>\n<td>20</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Tabulation</td>\n<td>4</td>\n<td>6</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Approval</td>\n<td>3</td>\n<td>3</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Publishing</td>\n<td>1</td>\n<td>1</td>\n<td>0</td>\n</tr>\n</tbody></table>\n<p>Reading it: evaluation has the largest gap (8 days), then tabulation (2). Fix evaluation first. Had the gap been in tabulation, the fix would be different.</p>"
+            },
+            {
+                "heading": "What fixes match which bottleneck?",
+                "content": "<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Cause to ask about</th>\n<th>Fix</th>\n<th>Read more</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Paper setting</td>\n<td>Papers returned late from moderation?</td>\n<td>Fix the moderation timeline in writing</td>\n<td><a href=\"/blog/question-paper-moderation-checklist\">Moderation checklist</a></td>\n</tr>\n<tr>\n<td>Script collection</td>\n<td>Scripts packed or logged late?</td>\n<td>Agree a hand-over point and log</td>\n<td>n/a</td>\n</tr>\n<tr>\n<td>Evaluation</td>\n<td>Too few evaluators, unclear scheme, OR-choice disputes?</td>\n<td>Fix the scheme and OR counting rules before marking</td>\n<td><a href=\"/blog/how-to-evaluate-or-question-exams\">OR-choice rules</a></td>\n</tr>\n<tr>\n<td>Tabulation</td>\n<td>Manual entry and re-checks?</td>\n<td>Record marks per question once, check totals once</td>\n<td>n/a</td>\n</tr>\n<tr>\n<td>Approval</td>\n<td>Waiting for sign-off?</td>\n<td>Name the approver and a deadline</td>\n<td>n/a</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "Where does the evaluation stage fit?",
+                "content": "<p>If evaluation is your bottleneck, see <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">how to manage answer sheet evaluation</a>, <a href=\"/blog/automated-exam-evaluation-software-india\">what automated evaluation does</a> and <a href=\"/blog/onscreen-marking-vs-manual-evaluation\">onscreen marking vs manual evaluation</a>. A change to how evaluation is done moves the result date only if evaluation is your bottleneck. Measure first.</p>"
+            },
+            {
+                "heading": "What should we measure every semester?",
+                "content": "<ul>\n<li>The days each stage took.</li>\n<li>The share of scripts finished by each planned date.</li>\n<li>The number of marks changed after review.</li>\n</ul>\n<p>This page sets no target for any of them.</p>"
+            },
+            {
+                "heading": "What mistakes hide the real delay?",
+                "content": "<ul>\n<li>Averaging all exams together, which hides one bad stage.</li>\n<li>Ignoring the revaluation backlog when counting days.</li>\n<li>Measuring only the end date, not each stage.</li>\n</ul>"
+            },
+            {
+                "heading": "Where does BigChalkBox fit?",
+                "content": "<p>BigChalkBox&#39;s evaluation reads scanned booklets (one PDF per student, uploaded in a batch), matches answers to questions and marks them against the rubric, criterion by criterion. Faculty can change any mark, and the first AI mark stays on record. Reports include an evaluation status report and a marks sheet. See <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>, the <a href=\"/blog/best-exam-grading-software-india-2026\">buyer&#39;s checklist</a> or <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+            }
+        ],
+        "faqItems": [
+            {
+                "question": "Why are university exam results delayed?",
+                "answer": "Delay comes from one or more stages in the chain: paper setting, script collection, evaluation, tabulation, approval or publishing. The way to find yours is to record the days each stage took for a past exam."
+            },
+            {
+                "question": "How do we find the bottleneck in our results process?",
+                "answer": "List each stage, note the planned and actual dates for one past exam, and compare. The stage with the largest gap is the first to fix."
+            },
+            {
+                "question": "Does digital evaluation speed up results?",
+                "answer": "Only if evaluation is your bottleneck: a change to one stage does not move the result date when another stage is the delay. Measure first. BigChalkBox's evaluation reads scanned booklets, matches answers to questions and marks them against the rubric, and faculty can change any mark."
+            },
+            {
+                "question": "What should we measure each semester?",
+                "answer": "The days taken by each stage, the share of scripts finished by each planned date, and the number of marks changed after review."
+            }
+        ]
     }
 ];
 
@@ -2256,11 +2586,11 @@ const CLUSTERS = [
         'what-is-a-rubric-in-ai', 'what-are-rubric-criteria', 'rubric-template-for-exam-answers', 'answer-sheet-evaluation-vs-manual-grading', 'onscreen-marking-vs-manual-evaluation',
         'exam-checking-software-for-universities', 'how-to-manage-answer-sheet-evaluation', 'best-exam-grading-software-india-2026',
         'gradescope-alternative-india', 'lms-vs-ai-grading-software', 'how-to-evaluate-or-question-exams',
-        'how-to-create-accurate-answer-key-university-exams'],
+        'how-to-create-accurate-answer-key-university-exams', 'exam-result-delay-causes-and-fixes'],
     ['how-to-generate-university-question-papers-automatically', 'question-paper-blueprint-template', 'what-is-a-question-paper-blueprint',
         'how-to-map-exam-questions-to-blooms-taxonomy', 'what-are-blooms-taxonomy-levels', 'question-paper-moderation-checklist', 'what-is-question-paper-moderation',
-        'how-to-build-better-test-papers-for-fair-student-assessment'],
-    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-outcome-based-education'],
+        'how-to-build-better-test-papers-for-fair-student-assessment', 'question-paper-moderation-policy-template'],
+    ['co-po-attainment-calculation', 'what-is-co-po-attainment', 'co-po-mapping-examples', 'co-attainment-calculation-excel', 'direct-and-indirect-attainment', 'what-is-outcome-based-education', 'co-attainment-for-lab-and-project-courses', 'cie-vs-see-what-each-should-assess'],
 ]
 
 export function getRelatedArticles(article, n = 3) {
