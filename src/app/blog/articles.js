@@ -1023,8 +1023,8 @@ export const articles = [
         "slug": "how-to-create-accurate-answer-key-university-exams",
         "isHtml": true,
         "title": "How to Create an Accurate Answer Key for University Exams",
-        "metaTitle": "Answer Key for University Exams: Anatomy, Example, Checklist",
-        "metaDescription": "Build an answer key two evaluators can apply the same way: expected response, mark split, alternatives, misconceptions, a 10-mark example and a checklist.",
+        "metaTitle": "How to Write an Answer Key for University Exams (Example)",
+        "metaDescription": "An answer key states the expected response, the mark split, acceptable alternatives and misconceptions. See how to write one, with a 10-mark example.",
         "description": "Build an answer key that two evaluators can apply the same way: expected response, mark distribution, alternatives and common misconceptions, with a worked example.",
         "category": "Guide",
         "tags": [
@@ -1755,8 +1755,8 @@ export const articles = [
         "slug": "what-is-a-rubric-in-ai",
         "isHtml": true,
         "title": "What is a Rubric in AI? Meaning & How It Works",
-        "metaTitle": "What Is a Rubric in AI? Meaning and a Worked Example",
-        "metaDescription": "A rubric in AI is a set of criteria used to score an answer criterion by criterion. See the definition, a worked example and how it works step by step.",
+        "metaTitle": "What Is a Rubric in AI? Meaning, Example, How It Works",
+        "metaDescription": "Rubric meaning in AI: a set of criteria used to score an answer criterion by criterion, with marks for each. See a worked example and how it works.",
         "description": "A rubric in AI is a structured set of evaluation criteria that an artificial intelligence model uses to score and grade subjective content. Learn the meaning, definition, and how rubric-based AI grading works.",
         "category": "Glossary & Definitions",
         "tags": [
@@ -1776,7 +1776,7 @@ export const articles = [
         "sections": [
             {
                 "heading": "What is a rubric in AI?",
-                "content": "<p>A rubric in AI is a set of criteria that an AI model uses to score an answer criterion by criterion, with marks for each criterion, instead of one overall score. In exam marking, the rubric says what a good answer must show and how many marks each point carries.</p>"
+                "content": "<p>A rubric in AI is a set of criteria that an AI model uses to score an answer, with marks for each criterion, instead of one overall score. Rubrics in AI work like a marking scheme: each criterion says what a good answer must show and how many marks it carries.</p>"
             },
             {
                 "heading": "Where does this fit in evaluation?",
