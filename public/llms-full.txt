@@ -653,7 +653,7 @@ Keep a bank of past questions and check each new question against it. BigChalkBo
 URL: https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy
 Updated: 2026-12-07
 
-To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create), and tag the question. Then add up the marks per level to see whether the paper leans too far on recall. Tag at drafting time, not after the exam.
+To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create) and tag the question. Then add up the marks per level to check the paper's balance. Tag at drafting time, not after the exam.
 
 #### Can one question have two Bloom's levels?
 Tag it with the highest level the answer needs. If a question has parts at different levels, tag each part or split the marks, and record the split.
