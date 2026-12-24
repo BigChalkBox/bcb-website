@@ -357,7 +357,7 @@ export const articles = [
             },
             {
                 "heading": "Next step",
-                "content": "<p>Digital evaluation removes the paper logistics and keeps academic judgment with faculty. To see it on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
+                "content": "<p>Digital evaluation removes the paper logistics and keeps academic judgment with faculty. To see it on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>\n<p>Related reading: <a href=\"/blog/lms-vs-ai-grading-software\">LMS vs AI Grading Software: 4 Missing Features</a></p>"
             }
         ],
         "faqItems": [
@@ -428,7 +428,7 @@ export const articles = [
             },
             {
                 "heading": "After marking: reports",
-                "content": "<p>BigChalkBox provides eight reports, including the student report with the marked sheet, question-wise analysis, class performance, CO and CO-PO mapping, the detailed paper-wise report, the marks sheet and evaluation status. The CO and CO-PO reports are built from the outcomes and matrix your institution supplies. See also <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric is</a> and <a href=\"/blog/automated-exam-evaluation-software-india\">automated exam evaluation software in India</a>.</p>"
+                "content": "<p>BigChalkBox provides eight reports, including the student report with the marked sheet, question-wise analysis, class performance, CO and CO-PO mapping, the detailed paper-wise report, the marks sheet and evaluation status. The CO and CO-PO reports are built from the outcomes and matrix your institution supplies. See also <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric is</a> and <a href=\"/blog/automated-exam-evaluation-software-india\">automated exam evaluation software in India</a>.</p>\n<p>Related reading: <a href=\"/blog/ai-grading-handwritten-exams\">How to Grade Handwritten Exams Faster Without Losing Fairness</a></p>"
             }
         ],
         "faqItems": [
@@ -507,7 +507,7 @@ export const articles = [
             },
             {
                 "heading": "Where next?",
-                "content": "<ul>\n<li>Choosing a system: the <a href=\"/blog/best-exam-grading-software-india-2026\">buyer&#39;s checklist</a>.</li>\n<li>How AI marking works inside: <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</li>\n<li>Manual vs AI marking: <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">answer sheet evaluation vs manual grading</a>.</li>\n<li>Running an evaluation cycle: <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">how to manage answer sheet evaluation</a>.</li>\n<li>OR choices: <a href=\"/blog/how-to-evaluate-or-question-exams\">how to evaluate OR-choice questions</a> and <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric is</a>.</li>\n</ul>\n<p>BigChalkBox also provides CO-PO reports, built from the outcomes and matrix your institution supplies; see <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a>. To see the evaluation on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>"
+                "content": "<ul>\n<li>Choosing a system: the <a href=\"/blog/best-exam-grading-software-india-2026\">buyer&#39;s checklist</a>.</li>\n<li>How AI marking works inside: <a href=\"/blog/how-does-ai-exam-grading-work\">how AI exam grading works</a>.</li>\n<li>Manual vs AI marking: <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">answer sheet evaluation vs manual grading</a>.</li>\n<li>Running an evaluation cycle: <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">how to manage answer sheet evaluation</a>.</li>\n<li>OR choices: <a href=\"/blog/how-to-evaluate-or-question-exams\">how to evaluate OR-choice questions</a> and <a href=\"/blog/what-is-a-rubric-in-ai\">what a rubric is</a>.</li>\n</ul>\n<p>BigChalkBox also provides CO-PO reports, built from the outcomes and matrix your institution supplies; see <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a>. To see the evaluation on your own papers, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a> or explore <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a>.</p>\n<p>Related reading: <a href=\"/blog/ai-grading-handwritten-exams\">How to Grade Handwritten Exams Faster Without Losing Fairness</a></p>"
             }
         ],
         "faqItems": [
@@ -598,7 +598,7 @@ export const articles = [
             },
             {
                 "heading": "Related reading",
-                "content": "<p><a href=\"/blog/automated-exam-evaluation-software-india\">How automated exam evaluation works</a> · <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">How to manage answer sheet evaluation</a> · <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">Answer sheet evaluation vs manual grading</a> · <a href=\"/blog/gradescope-alternative-india\">Gradescope alternative in India</a> · <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">How to create an accurate answer key</a> · <a href=\"/blog/what-is-a-rubric-in-ai\">What is a rubric in AI</a> · <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a></p>"
+                "content": "<p><a href=\"/blog/automated-exam-evaluation-software-india\">How automated exam evaluation works</a> · <a href=\"/blog/how-to-manage-answer-sheet-evaluation\">How to manage answer sheet evaluation</a> · <a href=\"/blog/answer-sheet-evaluation-vs-manual-grading\">Answer sheet evaluation vs manual grading</a> · <a href=\"/blog/gradescope-alternative-india\">Gradescope alternative in India</a> · <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">How to create an accurate answer key</a> · <a href=\"/blog/what-is-a-rubric-in-ai\">What is a rubric in AI</a> · <a href=\"/blog/co-po-attainment-calculation\">CO-PO attainment calculation</a></p>\n<p>Related reading: <a href=\"/blog/lms-vs-ai-grading-software\">LMS vs AI Grading Software: 4 Missing Features</a></p>"
             }
         ],
         "faqItems": [
@@ -989,7 +989,7 @@ export const articles = [
             },
             {
                 "heading": "How does BigChalkBox fit in?",
-                "content": "<p>BigChalkBox&#39;s question bank shows a Bloom&#39;s level and difficulty for each question, and its paper blueprint sets a Bloom&#39;s split and a share per unit, each totalling 100%. Faculty review and approve each question. BigChalkBox also provides CO-PO reports, built from the outcomes and the matrix your institution supplies. See <a href=\"/blog/how-to-generate-university-question-papers-automatically\">How to generate university question papers automatically</a> and the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>"
+                "content": "<p>BigChalkBox&#39;s question bank shows a Bloom&#39;s level and difficulty for each question, and its paper blueprint sets a Bloom&#39;s split and a share per unit, each totalling 100%. Faculty review and approve each question. BigChalkBox also provides CO-PO reports, built from the outcomes and the matrix your institution supplies. See <a href=\"/blog/how-to-generate-university-question-papers-automatically\">How to generate university question papers automatically</a> and the <a href=\"/products/qp-moderation\">QP Moderation page</a>.</p>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to Build Better Test Papers for Fair Student Assessment</a></p>"
             },
             {
                 "heading": "Sources",
@@ -1800,7 +1800,7 @@ export const articles = [
             },
             {
                 "heading": "Why Are AI Rubrics Important?",
-                "content": "<p>Without a rubric, an AI model has to judge an answer as a whole, and it may reward fluent writing that misses the key concept or penalise a correct answer for poor grammar.</p>\n<p><strong>AI rubrics solve this by enforcing constraint.</strong> AI rubrics anchor the marking to the criteria in the rubric, and in BigChalkBox faculty keep the final say on every mark.</p>\n<p>With rubric-based evaluation, each mark can be traced to a criterion and checked by faculty.</p>"
+                "content": "<p>Without a rubric, an AI model has to judge an answer as a whole, and it may reward fluent writing that misses the key concept or penalise a correct answer for poor grammar.</p>\n<p><strong>AI rubrics solve this by enforcing constraint.</strong> AI rubrics anchor the marking to the criteria in the rubric, and in BigChalkBox faculty keep the final say on every mark.</p>\n<p>With rubric-based evaluation, each mark can be traced to a criterion and checked by faculty.</p>\n<p>Related reading: <a href=\"/blog/ai-grading-handwritten-exams\">How to Grade Handwritten Exams Faster Without Losing Fairness</a></p>"
             }
         ],
         "faqItems": [
@@ -2107,7 +2107,7 @@ export const articles = [
             },
             {
                 "heading": "Where next?",
-                "content": "<p>Build one with the <a href=\"/tools/question-paper-blueprint-builder\">free question paper blueprint builder</a>; it checks that each split totals 100%. For a fuller template, see the <a href=\"/blog/question-paper-blueprint-template\">question paper blueprint template</a>. For checking a finished paper, see <a href=\"/blog/what-is-question-paper-moderation\">what question paper moderation is</a> and the <a href=\"/blog/question-paper-moderation-checklist\">moderation checklist</a>. For levels, see <a href=\"/blog/what-are-blooms-taxonomy-levels\">what Bloom&#39;s levels are</a>. BigChalkBox&#39;s paper generation works from a blueprint with a difficulty split, Bloom&#39;s levels and a share per unit; to see it, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>"
+                "content": "<p>Build one with the <a href=\"/tools/question-paper-blueprint-builder\">free question paper blueprint builder</a>; it checks that each split totals 100%. For a fuller template, see the <a href=\"/blog/question-paper-blueprint-template\">question paper blueprint template</a>. For checking a finished paper, see <a href=\"/blog/what-is-question-paper-moderation\">what question paper moderation is</a> and the <a href=\"/blog/question-paper-moderation-checklist\">moderation checklist</a>. For levels, see <a href=\"/blog/what-are-blooms-taxonomy-levels\">what Bloom&#39;s levels are</a>. BigChalkBox&#39;s paper generation works from a blueprint with a difficulty split, Bloom&#39;s levels and a share per unit; to see it, <a href=\"https://bigchalkbox.com/#book-demo\">book a demo</a>.</p>\n<p>Related reading: <a href=\"/blog/how-to-build-better-test-papers-for-fair-student-assessment\">How to Build Better Test Papers for Fair Student Assessment</a></p>"
             }
         ],
         "faqItems": [
