@@ -940,7 +940,8 @@ export const articles = [
         "slug": "how-to-map-exam-questions-to-blooms-taxonomy",
         "isHtml": true,
         "title": "How to Map Exam Questions to Bloom's Taxonomy",
-        "metaTitle": "Map Exam Questions to Bloom's Taxonomy: Steps and Example",
+        "metaTitle": "How to Map Exam Questions to Bloom's Taxonomy (Example)",
+        "metaDescription": "Map an exam question to Bloom's Taxonomy: read what the student must do, match one of six levels, tag it, then check the paper's balance. With an example.",
         "description": "Match each exam question to one of the six Bloom's levels, tag it with a course outcome and check the paper's balance. Steps, a worked example, mistakes.",
         "category": "Tutorial",
         "tags": [
@@ -957,7 +958,7 @@ export const articles = [
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create), and tag the question. Then add up the marks per level to see whether the paper leans too far on recall. Tag at drafting time, not after the exam.",
+        "heroAnswer": "To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create) and tag the question. Then add up the marks per level to check the paper's balance. Tag at drafting time, not after the exam.",
         "sections": [
             {
                 "heading": "What are the six levels, and what do they ask a student to do?",
