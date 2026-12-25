@@ -1490,7 +1490,8 @@ export const articles = [
         "slug": "direct-and-indirect-attainment",
         "isHtml": true,
         "title": "Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend",
-        "metaTitle": "Direct and Indirect Attainment: How to Blend Them",
+        "metaTitle": "Direct vs Indirect Attainment: Convert a Survey and Blend",
+        "metaDescription": "Direct attainment comes from assessments, indirect from what students say. See what counts, how to convert a survey to a 0 to 3 level and how to blend.",
         "description": "Direct vs indirect attainment: what counts as evidence, how to convert a course-exit survey to a 0 to 3 level, and how to blend and record the weights.",
         "category": "Tutorial",
         "tags": [
@@ -1507,7 +1508,7 @@ export const articles = [
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students or others say, for example a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.",
+        "heroAnswer": "Direct attainment of a course outcome is measured from what students did in assessments such as exams, assignments and labs. Indirect attainment is measured from what students or others say, for example in a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.",
         "sections": [
             {
                 "heading": "",
