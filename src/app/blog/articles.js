@@ -545,7 +545,7 @@ export const articles = [
         "slug": "best-exam-grading-software-india-2026",
         "isHtml": true,
         "title": "How to Choose a Digital Evaluation System in India: A Buyer's Checklist",
-        "metaTitle": "Digital Evaluation System in India: Buyer's Checklist | BigChalkBox",
+        "metaTitle": "Digital Evaluation System in India: Buyer's Checklist",
         "description": "How to choose a digital evaluation system for handwritten answer scripts in India: five checks, a criteria table, a pilot plan and a blank scorecard.",
         "category": "Comparison",
         "tags": [
