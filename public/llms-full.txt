@@ -389,7 +389,7 @@ BigChalkBox provides CO-PO reports built from the outcomes and matrix an institu
 URL: https://bigchalkbox.com/blog/direct-and-indirect-attainment
 Updated: 2026-12-15
 
-Direct attainment of a course outcome comes from what students did in assessments such as exams, assignments and labs. Indirect attainment comes from what students or others say, for example a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.
+Direct attainment of a course outcome is measured from what students did in assessments such as exams, assignments and labs. Indirect attainment is measured from what students or others say, for example in a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.
 
 #### What is the difference between direct and indirect attainment?
 Direct attainment comes from student performance in assessments such as exams, assignments and labs. Indirect attainment comes from opinion, such as a course-exit survey or alumni and employer feedback.
