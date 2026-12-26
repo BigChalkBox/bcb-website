@@ -28,6 +28,33 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
+URL: https://bigchalkbox.com/blog/co-attainment-calculation-excel
+Updated: 2026-12-26
+
+To calculate CO attainment in Excel, download the free workbook, set your target, level bands and weights on the Setup sheet, enter each question's maximum marks and CO tag, paste every student's marks, then type each CO's indirect level (0 to 3). Its visible formulas return each CO's level, the direct and indirect blend and PO attainment. It is plain Excel, with no macros.
+
+#### Is the CO attainment Excel file free?
+Yes. The workbook is free to download and use.
+
+#### Does the workbook follow an NBA or NAAC format?
+No regulator format is claimed. Institutions choose their own targets, level bands and direct-to-indirect weights. Set them in the input cells and keep a record of what you adopted.
+
+#### Can I change the target score and the weights?
+Yes. Target percentage, level bands and the direct and indirect weights are input cells on the Setup sheet.
+
+#### How are absent students handled?
+Type AB in column B of the Marks sheet. That student is left out of every count for the course. This is the workbook's own convention, not a rule from a regulator.
+
+#### Does the workbook calculate PO attainment as well?
+Yes. After CO attainment, the CO_PO_Matrix sheet weights each outcome's result by your 1, 2 or 3 entries to give a PO figure for the course. See the method guide for the formula.
+
+#### Do I need macros?
+No. The workbook uses plain formulas and no macros.
+
+#### Does BigChalkBox generate CO-PO reports?
+BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
+
 ### How to Calculate CO-PO Attainment: Step-by-Step Method With a Worked Example
 URL: https://bigchalkbox.com/blog/co-po-attainment-calculation
 Updated: 2026-12-23
@@ -357,33 +384,6 @@ A programme-specific outcome (PSO) is an outcome set for a particular programme.
 
 #### Does BigChalkBox generate CO-PO mapping?
 BigChalkBox provides CO-PO reports. They are built from the course outcomes and the CO-PO matrix your institution supplies, and show the CO-PO correlation matrix and attainment-style figures.
-
-### CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
-URL: https://bigchalkbox.com/blog/co-attainment-calculation-excel
-Updated: 2026-12-15
-
-To calculate CO attainment in Excel, tag each question with a course outcome, enter every student's marks per question, count the share of students above your target score for each outcome, then convert that share to a level. Blend direct and indirect results using weights you set and record. The free workbook below does this with visible formulas.
-
-#### Is the CO attainment Excel file free?
-Yes. The workbook is free to download and use.
-
-#### Does the workbook follow an NBA or NAAC format?
-No regulator format is claimed. Institutions choose their own targets, level bands and direct-to-indirect weights. Set them in the input cells and keep a record of what you adopted.
-
-#### Can I change the target score and the weights?
-Yes. Target percentage, level bands and the direct and indirect weights are input cells on the Setup sheet.
-
-#### How are absent students handled?
-Type AB in column B of the Marks sheet. That student is left out of every count for the course. This is the workbook's own convention, not a rule from a regulator.
-
-#### Does the workbook calculate PO attainment as well?
-Yes. After CO attainment, the CO_PO_Matrix sheet weights each outcome's result by your 1, 2 or 3 entries to give a PO figure for the course. See the method guide for the formula.
-
-#### Do I need macros?
-No. The workbook uses plain formulas and no macros.
-
-#### Does BigChalkBox generate CO-PO reports?
-BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
 
 ### Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend
 URL: https://bigchalkbox.com/blog/direct-and-indirect-attainment
