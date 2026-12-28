@@ -180,10 +180,7 @@ export default function SiteFooter() {
                         © {new Date().getFullYear()} BCBX INNOVATIONS PRIVATE LIMITED. All rights reserved.
                     </div>
                     <div className="ft-bottom-links">
-                        <Link href="/privacy">Privacy Policy</Link>
-                        <span className="ft-bottom-sep">·</span>
-                        <Link href="/terms">Terms of Service</Link>
-                        <span className="ft-bottom-sep">·</span>
+                        {/* Privacy/Terms links removed until the founder supplies the text (god, daily-2026-12-25); restore both lines then. */}
                         <span className="ft-bottom-text" style={{ color: 'rgba(0,0,0,0.5)' }}>Registered under MCA</span>
                     </div>
                 </div>
