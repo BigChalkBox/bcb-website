@@ -1,6 +1,10 @@
 import LandingPage from '../components/landing/LandingPage'
 
 export const metadata = {
+    // ChatGPT business profile verification (homepage only)
+    other: {
+        'business-profile-verification': 'Z95KyUyu-dfT_uo61cwJcDcYIVpGlmYJ0X8WH-6eNXA',
+    },
     title: { absolute: "BigChalkBox by BCBX: AI Exam Suite for Indian Universities" },
     description:
         "An exam suite for Indian universities: Question Bank, paper generation, evaluation of handwritten answer sheets and reports. Faculty keep the final say.",
