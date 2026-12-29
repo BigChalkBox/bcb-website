@@ -6,8 +6,6 @@
   - AI-assisted review for syllabus coverage
   - Difficulty balance & Bloom's verification
   - Flags gaps, overlaps, and structural issues
-  - Sample Answers (releasing Sept 2026)
-  - Marking Rubrics (releasing Sept 2026)
 
 ## Question Paper Generation
 - Price: ₹400 + GST / paper
@@ -20,6 +18,7 @@
 
 ## Evaluation Module (DASES)
 - Price: Custom pricing — Contact Us
+- A free pilot is offered to institutions.
 - Features:
   - QP, sample answers, & rubrics flow in directly
   - Faculty upload student scripts for AI evaluation

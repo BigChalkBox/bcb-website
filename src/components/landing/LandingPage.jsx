@@ -283,12 +283,12 @@ export default function LandingPage() {
 
     // Animation Variants
     const fadeUp = {
-        hidden: { opacity: 0, y: 30 },
+        hidden: { y: 30 },
         visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } }
     }
 
     const staggerContainer = {
-        hidden: { opacity: 0 },
+        hidden: {},
         visible: {
             opacity: 1,
             transition: { staggerChildren: 0.15 }
@@ -296,8 +296,9 @@ export default function LandingPage() {
     }
 
     return (
-        <main className="landing-main">
+        <div className="landing-main">
             <SiteHeader />
+            <main>
             {/* HERO SECTION */}
             <section id="home">
                 <div className="hero-liquid" id="liquid-wrap">
@@ -314,7 +315,7 @@ export default function LandingPage() {
                     <motion.div 
                         className="hero-left"
                         variants={staggerContainer}
-                        initial="hidden"
+                        initial={false}
                         animate="visible"
                     >
                         <motion.div variants={fadeUp} className="eyebrow eyebrow-light">
@@ -336,7 +337,7 @@ export default function LandingPage() {
                                 <div className="hc-v3-inner">
                                     {/* Left Image/Icon Block */}
                                     <div className="hc-v3-left">
-                                        <AnimatePresence mode="wait">
+                                        <AnimatePresence mode="wait" initial={false}>
                                             <motion.div
                                                 key={activeProductIdx}
                                                 initial={{ opacity: 0, scale: 0.8 }}
@@ -354,7 +355,7 @@ export default function LandingPage() {
                                     <div className="hc-v3-right">
                                         <div className="hc-v3-content">
                                             <div className="hc-v3-heading" style={{ filter: 'url(#threshold)' }}>
-                                                <AnimatePresence mode="wait">
+                                                <AnimatePresence mode="wait" initial={false}>
                                                     <motion.div
                                                         key={activeProductIdx + '-heading'}
                                                         initial={{ opacity: 0, filter: 'blur(10px)' }}
@@ -369,10 +370,10 @@ export default function LandingPage() {
                                                 </AnimatePresence>
                                             </div>
                                             
-                                            <AnimatePresence mode="wait">
+                                            <AnimatePresence mode="wait" initial={false}>
                                                 <motion.div
                                                     key={activeProductIdx + '-desc'}
-                                                    initial={{ opacity: 0, y: 5 }}
+                                                    initial={{ y: 5 }}
                                                     animate={{ opacity: 1, y: 0 }}
                                                     exit={{ opacity: 0, y: -5 }}
                                                     transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
@@ -419,7 +420,7 @@ export default function LandingPage() {
                     
                     <motion.div 
                         className="hero-right"
-                        initial={{ opacity: 0, x: 30 }}
+                        initial={false}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
                     >
@@ -436,7 +437,7 @@ export default function LandingPage() {
                 <div className="shell si-shell">
                     <motion.div 
                         className="si-left"
-                        initial={{ opacity: 0, y: 30 }}
+                        initial={{ y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -466,7 +467,7 @@ export default function LandingPage() {
                     
                     <motion.div 
                         className="si-right"
-                        initial={{ opacity: 0, y: 30 }}
+                        initial={{ y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, margin: "-100px" }}
                         transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
@@ -595,7 +596,7 @@ export default function LandingPage() {
                             </div>
                             <div className="wk-vid-wrapper mt-8 lg:mt-0 relative z-10 pointer-events-none">
                                 <img 
-                                    src="/images/landing/dashboard_preview_1.png"
+                                    src="/images/landing/dashboard_preview_1.webp" loading="lazy"
                                     alt="Answer Sheet Evaluation Dashboard Preview"
                                     className="wk-vid"
                                 />
@@ -768,7 +769,7 @@ export default function LandingPage() {
                         {/* RIGHT: Dynamic Card */}
                         <div className="stakeholder-card-panel relative h-full flex items-center justify-end w-full max-w-md mx-auto">
                             <div className="relative w-full h-full">
-                                <AnimatePresence mode="wait">
+                                <AnimatePresence mode="wait" initial={false}>
                                     <motion.div
                                         key={selectedStakeholder}
                                         initial={{ opacity: 0, y: 20, scale: 0.95 }}
@@ -831,6 +832,8 @@ export default function LandingPage() {
             {/* BOOK DEMO FORM */}
             <BookDemoForm />
 
+            </main>
+
             <SiteFooter />
 
             {/* SVG Filters for gooey text effects */}
@@ -848,6 +851,6 @@ export default function LandingPage() {
                     </filter>
                 </defs>
             </svg>
-        </main>
+        </div>
     )
 }

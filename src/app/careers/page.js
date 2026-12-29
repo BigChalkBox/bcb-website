@@ -8,7 +8,7 @@ import SiteFooter from '../../components/shared/SiteFooter'
 
 const Reveal = ({ children, delay = 0, className = "" }) => (
   <motion.div
-    initial={{ opacity: 0, y: 40 }}
+    initial={{ y: 40 }}
     whileInView={{ opacity: 1, y: 0 }}
     transition={{ duration: 0.8, delay, ease: [0.16, 1, 0.3, 1] }}
     viewport={{ once: true, margin: "-60px" }}

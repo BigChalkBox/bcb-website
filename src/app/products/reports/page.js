@@ -63,6 +63,9 @@ export default function ReportsPage() {
                 title="CO-PO Reports and Attainment Figures"
                 lead="BigChalkBox has eight reports, including CO mapping and CO-PO mapping with a CO-PO correlation matrix and attainment-style figures. The mapping is built from the outcomes and CO-PO matrix your institution supplies."
             >
+                <Section title="Which CO-PO attainment software can colleges use?">
+                    <p>BigChalkBox has CO and CO-PO mapping reports with a correlation matrix and attainment-style figures. They are built from the outcomes and CO-PO matrix your institution supplies.</p>
+                </Section>
                 <Section title="What reports does BigChalkBox produce?">
                     <FactTable head={['Report', 'What it is']} rows={REPORTS} />
                 </Section>
