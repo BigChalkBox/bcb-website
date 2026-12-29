@@ -499,6 +499,11 @@ export const articles = [
                 "content": "<p>A four-step pilot:</p>\n<ol>\n<li><strong>Pick two or three courses,</strong> including one paper with OR choices.</li>\n<li><strong>Scan the booklets</strong> in your usual format.</li>\n<li><strong>Double-mark a sample:</strong> faculty mark independently, without seeing the system&#39;s marks.</li>\n<li><strong>Compare and log</strong> every difference, with the reason.</li>\n</ol>\n<p>A vendor demo on the vendor&#39;s own scripts tells you little about yours.</p>\n<h3>Pilot scorecard (blank template)</h3>\n<table>\n<thead>\n<tr>\n<th>Criterion</th>\n<th>Pass / fail</th>\n<th>Evidence</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Handwriting read on our sample</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>OR-choice rule applied correctly</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Rubric reasons clear to faculty</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Override and original mark record</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Audit log produced</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Reports usable</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody></table>"
             },
             {
+                "heading": "How do we pilot AI answer-sheet evaluation on 100 to 200 sheets?",
+                "id": "how-do-we-pilot-ai-answer-sheet-evaluation-on-100-to-200-sheets",
+                "content": "<p>To pilot AI answer-sheet evaluation, take 100 to 200 sheets your faculty have already marked, hide the original marks, and run them against a rubric your faculty approve. Compare question by question, and read the gap against how far two human examiners differ on the same sheets.</p>\n<h3>1. How many sheets, and which ones?</h3>\n<p>Take 100 to 200 sheets your faculty have already marked, from two or three courses. Include one OR-choice paper, the hardest handwriting, and high, middle and low scorers. This is our suggestion, not a BigChalkBox figure.</p>\n<h3>2. How do we set it up?</h3>\n<p>Keep the original marks for comparison only; the evaluation run must not see them. Faculty approve the rubric before the run. For setting one up, see <a href=\"/blog/rubric-template-for-exam-answers\">the rubric template for exam answers</a> and <a href=\"/tools/rubric-template-generator\">the free rubric template generator</a>, and <a href=\"/blog/how-to-create-accurate-answer-key-university-exams\">how to create an accurate answer key</a>. For OR-choice papers, see <a href=\"/blog/how-to-evaluate-or-question-exams\">how to evaluate OR-choice questions</a>.</p>\n<h3>3. What do we compare?</h3>\n<p>For each sheet and each question, compare the evaluation&#39;s mark with the original examiner&#39;s mark. List the answers with partial credit separately. Have faculty read the sheets with the largest differences by hand.</p>\n<h3>4. How do we judge the gap?</h3>\n<p>First have a second examiner re-mark a subset, for example 20 sheets. That gap between two human examiners is your yardstick: read the evaluation against it, not against zero.</p>\n<h3>5. What do we decide before the pilot starts?</h3>\n<p>Write down your tolerance and who signs it off, before you see any results. This page leaves the tolerance blank, because your institution chooses it.</p>\n<h3>6. What should we record?</h3>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>What to record</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Sheets and courses</td>\n<td>Number of sheets, courses, and whether one OR-choice paper is included (yes or no)</td>\n</tr>\n<tr>\n<td>Rubric</td>\n<td>Who approved it, and the date</td>\n</tr>\n<tr>\n<td>Per sheet</td>\n<td>Original mark, second examiner&#39;s mark (for the subset), evaluation mark, difference</td>\n</tr>\n<tr>\n<td>Per question</td>\n<td>Questions where partial credit applies, and the marks gap</td>\n</tr>\n<tr>\n<td>Hard cases</td>\n<td>Illegible writing, diagrams, crossed-out answers, regional scripts: pass or fail by faculty</td>\n</tr>\n<tr>\n<td>Decision</td>\n<td>The tolerance set beforehand, and who signed off</td>\n</tr>\n</tbody></table>\n<h3>A worked example</h3>\n<p><em>Invented numbers to show the method, not a BigChalkBox result.</em> Six sheets, marked out of 50:</p>\n<table>\n<thead>\n<tr>\n<th>Sheet</th>\n<th>Original examiner</th>\n<th>Second examiner</th>\n<th>Evaluation mark</th>\n<th>Gap: original vs second</th>\n<th>Gap: original vs evaluation</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>32</td>\n<td>34</td>\n<td>33</td>\n<td>2</td>\n<td>1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>28</td>\n<td>27</td>\n<td>26</td>\n<td>1</td>\n<td>2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>41</td>\n<td>38</td>\n<td>39</td>\n<td>3</td>\n<td>2</td>\n</tr>\n<tr>\n<td>4</td>\n<td>19</td>\n<td>21</td>\n<td>22</td>\n<td>2</td>\n<td>3</td>\n</tr>\n<tr>\n<td>5</td>\n<td>36</td>\n<td>36</td>\n<td>34</td>\n<td>0</td>\n<td>2</td>\n</tr>\n<tr>\n<td>6</td>\n<td>25</td>\n<td>28</td>\n<td>27</td>\n<td>3</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Mean gap</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td><strong>1.8</strong> (11 ÷ 6)</td>\n<td><strong>2.0</strong> (12 ÷ 6)</td>\n</tr>\n</tbody></table>\n<p>Here two examiners already differ by 1.8 marks on average, so the evaluation&#39;s 2.0 is read next to 1.8, not next to 0.</p>\n<h3>7. What does BigChalkBox offer?</h3>\n<p>BigChalkBox offers a free pilot to institutions. Faculty can change any mark, and the first AI mark stays on record.</p>"
+            },
+            {
                 "heading": "What should we ask about India-specific needs?",
                 "content": "<p>These are questions to put to a vendor, not statements about the market:</p>\n<ul>\n<li>Can it handle OR-choice questions and &quot;any N of M&quot; rules as your papers use them?</li>\n<li>Which regional scripts does it read, and can you test them?</li>\n<li>Can it run a large cohort in one batch, and what are the plan limits?</li>\n<li>Can several examiners work on one course, with roles such as COE, HOD and Faculty?</li>\n</ul>"
             },
@@ -538,7 +543,8 @@ export const articles = [
             },
             {
                 "question": "How should we pilot a digital evaluation system?",
-                "answer": "Scan the booklets of two or three of your own courses, including one paper with OR choices, have faculty mark a sample independently, and compare the differences before you decide."
+                "answer": "Take 100 to 200 sheets your faculty have already marked, hide the original marks, compare question by question, and read the gap against how far two human examiners differ. The steps are in How do we pilot AI answer-sheet evaluation on 100 to 200 sheets?.",
+                "answerHtml": "Take 100 to 200 sheets your faculty have already marked, hide the original marks, compare question by question, and read the gap against how far two human examiners differ. The steps are in <a href=\"#how-do-we-pilot-ai-answer-sheet-evaluation-on-100-to-200-sheets\">How do we pilot AI answer-sheet evaluation on 100 to 200 sheets?</a>."
             },
             {
                 "question": "Does it work with scanned handwritten booklets in our usual format?",
@@ -547,6 +553,26 @@ export const articles = [
             {
                 "question": "Is there a free pilot?",
                 "answer": "BigChalkBox offers a free pilot to institutions."
+            },
+            {
+                "question": "How many sheets do we need for a pilot?",
+                "answer": "We suggest 100 to 200 sheets your faculty have already marked, taken from two or three courses rather than from one."
+            },
+            {
+                "question": "Why hide the original marks?",
+                "answer": "So the run is a real test. The evaluation must not see the original marks; keep them only to compare with afterwards."
+            },
+            {
+                "question": "Why compare with a second examiner?",
+                "answer": "Two examiners can differ on the same sheet, so the gap between them is your yardstick. Read the evaluation's gap next to it, not next to zero."
+            },
+            {
+                "question": "Can we pilot on our own papers?",
+                "answer": "BigChalkBox offers a free pilot to institutions."
+            },
+            {
+                "question": "What if the evaluation and the examiner disagree?",
+                "answer": "Faculty read those sheets. Faculty can change any mark, and the first AI mark stays on record."
             }
         ]
     },

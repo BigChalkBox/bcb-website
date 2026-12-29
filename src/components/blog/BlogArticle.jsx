@@ -101,7 +101,7 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                                 <Reveal key={idx}>
                                     <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                                         {section.heading && (
-                                            <h2 style={{ fontFamily: 'var(--font-sans)', fontSize: '2rem', fontWeight: 700, letterSpacing: '-0.02em', margin: 0 }}>
+                                            <h2 id={section.id} style={{ fontFamily: 'var(--font-sans)', fontSize: '2rem', fontWeight: 700, letterSpacing: '-0.02em', margin: 0, scrollMarginTop: '6rem' }}>
                                                 {section.heading}
                                             </h2>
                                         )}
@@ -184,7 +184,7 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                                                         transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
                                                     >
                                                         <div style={{ padding: '0 1.5rem 1.5rem 1.5rem', color: 'var(--color-ink-soft)', lineHeight: 1.6, fontSize: '1.05rem' }}>
-                                                            {faq.answer}
+                                                            {faq.answerHtml ? <span className="blog-html-content" dangerouslySetInnerHTML={{ __html: faq.answerHtml }} /> : faq.answer}
                                                         </div>
                                                     </motion.div>
                                                 </div>
