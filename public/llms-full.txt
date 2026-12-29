@@ -178,6 +178,126 @@ No. The workbook uses plain formulas and no macros.
 #### Does BigChalkBox generate CO-PO reports?
 BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
 
+### Exam Checking Software for Universities: What to Look For
+URL: https://bigchalkbox.com/blog/exam-checking-software-for-universities
+Updated: 2026-12-24
+
+Exam checking software for a university should take scanned handwritten answers, mark each against the rubric criterion by criterion, and leave faculty the final say. BigChalkBox's evaluation takes scanned sheets, one PDF per student, and shows the marks and reasons on the scan. Faculty can change any mark, and the first AI mark stays on record.
+
+#### What should exam checking software for Indian universities do?
+Read scanned handwritten answers, match each to its question, mark against the rubric criterion by criterion, handle OR-choice questions, and let faculty change any mark. BigChalkBox's evaluation does all of these.
+
+#### What scanning do we need?
+No special scanning sheets are needed. Answer booklets are scanned, one PDF per student, and uploaded in a batch; a scanner with an automatic document feeder helps.
+
+#### How is student data protected?
+Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, sheet links expire, and the audit log records sign-ins, uploads and every mark change.
+
+#### How are totals and OR choices handled?
+Evaluation handles OR-choice questions, and each answer is marked criterion by criterion. Set the counting rule in your marking scheme; every mark change is logged with the old and new total.
+
+### How Does AI Exam Grading Work? The Steps From Scan to Final Mark
+URL: https://bigchalkbox.com/blog/how-does-ai-exam-grading-work
+Updated: 2026-12-24
+
+AI-assisted grading of handwritten answers works in five steps: scan each sheet, read and match the answers to the questions, mark each answer against the rubric one criterion at a time, show the marks and reasons on the scan, and let faculty change any mark. BigChalkBox keeps the first AI mark on record, and faculty keep the final say on every mark.
+
+#### Who has the final say on a mark?
+Faculty. They can change any mark, and the first AI mark stays on record.
+
+#### What does the student sheet look like after marking?
+Marks and the reasons for them are annotated on the scan, and the student report includes the marked sheet.
+
+#### How is the file uploaded?
+As scanned handwritten sheets, one PDF per student, in a batch.
+
+#### Is every change recorded?
+BigChalkBox's audit log records every mark adjustment with the old and new total.
+
+#### Does the system mark against a rubric?
+Yes, criterion by criterion, using the rubric for each question.
+
+### Automated Exam Evaluation: What the Software Does and What Faculty Keep
+URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
+Updated: 2026-12-24
+
+Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. It does not replace examiners: faculty review the marks and can change any of them. The software handles the repetitive work (reading, matching and first marking); academic judgement and final marks stay with faculty.
+
+#### What is automated exam evaluation?
+Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. Faculty review the marks and can change any of them.
+
+#### Does automated evaluation replace examiners?
+No. In BigChalkBox, faculty can change any mark and the first AI mark stays on record, so the final marks remain a faculty decision.
+
+#### Can it handle OR-choice questions?
+BigChalkBox's evaluation handles OR-choice questions. Check the counting rule on your own paper before relying on any tool.
+
+#### What do we need to scan?
+Each student's booklet is scanned as one PDF and uploaded in a batch. BigChalkBox also splits PDFs that contain several students.
+
+#### Who sets the rubric?
+Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
+
+#### Can it read messy handwriting?
+Scanned handwritten sheets are read and matched to the question. If a page is hard to read, faculty review it and can change any mark.
+
+#### How is student data protected?
+BigChalkBox keeps an audit log of sign-ins, sheet uploads and deletions, and every mark change. Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, and sheet links expire.
+
+### How to Map Exam Questions to Bloom's Taxonomy
+URL: https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy
+Updated: 2026-12-24
+
+To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create) and tag the question. Then add up the marks per level to check the paper's balance. Tag at drafting time, not after the exam.
+
+#### Can one question have two Bloom's levels?
+Tag it with the highest level the answer needs. If a question has parts at different levels, tag each part or split the marks, and record the split.
+
+#### Should every paper cover all six levels?
+This article does not say so. Decide the split with the course team; levels 1 to 3, and sometimes 4, are the ones AICTE's policy describes as normally assessed in written exams.
+
+#### Who should check the mapping?
+Someone other than the setter. See the question paper moderation checklist.
+
+#### Do I need course outcome tags as well?
+It is good practice: AICTE's model question papers tag Bloom's level, CO and PO per question. This article does not claim a rule requires it.
+
+#### Does a Bloom's mapping show that a paper is good?
+No. It shows the balance of cognitive demand. Clarity, syllabus coverage and correct marks still need checking.
+
+### What is a Rubric in AI? Meaning & How It Works
+URL: https://bigchalkbox.com/blog/what-is-a-rubric-in-ai
+Updated: 2026-12-24
+
+A rubric in AI is a structured set of evaluation criteria that an AI model uses to score subjective answers. In education, an AI rubric tells the grading model what to look for, such as concept accuracy, application or clarity, and how many marks each criterion carries, so an answer is marked criterion by criterion instead of with one overall score.
+
+#### What is a rubric in AI?
+A rubric in AI is a structured set of evaluation criteria that an artificial intelligence model uses to score and evaluate subjective content. It tells the AI exactly which concepts to look for and how many marks to assign to each concept.
+
+#### Can AI generate its own rubrics?
+Some tools can draft a rubric from a model answer. Whichever tool drafts it, a teacher should review and approve the rubric before marking starts.
+
+#### Why is rubric-based AI grading better than holistic AI grading?
+Holistic AI grading gives one overall score. Rubric-based AI grading breaks the score down by criterion, so each mark can be traced to a criterion and explained to the student.
+
+### What Is a Question Paper Blueprint? Meaning and an Example
+URL: https://bigchalkbox.com/blog/what-is-a-question-paper-blueprint
+Updated: 2026-12-24
+
+A question paper blueprint is the plan for a paper, written before any question is chosen. It sets how the marks are split by difficulty, by Bloom's level and by syllabus unit, so each split totals 100%. Questions are then picked or checked against the plan, which makes the paper easier to defend later.
+
+#### What is a question paper blueprint?
+A question paper blueprint is the plan for a paper, written before any question is chosen. It splits the marks by difficulty, Bloom's level and syllabus unit.
+
+#### What should a blueprint total?
+Each split, by difficulty, by Bloom's level and by unit, should total 100% of the paper's marks.
+
+#### Is a blueprint required by a regulator?
+This article does not claim that any rule requires one. It is a practical planning tool.
+
+#### Where can I build one?
+The free question paper blueprint builder on this site checks that each split totals 100% and compares your questions with the plan.
+
 ### How to Calculate CO-PO Attainment: Step-by-Step Method With a Worked Example
 URL: https://bigchalkbox.com/blog/co-po-attainment-calculation
 Updated: 2026-12-23
@@ -283,6 +403,48 @@ Only if evaluation is your bottleneck: a change to one stage does not move the r
 #### What should we measure each semester?
 The days taken by each stage, the share of scripts finished by each planned date, and the number of marks changed after review.
 
+### How to Create an Accurate Answer Key for University Exams
+URL: https://bigchalkbox.com/blog/how-to-create-accurate-answer-key-university-exams
+Updated: 2026-12-21
+
+An accurate answer key states the expected response, how marks are split across parts, which alternative answers are acceptable, and which misconceptions earn nothing. Written before marking begins, it lets two evaluators award nearly the same marks to the same answer.
+
+#### What is the difference between an answer key and a rubric?
+An answer key states the expected answer; a rubric says how marks are awarded across criteria. BigChalkBox's evaluation marks each answer against the rubric, criterion by criterion.
+
+#### Can software write the answer key for me?
+This article does not describe answer-key generation in BigChalkBox. A subject expert should write and approve the final key.
+
+#### How should a key handle alternate correct answers?
+List the acceptable alternatives in the key and say how each earns marks. In BigChalkBox, faculty can change any mark where a valid alternative was missed.
+
+#### Does BigChalkBox support Bloom's Taxonomy for question papers?
+Yes, for questions. BigChalkBox's question bank shows a Bloom's level and difficulty for each question, and the paper blueprint sets a Bloom's split.
+
+### Question Paper Moderation Checklist: What to Check Before You Approve a Paper
+URL: https://bigchalkbox.com/blog/question-paper-moderation-checklist
+Updated: 2026-12-21
+
+A question paper moderation checklist covers eight checks before approval, including syllabus coverage, course outcome (CO) mapping, Bloom's level balance, clear wording, equal difficulty across OR choices, and correct mark totals. A moderator signs each item, records changes, and files the result. The checklist below is a practical template, not a regulator-mandated form.
+
+#### Is there an official moderation checklist from NBA, NAAC, AICTE or UGC?
+This article does not cite an official moderation form from any of them. Treat the checklist above as a template and adapt it to your institution's own format.
+
+#### How many people should moderate a paper?
+This article gives no number. Follow your institution's policy and record who moderated.
+
+#### What if the moderator and the setter disagree?
+Write both positions in the moderation record and refer the point to the approver named in your process.
+
+#### Do we need to moderate internal tests, or only end-semester papers?
+That is a matter for your institution's policy. The same checklist works for either.
+
+#### How long should moderation take?
+This article gives no time figure. Allow enough time to check the key and the OR pairs properly.
+
+#### Does moderation need CO mapping?
+AICTE's model question papers tag each question with a Bloom's level, a CO and a PO (Appendix C, e.g. p.42), and the policy links assessment questions to performance indicators (p.14). Checking those tags is therefore a sensible moderation item. This article does not claim a rule requires it.
+
 ### What Is Question Paper Moderation? Meaning, Steps and an Example
 URL: https://bigchalkbox.com/blog/what-is-question-paper-moderation
 Updated: 2026-12-21
@@ -355,24 +517,6 @@ This article gives no fixed number. Use as many as there are separate things wor
 #### Who sets the rubric in BigChalkBox?
 Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
 
-### What Is a Question Paper Blueprint? Meaning and an Example
-URL: https://bigchalkbox.com/blog/what-is-a-question-paper-blueprint
-Updated: 2026-12-21
-
-A question paper blueprint is the plan for a paper, written before any question is chosen. It sets how the marks are split by difficulty, by Bloom's level and by syllabus unit, so each split totals 100%. Questions are then picked or checked against the plan, which makes the paper easier to defend later.
-
-#### What is a question paper blueprint?
-A question paper blueprint is the plan for a paper, written before any question is chosen. It splits the marks by difficulty, Bloom's level and syllabus unit.
-
-#### What should a blueprint total?
-Each split, by difficulty, by Bloom's level and by unit, should total 100% of the paper's marks.
-
-#### Is a blueprint required by a regulator?
-This article does not claim that any rule requires one. It is a practical planning tool.
-
-#### Where can I build one?
-The free question paper blueprint builder on this site checks that each split totals 100% and compares your questions with the plan.
-
 ### What Are Bloom's Taxonomy Levels? The Six Levels Explained
 URL: https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels
 Updated: 2026-12-21
@@ -409,36 +553,9 @@ This article gives no fixed number. Use one criterion for each separate thing wo
 #### Can software draft the rubric?
 In BigChalkBox, a rubric can be drafted from the faculty's model answers, and faculty review, edit and approve it before grading.
 
-### Automated Exam Evaluation: What the Software Does and What Faculty Keep
-URL: https://bigchalkbox.com/blog/automated-exam-evaluation-software-india
-Updated: 2026-12-19
-
-Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. It does not replace examiners: faculty review the marks and can change any of them. The software handles the repetitive work (reading, matching and first marking); academic judgement and final marks stay with faculty.
-
-#### What is automated exam evaluation?
-Automated exam evaluation uses software to read scanned handwritten answer sheets, match each answer to its question and propose marks against a rubric. Faculty review the marks and can change any of them.
-
-#### Does automated evaluation replace examiners?
-No. In BigChalkBox, faculty can change any mark and the first AI mark stays on record, so the final marks remain a faculty decision.
-
-#### Can it handle OR-choice questions?
-BigChalkBox's evaluation handles OR-choice questions. Check the counting rule on your own paper before relying on any tool.
-
-#### What do we need to scan?
-Each student's booklet is scanned as one PDF and uploaded in a batch. BigChalkBox also splits PDFs that contain several students.
-
-#### Who sets the rubric?
-Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
-
-#### Can it read messy handwriting?
-Scanned handwritten sheets are read and matched to the question. If a page is hard to read, faculty review it and can change any mark.
-
-#### How is student data protected?
-BigChalkBox keeps an audit log of sign-ins, sheet uploads and deletions, and every mark change. Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, and sheet links expire.
-
 ### AI Grading vs Manual Grading: What Changes for Faculty
 URL: https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading
-Updated: 2026-12-09
+Updated: 2026-12-19
 
 Manual grading means reading every answer in full. With BigChalkBox's evaluation, each scanned answer is marked against the rubric, criterion by criterion, and the marks and reasons appear on the scan, so faculty review marks instead of reading from scratch. Faculty can change any mark, and the first AI mark stays on record.
 
@@ -456,7 +573,7 @@ Each answer is marked criterion by criterion, and every mark change is logged wi
 
 ### LMS vs AI Grading Software: 4 Missing Features
 URL: https://bigchalkbox.com/blog/lms-vs-ai-grading-software
-Updated: 2026-12-09
+Updated: 2026-12-19
 
 An LMS is built to deliver content and collect submissions; it is not built to mark handwritten descriptive answers. BigChalkBox's evaluation does that job: scanned handwritten sheets are read, each answer is matched to its question and marked against the rubric, criterion by criterion, and faculty can change any mark.
 
@@ -472,27 +589,30 @@ Each answer is marked against the rubric, and the marks and reasons are shown on
 #### Does it handle OR choices and reports?
 Yes. BigChalkBox's evaluation handles OR-choice questions, and its eight reports include CO and CO-PO mapping built from your institution's outcomes and matrix.
 
-### Exam Checking Software for Universities: What to Look For
-URL: https://bigchalkbox.com/blog/exam-checking-software-for-universities
-Updated: 2026-12-09
+### How to Evaluate 'OR' Choice Questions in Handwritten Exams
+URL: https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams
+Updated: 2026-12-19
 
-Exam checking software for a university should take scanned handwritten answers, mark each against the rubric criterion by criterion, and leave faculty the final say. BigChalkBox's evaluation takes scanned sheets, one PDF per student, and shows the marks and reasons on the scan. Faculty can change any mark, and the first AI mark stays on record.
+To evaluate OR-choice questions fairly, set the counting rule before marking (what counts when a student answers both options, or more than "any N"), read each answer against the question it actually answers, and apply the same rule to every student. BigChalkBox's evaluation handles OR-choice questions, and faculty keep the final say on every mark.
 
-#### What should exam checking software for Indian universities do?
-Read scanned handwritten answers, match each to its question, mark against the rubric criterion by criterion, handle OR-choice questions, and let faculty change any mark. BigChalkBox's evaluation does all of these.
+#### What if a student answers both options of an OR?
+Follow the rule in your marking scheme (for example, count the higher mark). This article does not prescribe one.
 
-#### What scanning do we need?
-No special scanning sheets are needed. Answer booklets are scanned, one PDF per student, and uploaded in a batch; a scanner with an automatic document feeder helps.
+#### What if a student writes more than the paper asks for?
+Decide beforehand whether the extra answers are ignored or the best are counted, and apply it to every student.
 
-#### How is student data protected?
-Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, sheet links expire, and the audit log records sign-ins, uploads and every mark change.
+#### What if a student forgets the question number?
+Your scheme should say how to handle it. Faculty can change any mark before marks are final.
 
-#### How are totals and OR choices handled?
-Evaluation handles OR-choice questions, and each answer is marked criterion by criterion. Set the counting rule in your marking scheme; every mark change is logged with the old and new total.
+#### Does BigChalkBox handle OR-choice questions?
+Yes. Evaluation handles OR-choice questions, and faculty can change any mark.
+
+#### Who has the final say on a mark?
+Faculty. The first AI mark stays on record.
 
 ### How to Manage Answer Sheet Evaluation at Scale
 URL: https://bigchalkbox.com/blog/how-to-manage-answer-sheet-evaluation
-Updated: 2026-12-09
+Updated: 2026-12-18
 
 To manage answer sheet evaluation at scale, move the work from paper to scans. With BigChalkBox's evaluation, each sheet is scanned as one PDF per student and uploaded in a batch, each answer is marked against the rubric, criterion by criterion, and faculty can change any mark.
 
@@ -510,6 +630,45 @@ Each answer is marked criterion by criterion, and every mark change is logged wi
 
 #### What record is kept?
 The audit log records sign-ins, paper, question and rubric edits, sheet uploads and deletions, every mark change with the old and new total, and user and role changes. The first AI mark stays on record.
+
+### How to Generate University Question Papers From a Syllabus
+URL: https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically
+Updated: 2026-12-15
+
+To generate a question paper from a syllabus, upload the syllabus, set a blueprint (easy, medium and hard split, Bloom's levels and a share per unit, each totalling 100%), review the per-question table, and approve each question. A paper can also be produced as Set A and Set B.
+
+#### Do faculty review the generated paper?
+Faculty review and approve each question before the paper is final.
+
+#### What does the blueprint control?
+The easy, medium and hard split, the Bloom's levels, and the share of marks per unit. Each totals 100%.
+
+#### Can I make two versions of a paper?
+Yes. BigChalkBox can produce Set A and Set B.
+
+#### What material can the question bank use?
+PDF, Word, PowerPoint, plain text, and images or scans.
+
+#### How do I stop questions repeating between years?
+Keep a bank of past questions and check each new question against it. BigChalkBox's question bank learns the pattern from previous papers and catches duplicates.
+
+### Gradescope Alternative for Indian Universities: What to Check
+URL: https://bigchalkbox.com/blog/gradescope-alternative-india
+Updated: 2026-12-09
+
+If you are looking for a Gradescope alternative for Indian university exams, check how a tool handles handwritten booklets, OR-choice questions, rubric-based marking, faculty control and reports. BigChalkBox's evaluation reads scanned handwritten sheets, handles OR-choice questions, marks against the rubric criterion by criterion, and lets faculty change any mark.
+
+#### Does BigChalkBox handle Indian OR-choice formats?
+Yes. BigChalkBox's evaluation handles OR-choice questions. Set the counting rule in your marking scheme; faculty can change any mark.
+
+#### What reports does BigChalkBox produce?
+Eight reports, including the student report with the marked sheet, question-wise analysis, class performance, and CO and CO-PO mapping built from the outcomes and matrix your institution supplies.
+
+#### Do students have to write inside fixed boxes?
+Check how each tool reads real booklets. In BigChalkBox, each student's scanned answer sheet is uploaded as one PDF, and each answer is read and matched to its question.
+
+#### Can faculty override the AI mark?
+Yes. Faculty can change any mark, and the first AI mark stays on record.
 
 ### How to Build Better Test Papers for Fair Student Assessment
 URL: https://bigchalkbox.com/blog/how-to-build-better-test-papers-for-fair-student-assessment
@@ -549,162 +708,3 @@ BigChalkBox reads scanned handwritten sheets and matches each answer to its ques
 
 #### How are scanned sheets kept secure?
 BigChalkBox keeps an audit log of sheet uploads and deletions and of every mark change with the old and new total. Sheet links expire, and roles (COE, HOD, Faculty) carry set permissions.
-
-### Gradescope Alternative for Indian Universities: What to Check
-URL: https://bigchalkbox.com/blog/gradescope-alternative-india
-Updated: 2026-12-08
-
-If you are looking for a Gradescope alternative for Indian university exams, check how a tool handles handwritten booklets, OR-choice questions, rubric-based marking, faculty control and reports. BigChalkBox's evaluation reads scanned handwritten sheets, handles OR-choice questions, marks against the rubric criterion by criterion, and lets faculty change any mark.
-
-#### Does BigChalkBox handle Indian OR-choice formats?
-Yes. BigChalkBox's evaluation handles OR-choice questions. Set the counting rule in your marking scheme; faculty can change any mark.
-
-#### What reports does BigChalkBox produce?
-Eight reports, including the student report with the marked sheet, question-wise analysis, class performance, and CO and CO-PO mapping built from the outcomes and matrix your institution supplies.
-
-#### Do students have to write inside fixed boxes?
-Check how each tool reads real booklets. In BigChalkBox, each student's scanned answer sheet is uploaded as one PDF, and each answer is read and matched to its question.
-
-#### Can faculty override the AI mark?
-Yes. Faculty can change any mark, and the first AI mark stays on record.
-
-### How Does AI Exam Grading Work? The Steps From Scan to Final Mark
-URL: https://bigchalkbox.com/blog/how-does-ai-exam-grading-work
-Updated: 2026-12-08
-
-AI-assisted grading of handwritten answers works in five steps: scan each sheet, read and match the answers to the questions, mark each answer against the rubric one criterion at a time, show the marks and reasons on the scan, and let faculty change any mark. BigChalkBox keeps the first AI mark on record, and faculty keep the final say on every mark.
-
-#### Who has the final say on a mark?
-Faculty. They can change any mark, and the first AI mark stays on record.
-
-#### What does the student sheet look like after marking?
-Marks and the reasons for them are annotated on the scan, and the student report includes the marked sheet.
-
-#### How is the file uploaded?
-As scanned handwritten sheets, one PDF per student, in a batch.
-
-#### Is every change recorded?
-BigChalkBox's audit log records every mark adjustment with the old and new total.
-
-#### Does the system mark against a rubric?
-Yes, criterion by criterion, using the rubric for each question.
-
-### How to Evaluate 'OR' Choice Questions in Handwritten Exams
-URL: https://bigchalkbox.com/blog/how-to-evaluate-or-question-exams
-Updated: 2026-12-08
-
-To evaluate OR-choice questions fairly, set the counting rule before marking (what counts when a student answers both options, or more than "any N"), read each answer against the question it actually answers, and apply the same rule to every student. BigChalkBox's evaluation handles OR-choice questions, and faculty keep the final say on every mark.
-
-#### What if a student answers both options of an OR?
-Follow the rule in your marking scheme (for example, count the higher mark). This article does not prescribe one.
-
-#### What if a student writes more than the paper asks for?
-Decide beforehand whether the extra answers are ignored or the best are counted, and apply it to every student.
-
-#### What if a student forgets the question number?
-Your scheme should say how to handle it. Faculty can change any mark before marks are final.
-
-#### Does BigChalkBox handle OR-choice questions?
-Yes. Evaluation handles OR-choice questions, and faculty can change any mark.
-
-#### Who has the final say on a mark?
-Faculty. The first AI mark stays on record.
-
-### How to Create an Accurate Answer Key for University Exams
-URL: https://bigchalkbox.com/blog/how-to-create-accurate-answer-key-university-exams
-Updated: 2026-12-08
-
-An accurate answer key states the expected response, how marks are split across parts, which alternative answers are acceptable, and which misconceptions earn nothing. Written before marking begins, it lets two evaluators award nearly the same marks to the same answer.
-
-#### What is the difference between an answer key and a rubric?
-An answer key states the expected answer; a rubric says how marks are awarded across criteria. BigChalkBox's evaluation marks each answer against the rubric, criterion by criterion.
-
-#### Can software write the answer key for me?
-This article does not describe answer-key generation in BigChalkBox. A subject expert should write and approve the final key.
-
-#### How should a key handle alternate correct answers?
-List the acceptable alternatives in the key and say how each earns marks. In BigChalkBox, faculty can change any mark where a valid alternative was missed.
-
-#### Does BigChalkBox support Bloom's Taxonomy for question papers?
-Yes, for questions. BigChalkBox's question bank shows a Bloom's level and difficulty for each question, and the paper blueprint sets a Bloom's split.
-
-### How to Generate University Question Papers From a Syllabus
-URL: https://bigchalkbox.com/blog/how-to-generate-university-question-papers-automatically
-Updated: 2026-12-07
-
-To generate a question paper from a syllabus, upload the syllabus, set a blueprint (easy, medium and hard split, Bloom's levels and a share per unit, each totalling 100%), review the per-question table, and approve each question. A paper can also be produced as Set A and Set B.
-
-#### Do faculty review the generated paper?
-Faculty review and approve each question before the paper is final.
-
-#### What does the blueprint control?
-The easy, medium and hard split, the Bloom's levels, and the share of marks per unit. Each totals 100%.
-
-#### Can I make two versions of a paper?
-Yes. BigChalkBox can produce Set A and Set B.
-
-#### What material can the question bank use?
-PDF, Word, PowerPoint, plain text, and images or scans.
-
-#### How do I stop questions repeating between years?
-Keep a bank of past questions and check each new question against it. BigChalkBox's question bank learns the pattern from previous papers and catches duplicates.
-
-### How to Map Exam Questions to Bloom's Taxonomy
-URL: https://bigchalkbox.com/blog/how-to-map-exam-questions-to-blooms-taxonomy
-Updated: 2026-12-07
-
-To map an exam question to Bloom's Taxonomy, read what the student must do, match it to one of the six levels (Remember, Understand, Apply, Analyse, Evaluate, Create) and tag the question. Then add up the marks per level to check the paper's balance. Tag at drafting time, not after the exam.
-
-#### Can one question have two Bloom's levels?
-Tag it with the highest level the answer needs. If a question has parts at different levels, tag each part or split the marks, and record the split.
-
-#### Should every paper cover all six levels?
-This article does not say so. Decide the split with the course team; levels 1 to 3, and sometimes 4, are the ones AICTE's policy describes as normally assessed in written exams.
-
-#### Who should check the mapping?
-Someone other than the setter. See the question paper moderation checklist.
-
-#### Do I need course outcome tags as well?
-It is good practice: AICTE's model question papers tag Bloom's level, CO and PO per question. This article does not claim a rule requires it.
-
-#### Does a Bloom's mapping show that a paper is good?
-No. It shows the balance of cognitive demand. Clarity, syllabus coverage and correct marks still need checking.
-
-### Question Paper Moderation Checklist: What to Check Before You Approve a Paper
-URL: https://bigchalkbox.com/blog/question-paper-moderation-checklist
-Updated: 2026-12-07
-
-A question paper moderation checklist covers eight checks before approval, including syllabus coverage, course outcome (CO) mapping, Bloom's level balance, clear wording, equal difficulty across OR choices, and correct mark totals. A moderator signs each item, records changes, and files the result. The checklist below is a practical template, not a regulator-mandated form.
-
-#### Is there an official moderation checklist from NBA, NAAC, AICTE or UGC?
-This article does not cite an official moderation form from any of them. Treat the checklist above as a template and adapt it to your institution's own format.
-
-#### How many people should moderate a paper?
-This article gives no number. Follow your institution's policy and record who moderated.
-
-#### What if the moderator and the setter disagree?
-Write both positions in the moderation record and refer the point to the approver named in your process.
-
-#### Do we need to moderate internal tests, or only end-semester papers?
-That is a matter for your institution's policy. The same checklist works for either.
-
-#### How long should moderation take?
-This article gives no time figure. Allow enough time to check the key and the OR pairs properly.
-
-#### Does moderation need CO mapping?
-AICTE's model question papers tag each question with a Bloom's level, a CO and a PO (Appendix C, e.g. p.42), and the policy links assessment questions to performance indicators (p.14). Checking those tags is therefore a sensible moderation item. This article does not claim a rule requires it.
-
-### What is a Rubric in AI? Meaning & How It Works
-URL: https://bigchalkbox.com/blog/what-is-a-rubric-in-ai
-Updated: 2026-12-07
-
-A rubric in AI is a structured set of evaluation criteria that an AI model uses to score subjective answers. In education, an AI rubric tells the grading model what to look for, such as concept accuracy, application or clarity, and how many marks each criterion carries, so an answer is marked criterion by criterion instead of with one overall score.
-
-#### What is a rubric in AI?
-A rubric in AI is a structured set of evaluation criteria that an artificial intelligence model uses to score and evaluate subjective content. It tells the AI exactly which concepts to look for and how many marks to assign to each concept.
-
-#### Can AI generate its own rubrics?
-Some tools can draft a rubric from a model answer. Whichever tool drafts it, a teacher should review and approve the rubric before marking starts.
-
-#### Why is rubric-based AI grading better than holistic AI grading?
-Holistic AI grading gives one overall score. Rubric-based AI grading breaks the score down by criterion, so each mark can be traced to a criterion and explained to the student.

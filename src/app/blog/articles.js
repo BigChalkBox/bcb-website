@@ -97,7 +97,7 @@ export const articles = [
             "answer sheet evaluation"
         ],
         "publishedAt": "2026-03-17",
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-19",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -173,7 +173,7 @@ export const articles = [
             "rubric marking"
         ],
         "publishedAt": "2026-03-18",
-        "updatedAt": "2026-12-08",
+        "updatedAt": "2026-12-09",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -248,7 +248,7 @@ export const articles = [
             "answer sheet evaluation"
         ],
         "publishedAt": "2026-03-20",
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-19",
         "readTime": "3 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -319,7 +319,7 @@ export const articles = [
             "answer sheet evaluation"
         ],
         "publishedAt": "2026-03-22",
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-24",
         "readTime": "3 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -394,7 +394,7 @@ export const articles = [
             "answer sheet evaluation"
         ],
         "publishedAt": "2026-03-26",
-        "updatedAt": "2026-12-08",
+        "updatedAt": "2026-12-24",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -469,7 +469,7 @@ export const articles = [
             "faculty review"
         ],
         "publishedAt": "2026-03-28",
-        "updatedAt": "2026-12-19",
+        "updatedAt": "2026-12-24",
         "readTime": "5 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -647,7 +647,7 @@ export const articles = [
             "answer sheet evaluation"
         ],
         "publishedAt": "2026-04-05",
-        "updatedAt": "2026-12-08",
+        "updatedAt": "2026-12-19",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -718,7 +718,7 @@ export const articles = [
             "audit log"
         ],
         "publishedAt": "2026-04-12",
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-18",
         "readTime": "3 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -876,7 +876,7 @@ export const articles = [
             "repeated questions"
         ],
         "publishedAt": "2026-04-10",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-15",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -952,7 +952,7 @@ export const articles = [
             "question mapping"
         ],
         "publishedAt": "2026-04-25",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-24",
         "readTime": "5 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -1036,7 +1036,7 @@ export const articles = [
             "evaluation consistency"
         ],
         "publishedAt": "2026-08-03",
-        "updatedAt": "2026-12-08",
+        "updatedAt": "2026-12-21",
         "readTime": "3 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -1597,7 +1597,7 @@ export const articles = [
         "metaTitle": "Question Paper Moderation Checklist: What to Check | BigChalkBox",
         "description": "A practical question paper moderation checklist: syllabus coverage, CO mapping, Bloom's balance, OR-choice parity, marks, and how to record the sign-off.",
         "publishedAt": "2026-12-07",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-21",
         "readTime": "10 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -1780,7 +1780,7 @@ export const articles = [
             "AI glossary"
         ],
         "publishedAt": "2026-06-03",
-        "updatedAt": "2026-12-07",
+        "updatedAt": "2026-12-24",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -2091,7 +2091,7 @@ export const articles = [
             "exam paper design"
         ],
         "publishedAt": "2026-12-21",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-24",
         "readTime": "2 min read",
         "author": {
             "name": "BigChalkBox Team",

@@ -4,6 +4,11 @@ import SiteHeader from '../../../components/shared/SiteHeader'
 import SiteFooter from '../../../components/shared/SiteFooter'
 import Calculator from './Calculator'
 import styles from './Calculator.module.css'
+import PageDates from '../../../components/shared/PageDates'
+
+// Last body edit per git history; bump UPDATED only when the visible body changes.
+const PUBLISHED = '2026-12-21'
+const UPDATED = '2026-12-21'
 
 const PAGE_URL = 'https://bigchalkbox.com/tools/co-po-attainment-calculator'
 const TITLE = 'CO-PO Attainment Calculator (Free, Online)'
@@ -23,6 +28,8 @@ const jsonLd = {
     '@graph': [
         {
             '@type': 'WebApplication',
+            datePublished: PUBLISHED,
+            dateModified: UPDATED,
             '@id': `${PAGE_URL}#app`,
             name: 'CO-PO Attainment Calculator',
             url: PAGE_URL,
@@ -53,6 +60,7 @@ export default function Page() {
             <main className={styles.page}>
                 <div className={styles.wrap}>
                     <h1 className={styles.h1}>CO-PO Attainment Calculator</h1>
+                    <PageDates published={PUBLISHED} updated={UPDATED} style={{ display: 'block', fontSize: '0.85rem', opacity: 0.75, margin: '0 0 1rem 0' }} />
                     <p className={styles.lead}>
                         This free calculator works out direct CO attainment, its 0 to 3 level, the blend with indirect (survey)
                         results and PO attainment from your CO-PO matrix. It uses the method in our{' '}

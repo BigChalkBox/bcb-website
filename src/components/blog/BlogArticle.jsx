@@ -5,6 +5,8 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import SiteHeader from '../shared/SiteHeader'
 import SiteFooter from '../shared/SiteFooter'
+import PageDates from '../shared/PageDates'
+import Tldr from './Tldr'
 
 const Reveal = ({ children, delay = 0, className = "" }) => (
     <motion.div
@@ -58,11 +60,7 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                                         <span style={{ fontSize: '0.85rem', color: 'var(--color-ink-soft)', marginBottom: '0.25rem' }}>{article.author.credentials}</span>
                                     )}
                                     <span style={{ fontSize: '0.85rem', color: 'var(--color-ink-soft)', fontWeight: 500 }}>
-                                        {new Date(article.publishedAt).toLocaleDateString('en-IN', {
-                                            day: 'numeric',
-                                            month: 'long',
-                                            year: 'numeric',
-                                        })}
+                                        <PageDates published={article.publishedAt} updated={article.updatedAt} />
                                     </span>
                                 </div>
                             </div>
@@ -73,6 +71,7 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                 {/* ==================== HERO ANSWER ==================== */}
                 <section style={{ padding: '0 0 4rem 0' }}>
                     <div style={{ maxWidth: '800px', margin: '0 auto', padding: '0 1.5rem' }}>
+                        <Tldr html={article.tldr} />
                         <Reveal>
                             <div style={{ background: 'var(--color-ink)', color: 'var(--color-cream)', padding: '2rem', borderRadius: '1rem' }}>
                                 <div style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--color-gold)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '1rem' }}>
