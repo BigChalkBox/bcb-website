@@ -28,6 +28,129 @@ An audit log of sign-ins, edits, sheet uploads and deletions, and every mark cha
 
 ## Official Blog Content for AI Knowledge Retrieval
 
+### How to Choose a Digital Evaluation System in India: A Buyer's Checklist
+URL: https://bigchalkbox.com/blog/best-exam-grading-software-india-2026
+Updated: 2026-12-29
+
+To choose a digital evaluation system, test it on your own scanned answer booklets before you sign. Check five things on that batch: handwriting and language coverage, marking against your rubric and OR-choice handling, examiner control with a record of every changed mark, the reports you file, and security; then compare price and capacity.
+
+#### What is a digital evaluation system?
+A digital evaluation system works on scanned answer booklets: the examiner or the software reads each answer on screen, marks it against a scheme or rubric, and the marks and reasons are recorded digitally instead of on paper.
+
+#### Is digital evaluation the same as onscreen marking?
+The terms overlap and vendors use them differently. In this article, onscreen marking means examiners mark scanned scripts on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does.
+
+#### Can a digital evaluation system handle OR-choice questions?
+It should, and you should test it. BigChalkBox's evaluation handles OR-choice questions. Ask any vendor to show how it applies the counting rule on your own paper.
+
+#### Who has the final say on marks?
+Faculty should. In BigChalkBox, faculty can change any mark and the first AI mark stays on record.
+
+#### How should we pilot a digital evaluation system?
+Scan the booklets of two or three of your own courses, including one paper with OR choices, have faculty mark a sample independently, and compare the differences before you decide.
+
+#### Does it work with scanned handwritten booklets in our usual format?
+BigChalkBox takes one PDF per student, uploaded in a batch. Check this against your own booklet format in a pilot.
+
+#### Is there a free pilot?
+BigChalkBox offers a free pilot to institutions.
+
+### Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
+URL: https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation
+Updated: 2026-12-29
+
+In onscreen marking, scanned answer booklets are marked on a screen instead of on paper, and the examiner still decides every mark. What changes is logistics and record-keeping: scripts stop travelling, and marks are recorded per question as they are entered.
+
+#### What is onscreen marking?
+Onscreen marking means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. The marks are recorded digitally against each question.
+
+#### Is onscreen marking the same as digital evaluation?
+The terms overlap and vendors use them differently. In this article, onscreen marking means the examiner marks every answer on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does.
+
+#### Does onscreen marking use AI?
+Not by definition. The examiner marks the answers; some products add AI assistance. Ask the vendor which one you are buying.
+
+#### What do I need before moving from manual to onscreen evaluation?
+Scanned booklets in a readable format, a way to allocate scripts to examiners, a way to record and check marks, a logged record of changes, and examiner training. Test these in a pilot on your own scripts.
+
+#### Does BigChalkBox offer onscreen marking?
+BigChalkBox's evaluation is AI-assisted: it reads scanned handwritten sheets and marks each answer against the rubric, and faculty can change any mark. The first AI mark stays on record.
+
+### CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
+URL: https://bigchalkbox.com/blog/co-po-mapping-examples
+Updated: 2026-12-29
+
+A CO-PO mapping is a matrix with one row per course outcome and one column per programme outcome, where each cell holds a strength such as 1, 2 or 3 (low, medium or high), or is left blank. Justify each number by what the course actually teaches and assesses for that outcome.
+
+#### What do 1, 2 and 3 mean in a CO-PO matrix?
+In this article, 1 means low, 2 medium and 3 high contribution of a course outcome to a programme outcome. Check the scale your accreditation documents use, and state the scale you use in the course file.
+
+#### How many course outcomes should a course have?
+This article gives no number. The count is your institution's choice; write as many as the course genuinely teaches and assesses.
+
+#### Can one course outcome map to several programme outcomes?
+Yes. Map a course outcome to every programme outcome it genuinely helps build, and keep one line of evidence for each entry, such as where it is taught and how it is assessed.
+
+#### Do I have to map every programme outcome in every course?
+No. A single course normally supports only some programme outcomes. Leave the others blank and make sure the whole programme covers all of them across its courses.
+
+#### What is a PSO and where does it go?
+A programme-specific outcome (PSO) is an outcome set for a particular programme. In a CO-PO-PSO matrix it is an extra column group beside the POs, mapped with the same 1, 2 or 3 scale.
+
+#### Does BigChalkBox generate CO-PO mapping?
+BigChalkBox provides CO-PO reports. They are built from the course outcomes and the CO-PO matrix your institution supplies, and show the CO-PO correlation matrix and attainment-style figures.
+
+### Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend
+URL: https://bigchalkbox.com/blog/direct-and-indirect-attainment
+Updated: 2026-12-29
+
+Direct attainment comes from marks on the assessments mapped to each course outcome. Indirect attainment comes from surveys, such as a course-exit survey, converted to the same 0 to 3 level; blend the two with a weighting your institution chooses and records.
+
+#### What is the difference between direct and indirect attainment?
+Direct attainment comes from student performance in assessments such as exams, assignments and labs. Indirect attainment comes from opinion, such as a course-exit survey or alumni and employer feedback.
+
+#### Is indirect attainment required?
+This article does not claim that it is. Check the document of the framework your programme follows, and record what you adopt.
+
+#### How do I convert a survey to a level?
+One simple way: count the share of respondents who agree (4 or 5 on a 1 to 5 scale) for each outcome, then convert that share to a 0 to 3 level using the same bands as direct attainment. This is a convention, so record the rule you use.
+
+#### What weights should I use for direct and indirect attainment?
+This article recommends no ratio. Choose the weights, fix them before the exam, record the date they were approved and keep them across cohorts.
+
+#### Can the survey change a weak result?
+In the arithmetic, yes: the more weight the survey gets, the more it moves the blend. That is why the weights must be fixed before the results are known.
+
+#### Does the Excel workbook calculate the blend?
+Yes. Enter the indirect level for each CO and the direct weight on the Setup sheet, and the CO_Result sheet returns the blended CO attainment.
+
+#### Does BigChalkBox generate CO-PO reports?
+BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
+
+### Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example
+URL: https://bigchalkbox.com/blog/question-paper-blueprint-template
+Updated: 2026-12-29
+
+A question paper blueprint template is three fill-in tables, for difficulty, Bloom's level and unit, and each table must total 100% of the marks. Fill it in before you choose questions, then tally the finished paper against it.
+
+#### What is a question paper blueprint?
+A question paper blueprint is a plan made before any question is written. It fixes the split of marks by difficulty, by Bloom's level and by unit, each totalling 100%.
+
+#### What should the easy, medium and hard split be?
+This article gives no figure. Decide the split with your course team, write it down before setting the paper, and apply it to every paper for the course.
+
+#### Do the shares have to total 100%?
+In this template, yes: each of the three splits totals 100% of the paper's marks. In BigChalkBox's blueprint, each split also totals 100%.
+
+#### Does a regulator require a blueprint?
+This article does not claim that one does. AICTE's 2018 policy describes using Bloom's levels to design and balance questions (pp.21-24); check current documents for what applies to your programme.
+
+#### Can I produce two versions of the paper from one blueprint?
+BigChalkBox can produce Set A and Set B.
+
+#### Does BigChalkBox build papers from a blueprint?
+Yes. You upload the syllabus, set the blueprint, review the per-question table, and review and approve each question.
+
 ### CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
 URL: https://bigchalkbox.com/blog/co-attainment-calculation-excel
 Updated: 2026-12-26
@@ -312,129 +435,6 @@ Scanned handwritten sheets are read and matched to the question. If a page is ha
 
 #### How is student data protected?
 BigChalkBox keeps an audit log of sign-ins, sheet uploads and deletions, and every mark change. Roles (COE, HOD, Faculty) carry set permissions, students see only their own results, and sheet links expire.
-
-### How to Choose a Digital Evaluation System in India: A Buyer's Checklist
-URL: https://bigchalkbox.com/blog/best-exam-grading-software-india-2026
-Updated: 2026-12-18
-
-A digital evaluation system scans handwritten answer booklets and lets examiners mark them on screen, with AI assistance in some products. To choose one, test five things on your own scripts: handwriting and language coverage, rubric and OR-choice handling, examiner control and audit trail, reports, and security. No ranking is possible without your own trial.
-
-#### What is a digital evaluation system?
-A digital evaluation system works on scanned answer booklets: the examiner or the software reads each answer on screen, marks it against a scheme or rubric, and the marks and reasons are recorded digitally instead of on paper.
-
-#### Is digital evaluation the same as onscreen marking?
-The terms overlap and vendors use them differently. In this article, onscreen marking means examiners mark scanned scripts on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does.
-
-#### Can a digital evaluation system handle OR-choice questions?
-It should, and you should test it. BigChalkBox's evaluation handles OR-choice questions. Ask any vendor to show how it applies the counting rule on your own paper.
-
-#### Who has the final say on marks?
-Faculty should. In BigChalkBox, faculty can change any mark and the first AI mark stays on record.
-
-#### How should we pilot a digital evaluation system?
-Scan the booklets of two or three of your own courses, including one paper with OR choices, have faculty mark a sample independently, and compare the differences before you decide.
-
-#### Does it work with scanned handwritten booklets in our usual format?
-BigChalkBox takes one PDF per student, uploaded in a batch. Check this against your own booklet format in a pilot.
-
-#### Is there a free pilot?
-BigChalkBox offers a free pilot to institutions.
-
-### Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
-URL: https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation
-Updated: 2026-12-18
-
-Onscreen marking (OSM) means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. Manual evaluation means marking the physical booklet by hand. OSM changes where marks are recorded and checked, not who judges the answer. To compare them, look at the workflow, the record, review and security, and test on your own scripts.
-
-#### What is onscreen marking?
-Onscreen marking means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. The marks are recorded digitally against each question.
-
-#### Is onscreen marking the same as digital evaluation?
-The terms overlap and vendors use them differently. In this article, onscreen marking means the examiner marks every answer on screen, and AI-assisted evaluation means software proposes marks for faculty to review. Ask each vendor what its product does.
-
-#### Does onscreen marking use AI?
-Not by definition. The examiner marks the answers; some products add AI assistance. Ask the vendor which one you are buying.
-
-#### What do I need before moving from manual to onscreen evaluation?
-Scanned booklets in a readable format, a way to allocate scripts to examiners, a way to record and check marks, a logged record of changes, and examiner training. Test these in a pilot on your own scripts.
-
-#### Does BigChalkBox offer onscreen marking?
-BigChalkBox's evaluation is AI-assisted: it reads scanned handwritten sheets and marks each answer against the rubric, and faculty can change any mark. The first AI mark stays on record.
-
-### CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
-URL: https://bigchalkbox.com/blog/co-po-mapping-examples
-Updated: 2026-12-15
-
-A CO-PO mapping is a table that links each course outcome (CO) to the programme outcomes (POs) it helps build, with a strength such as 1 (low), 2 (medium) or 3 (high). Below are four example matrices for different courses, plus a method to justify each entry. Check the scale your accreditation documents use.
-
-#### What do 1, 2 and 3 mean in a CO-PO matrix?
-In this article, 1 means low, 2 medium and 3 high contribution of a course outcome to a programme outcome. Check the scale your accreditation documents use, and state the scale you use in the course file.
-
-#### How many course outcomes should a course have?
-This article gives no number. The count is your institution's choice; write as many as the course genuinely teaches and assesses.
-
-#### Can one course outcome map to several programme outcomes?
-Yes. Map a course outcome to every programme outcome it genuinely helps build, and keep one line of evidence for each entry, such as where it is taught and how it is assessed.
-
-#### Do I have to map every programme outcome in every course?
-No. A single course normally supports only some programme outcomes. Leave the others blank and make sure the whole programme covers all of them across its courses.
-
-#### What is a PSO and where does it go?
-A programme-specific outcome (PSO) is an outcome set for a particular programme. In a CO-PO-PSO matrix it is an extra column group beside the POs, mapped with the same 1, 2 or 3 scale.
-
-#### Does BigChalkBox generate CO-PO mapping?
-BigChalkBox provides CO-PO reports. They are built from the course outcomes and the CO-PO matrix your institution supplies, and show the CO-PO correlation matrix and attainment-style figures.
-
-### Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend
-URL: https://bigchalkbox.com/blog/direct-and-indirect-attainment
-Updated: 2026-12-15
-
-Direct attainment of a course outcome is measured from what students did in assessments such as exams, assignments and labs. Indirect attainment is measured from what students or others say, for example in a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.
-
-#### What is the difference between direct and indirect attainment?
-Direct attainment comes from student performance in assessments such as exams, assignments and labs. Indirect attainment comes from opinion, such as a course-exit survey or alumni and employer feedback.
-
-#### Is indirect attainment required?
-This article does not claim that it is. Check the document of the framework your programme follows, and record what you adopt.
-
-#### How do I convert a survey to a level?
-One simple way: count the share of respondents who agree (4 or 5 on a 1 to 5 scale) for each outcome, then convert that share to a 0 to 3 level using the same bands as direct attainment. This is a convention, so record the rule you use.
-
-#### What weights should I use for direct and indirect attainment?
-This article recommends no ratio. Choose the weights, fix them before the exam, record the date they were approved and keep them across cohorts.
-
-#### Can the survey change a weak result?
-In the arithmetic, yes: the more weight the survey gets, the more it moves the blend. That is why the weights must be fixed before the results are known.
-
-#### Does the Excel workbook calculate the blend?
-Yes. Enter the indirect level for each CO and the direct weight on the Setup sheet, and the CO_Result sheet returns the blended CO attainment.
-
-#### Does BigChalkBox generate CO-PO reports?
-BigChalkBox provides CO-PO reports built from the outcomes and matrix an institution supplies. The Excel file is free and separate.
-
-### Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example
-URL: https://bigchalkbox.com/blog/question-paper-blueprint-template
-Updated: 2026-12-15
-
-A question paper blueprint is a plan made before any question is written. It fixes three splits, each totalling 100%: easy, medium and hard; the Bloom's levels; and the share of marks per unit. Use the copyable tables below, fill them with your own numbers, then check the finished paper against them.
-
-#### What is a question paper blueprint?
-A question paper blueprint is a plan made before any question is written. It fixes the split of marks by difficulty, by Bloom's level and by unit, each totalling 100%.
-
-#### What should the easy, medium and hard split be?
-This article gives no figure. Decide the split with your course team, write it down before setting the paper, and apply it to every paper for the course.
-
-#### Do the shares have to total 100%?
-In this template, yes: each of the three splits totals 100% of the paper's marks. In BigChalkBox's blueprint, each split also totals 100%.
-
-#### Does a regulator require a blueprint?
-This article does not claim that one does. AICTE's 2018 policy describes using Bloom's levels to design and balance questions (pp.21-24); check current documents for what applies to your programme.
-
-#### Can I produce two versions of the paper from one blueprint?
-BigChalkBox can produce Set A and Set B.
-
-#### Does BigChalkBox build papers from a blueprint?
-Yes. You upload the syllabus, set the blueprint, review the per-question table, and review and approve each question.
 
 ### AI Grading vs Manual Grading: What Changes for Faculty
 URL: https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading

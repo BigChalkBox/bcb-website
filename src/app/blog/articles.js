@@ -556,13 +556,13 @@ export const articles = [
             "buyer's checklist"
         ],
         "publishedAt": "2026-03-30",
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-29",
         "readTime": "7 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "A digital evaluation system scans handwritten answer booklets and lets examiners mark them on screen, with AI assistance in some products. To choose one, test five things on your own scripts: handwriting and language coverage, rubric and OR-choice handling, examiner control and audit trail, reports, and security. No ranking is possible without your own trial.",
+        "heroAnswer": "To choose a digital evaluation system, test it on your own scanned answer booklets before you sign. Check five things on that batch: handwriting and language coverage, marking against your rubric and OR-choice handling, examiner control with a record of every changed mark, the reports you file, and security; then compare price and capacity.",
         "sections": [
             {
                 "heading": "What does \"digital evaluation\" mean, and how is it different from OMR and manual marking?",
@@ -793,13 +793,13 @@ export const articles = [
             "answer script evaluation"
         ],
         "publishedAt": "2026-12-18",
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-29",
         "readTime": "6 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "Onscreen marking (OSM) means examiners mark scanned answer scripts on a screen instead of marking the paper booklet. Manual evaluation means marking the physical booklet by hand. OSM changes where marks are recorded and checked, not who judges the answer. To compare them, look at the workflow, the record, review and security, and test on your own scripts.",
+        "heroAnswer": "In onscreen marking, scanned answer booklets are marked on a screen instead of on paper, and the examiner still decides every mark. What changes is logistics and record-keeping: scripts stop travelling, and marks are recorded per question as they are entered.",
         "sections": [
             {
                 "heading": "What is onscreen marking?",
@@ -1311,13 +1311,13 @@ export const articles = [
             "PSO"
         ],
         "publishedAt": "2026-12-15",
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-29",
         "readTime": "9 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "A CO-PO mapping is a table that links each course outcome (CO) to the programme outcomes (POs) it helps build, with a strength such as 1 (low), 2 (medium) or 3 (high). Below are four example matrices for different courses, plus a method to justify each entry. Check the scale your accreditation documents use.",
+        "heroAnswer": "A CO-PO mapping is a matrix with one row per course outcome and one column per programme outcome, where each cell holds a strength such as 1, 2 or 3 (low, medium or high), or is left blank. Justify each number by what the course actually teaches and assesses for that outcome.",
         "sections": [
             {
                 "heading": "What is a CO-PO mapping, and why does every course file need one?",
@@ -1506,13 +1506,13 @@ export const articles = [
             "OBE"
         ],
         "publishedAt": "2026-12-15",
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-29",
         "readTime": "7 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "Direct attainment of a course outcome is measured from what students did in assessments such as exams, assignments and labs. Indirect attainment is measured from what students or others say, for example in a course-exit survey. Convert survey answers to the same 0 to 3 scale as the direct result, blend with weights you fix in advance, and record them.",
+        "heroAnswer": "Direct attainment comes from marks on the assessments mapped to each course outcome. Indirect attainment comes from surveys, such as a course-exit survey, converted to the same 0 to 3 level; blend the two with a weighting your institution chooses and records.",
         "sections": [
             {
                 "heading": "",
@@ -1701,13 +1701,13 @@ export const articles = [
             "unit weightage"
         ],
         "publishedAt": "2026-12-15",
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-29",
         "readTime": "7 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "A question paper blueprint is a plan made before any question is written. It fixes three splits, each totalling 100%: easy, medium and hard; the Bloom's levels; and the share of marks per unit. Use the copyable tables below, fill them with your own numbers, then check the finished paper against them.",
+        "heroAnswer": "A question paper blueprint template is three fill-in tables, for difficulty, Bloom's level and unit, and each table must total 100% of the marks. Fill it in before you choose questions, then tally the finished paper against it.",
         "sections": [
             {
                 "heading": "What goes into a blueprint?",
