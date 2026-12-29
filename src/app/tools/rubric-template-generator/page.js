@@ -4,6 +4,11 @@ import SiteHeader from '../../../components/shared/SiteHeader'
 import SiteFooter from '../../../components/shared/SiteFooter'
 import RubricGenerator from './RubricGenerator'
 import styles from '../co-po-attainment-calculator/Calculator.module.css'
+import PageDates from '../../../components/shared/PageDates'
+
+// Last body edit per git history; bump UPDATED only when the visible body changes.
+const PUBLISHED = '2026-12-21'
+const UPDATED = '2026-12-21'
 
 const PAGE_URL = 'https://bigchalkbox.com/tools/rubric-template-generator'
 const TITLE = 'Rubric Template Generator (Free, Printable)'
@@ -23,6 +28,8 @@ const jsonLd = {
     '@graph': [
         {
             '@type': 'WebApplication',
+            datePublished: PUBLISHED,
+            dateModified: UPDATED,
             '@id': `${PAGE_URL}#app`,
             name: 'Rubric Template Generator',
             url: PAGE_URL,
@@ -53,6 +60,7 @@ export default function Page() {
             <main className={styles.page}>
                 <div className={styles.wrap}>
                     <h1 className={styles.h1}>Rubric Template Generator</h1>
+                    <PageDates published={PUBLISHED} updated={UPDATED} style={{ display: 'block', fontSize: '0.85rem', opacity: 0.75, margin: '0 0 1rem 0' }} />
                     <p className={styles.lead}>
                         This free generator builds a marking rubric for one question: each criterion, what earns its marks, what a
                         partly correct answer earns and the marks. It checks that the criteria add up to the question total. Print

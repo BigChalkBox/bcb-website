@@ -4,6 +4,11 @@ import SiteHeader from '../../../components/shared/SiteHeader'
 import SiteFooter from '../../../components/shared/SiteFooter'
 import BlueprintBuilder from './BlueprintBuilder'
 import styles from '../co-po-attainment-calculator/Calculator.module.css'
+import PageDates from '../../../components/shared/PageDates'
+
+// Last body edit per git history; bump UPDATED only when the visible body changes.
+const PUBLISHED = '2026-12-21'
+const UPDATED = '2026-12-21'
 
 const PAGE_URL = 'https://bigchalkbox.com/tools/question-paper-blueprint-builder'
 const TITLE = 'Question Paper Blueprint Builder (Free, Printable)'
@@ -23,6 +28,8 @@ const jsonLd = {
     '@graph': [
         {
             '@type': 'WebApplication',
+            datePublished: PUBLISHED,
+            dateModified: UPDATED,
             '@id': `${PAGE_URL}#app`,
             name: 'Question Paper Blueprint Builder',
             url: PAGE_URL,
@@ -53,6 +60,7 @@ export default function Page() {
             <main className={styles.page}>
                 <div className={styles.wrap}>
                     <h1 className={styles.h1}>Question Paper Blueprint Builder</h1>
+                    <PageDates published={PUBLISHED} updated={UPDATED} style={{ display: 'block', fontSize: '0.85rem', opacity: 0.75, margin: '0 0 1rem 0' }} />
                     <p className={styles.lead}>
                         This free builder sets the three splits of a question paper blueprint: difficulty, Bloom&apos;s level and unit.
                         It checks that each split totals 100% and turns each share into marks. Tag the questions of a finished paper
