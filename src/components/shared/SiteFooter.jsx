@@ -16,7 +16,7 @@ export default function SiteFooter() {
     const statsInView = useInView(statsRef, { once: true, margin: "-100px" })
 
     const fadeUp = {
-        hidden: { opacity: 0, y: 30 },
+        hidden: { y: 30 },
         visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } }
     }
 
@@ -135,6 +135,7 @@ export default function SiteFooter() {
                                     <span className="ft-live-badge">Live</span>
                                 </Link>
                             </li>
+                            <li><Link href="/products/reports">Reports</Link></li>
                         </ul>
                     </div>
 

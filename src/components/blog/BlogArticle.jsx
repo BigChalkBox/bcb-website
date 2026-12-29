@@ -10,7 +10,7 @@ import Tldr from './Tldr'
 
 const Reveal = ({ children, delay = 0, className = "" }) => (
     <motion.div
-        initial={{ opacity: 0, y: 40 }}
+        initial={{ y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay, ease: [0.16, 1, 0.3, 1] }}
         viewport={{ once: true, margin: "-60px" }}
@@ -28,11 +28,12 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
             <SiteHeader />
 
             <main>
+                <article>
                 {/* ==================== ARTICLE HERO ==================== */}
                 <section style={{ paddingTop: '10rem', paddingBottom: '4rem', position: 'relative', overflow: 'hidden' }}>
                     <div aria-hidden style={{ position: 'absolute', inset: 0, backgroundImage: 'radial-gradient(circle, rgba(20,90,56,0.06) 1.5px, transparent 1.5px)', backgroundSize: '36px 36px', maskImage: 'radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%)', WebkitMaskImage: 'radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%)' }} />
                     <div style={{ maxWidth: '800px', margin: '0 auto', padding: '0 1.5rem', position: 'relative', zIndex: 2 }}>
-                        <Reveal>
+                        <div>
                             <nav style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', fontWeight: 600, color: 'var(--color-ink-soft)', marginBottom: '3rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                                 <Link href="/" style={{ color: 'inherit', textDecoration: 'none', transition: 'color 0.2s' }}>Home</Link>
                                 <span style={{ opacity: 0.5 }}>/</span>
@@ -40,15 +41,15 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                                 <span style={{ opacity: 0.5 }}>/</span>
                                 <span style={{ color: 'var(--color-gold)' }}>{article.category}</span>
                             </nav>
-                        </Reveal>
+                        </div>
 
-                        <Reveal delay={0.1}>
+                        <div>
                             <h1 style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(2.5rem, 5vw, 4rem)', fontWeight: 700, lineHeight: 1.05, letterSpacing: '-0.03em', marginBottom: '1.5rem' }}>
                                 {article.title}
                             </h1>
-                        </Reveal>
+                        </div>
 
-                        <Reveal delay={0.2}>
+                        <div>
                             <p style={{ fontSize: '1.25rem', color: 'var(--color-ink-soft)', fontWeight: 500, lineHeight: 1.7, margin: '0 0 3rem 0' }}>
                                 {article.description}
                             </p>
@@ -64,7 +65,7 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                                     </span>
                                 </div>
                             </div>
-                        </Reveal>
+                        </div>
                     </div>
                 </section>
 
@@ -196,6 +197,8 @@ export default function BlogArticle({ article, relatedArticles = [] }) {
                         </div>
                     </div>
                 </section>
+
+                </article>
 
                 {/* ==================== RELATED ==================== */}
                 {relatedArticles.length > 0 && (

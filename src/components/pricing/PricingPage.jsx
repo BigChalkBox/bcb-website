@@ -6,10 +6,11 @@ import { motion } from 'framer-motion'
 import SiteHeader from '../shared/SiteHeader'
 import SiteFooter from '../shared/SiteFooter'
 import './PricingPage.css'
+import QuickAnswers from '../shared/QuickAnswers'
 
 const FadeIn = ({ children, delay = 0, className = "" }) => (
     <motion.div
-        initial={{ opacity: 0, y: 40 }}
+        initial={{ y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
         viewport={{ once: true, margin: "-100px" }}
@@ -89,7 +90,7 @@ export default function PricingPage() {
                     {/* ==================== HERO ==================== */}
                     <section className="pp-hero">
                         <div className="pp-container">
-                            <FadeIn>
+                            <div>
                                 <span className="pp-badge">AI Assessment Suite</span>
                                 <h1 className="pp-hero-title">
                                     Simple, modular <span className="accent">pricing.</span>
@@ -97,9 +98,13 @@ export default function PricingPage() {
                                 <p className="pp-hero-sub">
                                     Only pay for the products you need. No complicated tiers.
                                 </p>
-                            </FadeIn>
+                            </div>
                         </div>
                     </section>
+
+      <QuickAnswers items={[
+        ["What is the price of exam checking software for universities in India?", "BigChalkBox prices answer sheet evaluation in INR by package and institution size, with a custom quote on request. Question paper generation and moderation are each listed at ₹400 + GST per paper. A free pilot is offered to institutions."],
+      ]} />
 
                     {/* ==================== PRICING PRODUCTS (MINIMALIST) ==================== */}
                     <section className="pp-container">

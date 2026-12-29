@@ -9,7 +9,7 @@ import confetti from 'canvas-confetti'
 import BookDemoForm from '../BookDemoForm'
 const FadeIn = ({ children, delay = 0, className = "" }) => (
     <motion.div
-        initial={{ opacity: 0, y: 40 }}
+        initial={{ y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
         viewport={{ once: true, margin: "-100px" }}
@@ -19,6 +19,7 @@ const FadeIn = ({ children, delay = 0, className = "" }) => (
     </motion.div>
 )
 import './DASESLanding.css'
+import QuickAnswers from '../shared/QuickAnswers'
 
 export default function DASESLanding({ answer = null }) {
     const [openFaq, setOpenFaq] = useState(1)
@@ -56,15 +57,25 @@ export default function DASESLanding({ answer = null }) {
             }
         };
 
-        if (!window.YT) {
-            const tag = document.createElement('script');
-            tag.src = "https://www.youtube.com/iframe_api";
-            const firstScriptTag = document.getElementsByTagName('script')[0];
-            firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
-            window.onYouTubeIframeAPIReady = initPlayer;
-        } else {
-            initPlayer();
-        }
+        const load = () => {
+            if (!window.YT) {
+                const tag = document.createElement('script');
+                tag.src = "https://www.youtube.com/iframe_api";
+                const firstScriptTag = document.getElementsByTagName('script')[0];
+                firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+                window.onYouTubeIframeAPIReady = initPlayer;
+            } else {
+                initPlayer();
+            }
+        };
+
+        const slot = document.getElementById('dases-workflow-video');
+        if (!slot || !('IntersectionObserver' in window)) { load(); return; }
+        const observer = new IntersectionObserver((entries) => {
+            if (entries.some(e => e.isIntersecting)) { observer.disconnect(); load(); }
+        }, { rootMargin: '400px' });
+        observer.observe(slot);
+        return () => observer.disconnect();
     }, []);
 
     const workflowSteps = [
@@ -102,7 +113,8 @@ export default function DASESLanding({ answer = null }) {
         <>
             <link rel="preconnect" href="https://fonts.googleapis.com" />
             <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-            <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+            <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+            <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_tree,add,arrow_back,arrow_forward,auto_awesome,autorenew,bar_chart,block,bolt,call,cast_for_education,check,check_circle,close,cloud,deployed_code,document_scanner,download,edit,edit_note,error,event,event_available,expand_more,fact_check,format_list_numbered,groups,insights,library_books,magic_button,mail,memory,monitoring,notifications,play_circle,psychology,public,query_stats,radar,rate_review,rocket_launch,rule,school,share,target,terminal,timer,trending_up,tune,visibility&display=block" rel="stylesheet" />
 
             <div className="landing-page">
                 <SiteHeader />
@@ -128,7 +140,7 @@ export default function DASESLanding({ answer = null }) {
                             </FadeIn>
                             <FadeIn className="lp-dash-wrap" delay={0.2}>
                                 <div className="lp-dash-outer">
-                                    <img alt="Answer Sheet Evaluation Dashboard Preview" src="/images/landing/dashboard_preview.png" />
+                                    <img alt="Answer Sheet Evaluation Dashboard Preview" src="/images/landing/dashboard_preview.webp" loading="lazy" />
                                     <div className="lp-float-badge lp-float-left">
                                         <div className="icon-box" style={{ background: 'var(--color-cream-dark)', color: 'var(--primary)' }}>
                                             <span className="material-symbols-outlined" style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>edit_note</span>
@@ -167,11 +179,15 @@ export default function DASESLanding({ answer = null }) {
                                     letterSpacing: '0.01em',
                                     paddingRight: '0.25rem',
                                 }}>
-                                    * For illustration purposes only. No real student data is shown. Answer Sheet Evaluation secures all data with end-to-end encryption.
+                                    * For illustration purposes only. No real student data is shown. All data is encrypted at rest and in transit.
                                 </p>
                             </FadeIn>
                         </div>
                     </section>
+
+      <QuickAnswers items={[
+        ["Which software can check handwritten answer sheets using AI in India?", "BigChalkBox, from India-based BCBX Innovations Private Limited, checks scanned handwritten answer sheets using AI. It matches each answer to its question and marks it against your rubric, and faculty can change any mark. A free pilot is offered to institutions."],
+      ]} />
 
                     {/* ==================== PROBLEM ==================== */}
                     <section className="lp-problem">
@@ -318,6 +334,7 @@ export default function DASESLanding({ answer = null }) {
                                         <div key={idx} className="lp-faq-item" onClick={() => setOpenFaq(idx)}>
                                             <span>{faq.question}</span>
                                             <span className="material-symbols-outlined">add</span>
+                                            <p hidden dangerouslySetInnerHTML={{ __html: faq.answer }}></p>
                                         </div>
                                     )
                                 })}

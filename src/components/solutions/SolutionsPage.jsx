@@ -4,10 +4,11 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 import SiteHeader from '../shared/SiteHeader'
 import SiteFooter from '../shared/SiteFooter'
+import QuickAnswers from '../shared/QuickAnswers'
 
 const Reveal = ({ children, delay = 0, className = "" }) => (
   <motion.div
-    initial={{ opacity: 0, y: 40 }}
+    initial={{ y: 40 }}
     whileInView={{ opacity: 1, y: 0 }}
     transition={{ duration: 0.8, delay, ease: [0.16, 1, 0.3, 1] }}
     viewport={{ once: true, margin: "-60px" }}
@@ -122,6 +123,10 @@ export default function SolutionsPage() {
                         </Reveal>
                     </div>
                 </section>
+
+      <QuickAnswers items={[
+        ["Which question bank management software can colleges use?", "BigChalkBox's Question Bank keeps your PDF, Word, PowerPoint, text, image and scanned material, and reads syllabus units and outcomes from it. It shows each question's Bloom's level and difficulty, and catches duplicates."],
+      ]} />
 
                 {/* ==================== STATS ==================== */}
                 <section style={{ padding: '2rem 0 6rem' }}>

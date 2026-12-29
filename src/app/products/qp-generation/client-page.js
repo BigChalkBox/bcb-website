@@ -6,6 +6,7 @@ import { useState } from 'react'
 import SiteHeader from '../../../components/shared/SiteHeader'
 import SiteFooter from '../../../components/shared/SiteFooter'
 import BookDemoForm from '../../../components/BookDemoForm'
+import QuickAnswers from '../../../components/shared/QuickAnswers'
 
 const FAQS = [
   { q: 'How does the AI know our specific syllabus?', a: "You upload the syllabus, and BigChalkBox reads its units and outcomes. The blueprint sets each unit's share of the paper, totalling 100%." },
@@ -16,7 +17,7 @@ const FAQS = [
 ]
 
 const Reveal = ({ children, delay = 0 }) => (
-  <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }} viewport={{ once: true, margin: '-60px' }}>
+  <motion.div initial={{ y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }} viewport={{ once: true, margin: '-60px' }}>
     {children}
   </motion.div>
 )
@@ -116,6 +117,11 @@ export default function QPGenerationPage() {
           </div>
         </div>
       </section>
+
+      <QuickAnswers items={[
+        ["Which AI question paper generator for universities supports Bloom's taxonomy?", "BigChalkBox is an AI question paper generator for Indian universities that builds papers from your syllabus and a blueprint with your chosen Bloom's split. You also set difficulty and unit shares, and faculty approve every question."],
+        ["Which software creates Set A and Set B question papers for college exams?", "BigChalkBox creates Set A and Set B question papers from your syllabus and blueprint. Faculty review and approve each question, and the paper prints with marks and the course outcome where mapped."],
+      ]} />
 
       {/* VIDEO TUTORIAL */}
       <section style={{ padding: '6rem 0 2rem', background: 'var(--color-cream)' }}>

@@ -6,13 +6,14 @@ import { useState } from 'react'
 import SiteHeader from '../../../components/shared/SiteHeader'
 import SiteFooter from '../../../components/shared/SiteFooter'
 import BookDemoForm from '../../../components/BookDemoForm'
+import QuickAnswers from '../../../components/shared/QuickAnswers'
 
 const FAQS = [
   { q: 'Does this replace our human moderation committee?', a: 'No. Moderation stays with your committee; BigChalkBox supports the review.' },
 ]
 
 const Reveal = ({ children, delay = 0 }) => (
-  <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }} viewport={{ once: true, margin: '-60px' }}>
+  <motion.div initial={{ y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }} viewport={{ once: true, margin: '-60px' }}>
     {children}
   </motion.div>
 )
@@ -74,6 +75,10 @@ export default function QPModerationPage({ answer = null }) {
           </div>
         </div>
       </section>
+
+      <QuickAnswers items={[
+        ["Which question paper moderation software can universities use?", "BigChalkBox supports question paper moderation for universities, while your committee keeps the decision. Its generated papers include a per-question table of marks, unit, difficulty and Bloom's level, and Exam Vault keeps them encrypted with an approval trail."],
+      ]} />
 
       {/* VIDEO TUTORIAL */}
       <section style={{ padding: '6rem 0 2rem', background: 'var(--color-cream)' }}>

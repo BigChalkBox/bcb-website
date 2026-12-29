@@ -58,10 +58,6 @@ export const metadata = {
   },
 
   alternates: {
-    canonical: 'https://bigchalkbox.com',
-    languages: {
-      'en-IN': 'https://bigchalkbox.com',
-    },
     types: {
       'application/rss+xml': 'https://bigchalkbox.com/rss.xml',
     },
@@ -91,9 +87,10 @@ export default function RootLayout({ children }) {
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&display=swap"
           rel="stylesheet"
         />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=account_tree,add,arrow_back,arrow_forward,auto_awesome,autorenew,bar_chart,block,bolt,call,cast_for_education,check,check_circle,close,cloud,deployed_code,document_scanner,download,edit,edit_note,error,event,event_available,expand_more,fact_check,format_list_numbered,groups,insights,library_books,magic_button,mail,memory,monitoring,notifications,play_circle,psychology,public,query_stats,radar,rate_review,rocket_launch,rule,school,share,target,terminal,timer,trending_up,tune,visibility&display=block" rel="stylesheet" />
       </head>
       <body>
         <SmoothScroll>

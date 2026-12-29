@@ -1,0 +1,7 @@
+# The site is served from bigchalkbox.com; send the old Netlify address there.
+# Deploy previews are on other hostnames and are not affected.
+[[redirects]]
+  from = "https://funny-trifle-8a42d1.netlify.app/*"
+  to = "https://bigchalkbox.com/:splat"
+  status = 301
+  force = true

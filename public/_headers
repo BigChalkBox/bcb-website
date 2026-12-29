@@ -1,0 +1,29 @@
+/pitch
+  X-Robots-Tag: noindex
+
+/pitch-deck
+  X-Robots-Tag: noindex
+
+/pitch-deck.backup
+  X-Robots-Tag: noindex
+
+/generation
+  X-Robots-Tag: noindex
+
+/professor-deck
+  X-Robots-Tag: noindex
+
+/university-source
+  X-Robots-Tag: noindex
+
+/sample-evaluation-report
+  X-Robots-Tag: noindex
+
+/samples/*
+  X-Robots-Tag: noindex
+
+/reports/sample-evaluation-report.pdf
+  X-Robots-Tag: noindex
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

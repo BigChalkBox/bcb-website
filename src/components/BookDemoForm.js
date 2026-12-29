@@ -81,6 +81,7 @@ export default function BookDemoForm() {
                                         <div className="lp-select-wrap">
                                             <select id="demo-role" name="role">
                                                 <option>Select Role</option>
+                                                <option>Controller of Examinations</option>
                                                 <option>Faculty</option>
                                                 <option>HOD / Dean</option>
                                                 <option>Administrator</option>
@@ -114,7 +115,7 @@ export default function BookDemoForm() {
                     </div>
                     <div className="lp-contact-dark">
                         <div className="bg-map">
-                            <img alt="World Map background" src="/images/landing/world_map.png" />
+                            <img alt="World Map background" src="/images/landing/world_map.webp" loading="lazy" />
                         </div>
                         <div style={{ position: 'relative', zIndex: 1 }}>
                             <h3>Have questions? Reach out directly.</h3>

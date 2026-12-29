@@ -91,7 +91,7 @@ export const articles = [
             "rubric marking"
         ],
         "publishedAt": "2026-03-18",
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-29",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -99,6 +99,10 @@ export const articles = [
         },
         "heroAnswer": "If you are looking for a Gradescope alternative for Indian university exams, check how a tool handles handwritten booklets, OR-choice questions, rubric-based marking, faculty control and reports. BigChalkBox's evaluation reads scanned handwritten sheets, handles OR-choice questions, marks against the rubric criterion by criterion, and lets faculty change any mark.",
         "sections": [
+            {
+                "heading": "What is a Gradescope alternative for Indian universities?",
+                "content": "<p>BigChalkBox is a Gradescope alternative for Indian universities that marks scanned handwritten answer sheets against your rubric and handles OR-choice questions. Test any tool, including this one, on your own papers, rubrics and reports before choosing.</p>"
+            },
             {
                 "heading": "",
                 "content": "<p>Indian university exams use handwritten booklets and OR-choice questions. <a href=\"/products/dases\">BigChalkBox&#39;s evaluation</a> is built for this: scanned handwritten sheets are read, matched to each question and marked against the rubric, criterion by criterion; OR-choice questions are handled; and faculty can change any mark.</p>"
@@ -483,6 +487,10 @@ export const articles = [
         "heroAnswer": "To choose a digital evaluation system, test it on your own scanned answer booklets before you sign. Check five things on that batch: handwriting and language coverage, marking against your rubric and OR-choice handling, examiner control with a record of every changed mark, the reports you file, and security; then compare price and capacity.",
         "sections": [
             {
+                "heading": "What is the best AI answer sheet evaluation software for colleges in India?",
+                "content": "<p>No single tool is best for every college, so test each on 100 to 200 answer sheets your faculty have already marked. BigChalkBox, one option, marks scanned handwritten sheets against your rubric and offers institutions a free pilot.</p>"
+            },
+            {
                 "heading": "What does \"digital evaluation\" mean, and how is it different from OMR and manual marking?",
                 "content": "<p>Digital evaluation works on scanned answer booklets. The scripts are read on screen, marked against a scheme or rubric, and the marks are recorded digitally instead of on paper. This article uses the term for the whole category; vendors use other names for parts of it, so ask each one what exactly its product covers.</p>\n<table>\n<thead>\n<tr>\n<th>Approach</th>\n<th>Who marks</th>\n<th>What it handles</th>\n<th>What to verify</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>OMR (optical mark recognition)</td>\n<td>Software reads bubbles</td>\n<td>Multiple-choice only; it cannot mark descriptive answers</td>\n<td>Whether descriptive papers stay manual</td>\n</tr>\n<tr>\n<td>Manual marking with scanning (onscreen marking)</td>\n<td>Examiners, on screen</td>\n<td>Descriptive answers, marked by people</td>\n<td>How marks are recorded, reviewed and audited</td>\n</tr>\n<tr>\n<td>AI-assisted evaluation</td>\n<td>Software proposes marks against a rubric; faculty review</td>\n<td>Descriptive handwritten answers</td>\n<td>Handwriting coverage, rubric handling, examiner override and record</td>\n</tr>\n</tbody></table>\n<p>These are categories, not vendors. No product is named or ranked here.</p>"
             },
@@ -662,7 +670,7 @@ export const articles = [
             "audit log"
         ],
         "publishedAt": "2026-04-12",
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-29",
         "readTime": "3 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -670,6 +678,10 @@ export const articles = [
         },
         "heroAnswer": "To manage answer sheet evaluation at scale, move the work from paper to scans. With BigChalkBox's evaluation, each sheet is scanned as one PDF per student and uploaded in a batch, each answer is marked against the rubric, criterion by criterion, and faculty can change any mark.",
         "sections": [
+            {
+                "heading": "How can universities evaluate descriptive answer sheets faster?",
+                "content": "<p>Scan each student&#39;s booklet into one PDF, upload the batch, and let AI do the first marking against your rubric. Faculty then review the marks and reasons on the scan instead of marking from scratch.</p>"
+            },
             {
                 "heading": "Why does scale break paper evaluation?",
                 "content": "<p>A large university&#39;s end-semester cycle can produce a very large number of handwritten scripts. Physical booklets can be damaged or misplaced in transit, and central evaluation means travel for faculty. Digitising the scripts removes most of this handling.</p>"
@@ -746,6 +758,10 @@ export const articles = [
         "heroAnswer": "In onscreen marking, scanned answer booklets are marked on a screen instead of on paper, and the examiner still decides every mark. What changes is logistics and record-keeping: scripts stop travelling, and marks are recorded per question as they are entered.",
         "sections": [
             {
+                "heading": "Onscreen marking vs manual evaluation: what is the difference for universities?",
+                "content": "<p>In manual evaluation, examiners mark physical booklets and totals are added by hand; in onscreen marking, they read scans on screen and the system adds totals. The examiner still makes the judgement in both, so check scan quality before adopting onscreen marking.</p>"
+            },
+            {
                 "heading": "What is onscreen marking?",
                 "content": "<p>In onscreen marking, answer booklets are scanned, and an examiner reads each script on a screen and enters marks there. The marks are recorded digitally against each question. The examiner still makes the judgement; the system holds the script, the marks and the record. Vendors and institutions use several names for this, such as digital evaluation or onscreen evaluation, so ask each vendor exactly what its product covers.</p>"
             },
@@ -820,7 +836,7 @@ export const articles = [
             "repeated questions"
         ],
         "publishedAt": "2026-04-10",
-        "updatedAt": "2026-12-15",
+        "updatedAt": "2026-12-29",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -828,6 +844,10 @@ export const articles = [
         },
         "heroAnswer": "To generate a question paper from a syllabus, upload the syllabus, set a blueprint (easy, medium and hard split, Bloom's levels and a share per unit, each totalling 100%), review the per-question table, and approve each question. A paper can also be produced as Set A and Set B.",
         "sections": [
+            {
+                "heading": "How do you generate question papers from a syllabus and blueprint automatically?",
+                "content": "<p>Upload the syllabus and set a blueprint with difficulty, Bloom&#39;s level and unit splits, each totalling 100%. Then review the per-question table, approve each question and produce the paper.</p>"
+            },
             {
                 "heading": "What are the steps?",
                 "content": "<ol>\n<li><strong>Upload the syllabus.</strong> The units and course outcomes are read from it.</li>\n<li><strong>Set the blueprint:</strong> the split between easy, medium and hard questions, the Bloom&#39;s levels, and the share of marks per unit. Each of the three splits must total 100%.</li>\n<li><strong>Review the per-question table:</strong> marks, time, unit, difficulty, format and Bloom&#39;s level for every question.</li>\n<li><strong>Review and approve each question.</strong></li>\n<li><strong>Produce the paper,</strong> with Set A and Set B if you need two versions.</li>\n</ol>"
@@ -1056,7 +1076,7 @@ export const articles = [
             "NAAC"
         ],
         "publishedAt": "2026-12-07",
-        "updatedAt": "2026-12-23",
+        "updatedAt": "2026-12-29",
         "readTime": "9 min read",
         "author": {
             "name": "BigChalkBox Team (BCBX Innovations)",
@@ -1064,6 +1084,10 @@ export const articles = [
         },
         "heroAnswer": "<p>To calculate CO attainment, count the share of students who reach a target score on the assessments mapped to each course outcome, then convert that share to a level. Blend direct and indirect results with a weighting you choose, for example 80:20. PO attainment is the weighted average of the CO attainments mapped to each programme outcome. Choose your weights and document them.</p>",
         "sections": [
+            {
+                "heading": "How do you calculate CO-PO attainment for NBA?",
+                "content": "<p>Find the share of students who reach your target score on each CO, convert it to a level and blend direct with indirect results, then take the weighted average through the CO-PO matrix for each PO. Check your programme&#39;s current NBA document for targets and weights, as this guide does not claim NBA mandates a formula.</p>"
+            },
             {
                 "heading": "What is CO-PO attainment, and who asks for it?",
                 "content": "<p>A <strong>Course Outcome (CO)</strong> is what a student should be able to do after one course. A <strong>Programme Outcome (PO)</strong> is what a graduate should be able to do after the whole programme. <strong>Attainment</strong> is the evidence that students actually reached those outcomes, not just that the syllabus was taught.</p>\n<p>A workable way to split the work between three roles:</p>\n<ul>\n<li>The <strong>faculty member</strong> runs the numbers for each course.</li>\n<li>The <strong>Controller of Examinations</strong> owns the marks data that feeds direct attainment.</li>\n<li>The <strong>IQAC coordinator</strong> (Internal Quality Assurance Cell) and <strong>HOD</strong> assemble it into the file that accreditation reviewers read.</li>\n</ul>\n<p>The National Board of Accreditation (NBA) has made it mandatory for engineering institutions to adopt the outcome-based education framework for curriculum design, delivery and assessment, and AICTE&#39;s Examination Reform Policy notes that attainment cannot be measured reliably without proper mapping between POs and assessment tools (AICTE, <em>Examination Reform Policy</em>, Nov 2018, p.12; see Sources). That policy dates from 2018, so check the current NBA and AICTE documents for your programme.</p>\n<p>This article does not state a formula that any accreditation body requires. The method below is a worked example; check the current documents of the body you report to, and record the targets and weights you adopt.</p>\n"
@@ -1450,6 +1474,10 @@ export const articles = [
         },
         "heroAnswer": "A question paper moderation checklist covers eight checks before approval, including syllabus coverage, course outcome (CO) mapping, Bloom's level balance, clear wording, equal difficulty across OR choices, and correct mark totals. A moderator signs each item, records changes, and files the result. The checklist below is a practical template, not a regulator-mandated form.",
         "sections": [
+            {
+                "heading": "What is a question paper moderation checklist for university exams?",
+                "content": "<p>Check syllabus coverage, CO mapping, Bloom&#39;s level balance, clear wording, OR-choice parity, marks and totals, the marking scheme and answer key, and paper details. Record what you found and what changed before the paper is approved.</p>"
+            },
             {
                 "heading": "What is question paper moderation, and who does it?",
                 "content": "<p>Moderation is a review of a finished question paper by someone other than the person who set it, before the paper is approved for the exam. The reviewer checks that the paper is fair, clear, within the syllabus and arithmetically correct, and records what was changed.</p>\n<p>This checklist assumes three roles: a <strong>setter</strong> who writes the paper, a <strong>moderator</strong> (for example a Head of Department or senior faculty member) who reviews it, and an <strong>approver</strong> (for example the Controller of Examinations) who releases it. Your institution may name or combine these roles differently, and the IQAC coordinator (Internal Quality Assurance Cell) may need the record afterwards. Use the names your process already uses.</p>"
@@ -2378,7 +2406,7 @@ export const articles = [
             "bottleneck"
         ],
         "publishedAt": "2026-12-23",
-        "updatedAt": "2026-12-23",
+        "updatedAt": "2026-12-29",
         "readTime": "4 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -2386,6 +2414,10 @@ export const articles = [
         },
         "heroAnswer": "Exam results are late when one stage in the chain holds up the rest: paper setting, conduct, script collection, evaluation, tabulation, approval and publishing. Record the days each stage took for one past exam, find the longest, and fix that first. The worksheet below lets an examination branch do this with its own dates.",
         "sections": [
+            {
+                "heading": "How can universities reduce exam result delays?",
+                "content": "<p>Record the days each stage took for a past exam, from paper setting to publishing, then fix the stage holding up the chain. Changing how you evaluate moves the result date only if evaluation is that bottleneck.</p>"
+            },
             {
                 "heading": "Where can the time go between exam and result?",
                 "content": "<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>What happens</th>\n<th>Who owns it</th>\n<th>Days: planned / actual</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Paper setting</td>\n<td>Papers set, moderated, approved</td>\n<td>Setters, HOD, COE</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Conduct</td>\n<td>Exam held</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Script collection</td>\n<td>Scripts gathered and packed</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Evaluation</td>\n<td>Scripts marked</td>\n<td>Evaluators</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Tabulation</td>\n<td>Marks entered and checked</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Approval</td>\n<td>Results reviewed and approved</td>\n<td>COE</td>\n<td>[ ] / [ ]</td>\n</tr>\n<tr>\n<td>Publishing</td>\n<td>Results released</td>\n<td>Examination branch</td>\n<td>[ ] / [ ]</td>\n</tr>\n</tbody></table>\n<p>Adjust the stage names to how your institution runs the chain.</p>"
