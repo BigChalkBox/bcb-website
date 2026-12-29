@@ -274,6 +274,27 @@ Some tools can draft a rubric from a model answer. Whichever tool drafts it, a t
 #### Why is rubric-based AI grading better than holistic AI grading?
 Holistic AI grading gives one overall score. Rubric-based AI grading breaks the score down by criterion, so each mark can be traced to a criterion and explained to the student.
 
+### What Is OBE? Full Form, Meaning and a Simple Example
+URL: https://bigchalkbox.com/blog/what-is-outcome-based-education
+Updated: 2026-12-29
+
+OBE stands for outcome-based education. It designs a programme backwards from what students should be able to do at the end, then plans teaching and assessment to build and check those abilities. Programme outcomes lead to course outcomes, and each exam question is tagged to a course outcome.
+
+#### What is the full form of OBE?
+OBE stands for outcome-based education.
+
+#### What is outcome-based education?
+Outcome-based education is a way of designing a programme backwards from what students should be able to do at the end, then planning teaching and assessment to build and check those abilities.
+
+#### What is the difference between a PO and a CO?
+A programme outcome describes what a graduate can do after the whole programme. A course outcome describes what a student can do after one course, written to support the programme outcomes.
+
+#### Is OBE mandatory?
+AICTE's 2018 Examination Reform Policy says NBA has made OBE mandatory for engineering institutions. The policy dates from 2018, so check the current AICTE and NBA documents for your programme.
+
+#### How do exams fit into OBE?
+Each question is tagged to a course outcome and marks are recorded per question, so results can be summed per outcome.
+
 ### What Is a Question Paper Blueprint? Meaning and an Example
 URL: https://bigchalkbox.com/blog/what-is-a-question-paper-blueprint
 Updated: 2026-12-29
@@ -291,6 +312,30 @@ This article does not claim that any rule requires one. It is a practical planni
 
 #### Where can I build one?
 The free question paper blueprint builder on this site checks that each split totals 100% and compares your questions with the plan.
+
+### What Are Bloom's Taxonomy Levels? The Six Levels Explained
+URL: https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels
+Updated: 2026-12-29
+
+Bloom's taxonomy describes six levels of thinking, from Remember at the bottom to Create at the top. In exams, each question is matched to the level of thinking it asks for, so a paper can be balanced between recall and higher-order questions. AICTE's Examination Reform Policy uses the revised taxonomy, levels 1 to 6, to design and balance questions.
+
+#### What are the six levels of Bloom's taxonomy?
+Remember, Understand, Apply, Analyse, Evaluate and Create, numbered 1 to 6 in the revised taxonomy.
+
+#### What is Bloom's level in a question paper?
+A Bloom's level in a question paper is the kind of thinking a question asks for: remember, understand, apply, analyse, evaluate or create. Each question is tagged with one level.
+
+#### Is a Bloom's level the same as difficulty level?
+No. A Bloom's level describes the kind of thinking a question needs; difficulty describes how hard it is for the students. A recall question can be hard and an application question can be easy.
+
+#### Are Bloom's levels a hierarchy?
+Yes. AICTE's Examination Reform Policy (Nov 2018, p.22) describes the taxonomy as hierarchical: learning at a higher level requires the skills at the lower levels. This article sets no target share for any level.
+
+#### How do I tell a question's level?
+Read what the student must do, not the topic. The command verb is a first clue, but the verb alone is not enough.
+
+#### Where can I plan the split for a paper?
+The free question paper blueprint builder on this site lets you set a Bloom's split and check that it totals 100%.
 
 ### Question Paper Moderation Policy Template: 8 Clauses to Adapt
 URL: https://bigchalkbox.com/blog/question-paper-moderation-policy-template
@@ -496,24 +541,6 @@ Direct attainment uses assessment marks. Indirect attainment uses other evidence
 #### How is PO attainment worked out?
 PO attainment combines the attainment of the COs mapped to that PO, using the CO-PO matrix. The guide linked above shows a full worked example.
 
-### What Is Outcome-Based Education (OBE)? Meaning for Colleges
-URL: https://bigchalkbox.com/blog/what-is-outcome-based-education
-Updated: 2026-12-21
-
-Outcome-based education (OBE) is a way of designing a programme backwards from what students should be able to do at the end. Programme outcomes (POs) are set first, course outcomes (COs) are written to support them, and assessments are designed to show whether each CO was achieved.
-
-#### What is outcome-based education?
-Outcome-based education is a way of designing a programme backwards from what students should be able to do at the end, then planning teaching and assessment to build and check those abilities.
-
-#### What is the difference between a PO and a CO?
-A programme outcome describes what a graduate can do after the whole programme. A course outcome describes what a student can do after one course, written to support the programme outcomes.
-
-#### Is OBE mandatory?
-AICTE's 2018 Examination Reform Policy says NBA has made OBE mandatory for engineering institutions. The policy dates from 2018, so check the current AICTE and NBA documents for your programme.
-
-#### How do exams fit into OBE?
-Each question is tagged to a course outcome and marks are recorded per question, so results can be summed per outcome.
-
 ### What Are Rubric Criteria? Meaning, Marks and an Example
 URL: https://bigchalkbox.com/blog/what-are-rubric-criteria
 Updated: 2026-12-21
@@ -531,24 +558,6 @@ This article gives no fixed number. Use as many as there are separate things wor
 
 #### Who sets the rubric in BigChalkBox?
 Faculty do. BigChalkBox can draft a rubric from the faculty's model answers, and faculty review, edit and approve it before grading.
-
-### What Are Bloom's Taxonomy Levels? The Six Levels Explained
-URL: https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels
-Updated: 2026-12-21
-
-Bloom's taxonomy describes six levels of thinking, from Remember at the bottom to Create at the top. In exams, each question is matched to the level of thinking it asks for, so a paper can be balanced between recall and higher-order questions. AICTE's Examination Reform Policy uses the revised taxonomy, levels 1 to 6, to design and balance questions.
-
-#### What are the six levels of Bloom's taxonomy?
-Remember, Understand, Apply, Analyse, Evaluate and Create, numbered 1 to 6 in the revised taxonomy.
-
-#### Are Bloom's levels a hierarchy?
-Yes. AICTE's Examination Reform Policy (Nov 2018, p.22) describes the taxonomy as hierarchical: learning at a higher level requires the skills at the lower levels. This article sets no target share for any level.
-
-#### How do I tell a question's level?
-Read what the student must do, not the topic. The command verb is a first clue, but the verb alone is not enough.
-
-#### Where can I plan the split for a paper?
-The free question paper blueprint builder on this site lets you set a Bloom's split and check that it totals 100%.
 
 ### Rubric Template for Exam Answers: How to Build One in 5 Steps
 URL: https://bigchalkbox.com/blog/rubric-template-for-exam-answers
