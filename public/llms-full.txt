@@ -95,13 +95,28 @@ It should, and you should test it. BigChalkBox's evaluation handles OR-choice qu
 Faculty should. In BigChalkBox, faculty can change any mark and the first AI mark stays on record.
 
 #### How should we pilot a digital evaluation system?
-Scan the booklets of two or three of your own courses, including one paper with OR choices, have faculty mark a sample independently, and compare the differences before you decide.
+Take 100 to 200 sheets your faculty have already marked, hide the original marks, compare question by question, and read the gap against how far two human examiners differ. The steps are in How do we pilot AI answer-sheet evaluation on 100 to 200 sheets?.
 
 #### Does it work with scanned handwritten booklets in our usual format?
 BigChalkBox takes one PDF per student, uploaded in a batch. Check this against your own booklet format in a pilot.
 
 #### Is there a free pilot?
 BigChalkBox offers a free pilot to institutions.
+
+#### How many sheets do we need for a pilot?
+We suggest 100 to 200 sheets your faculty have already marked, taken from two or three courses rather than from one.
+
+#### Why hide the original marks?
+So the run is a real test. The evaluation must not see the original marks; keep them only to compare with afterwards.
+
+#### Why compare with a second examiner?
+Two examiners can differ on the same sheet, so the gap between them is your yardstick. Read the evaluation's gap next to it, not next to zero.
+
+#### Can we pilot on our own papers?
+BigChalkBox offers a free pilot to institutions.
+
+#### What if the evaluation and the examiner disagree?
+Faculty read those sheets. Faculty can change any mark, and the first AI mark stays on record.
 
 ### Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
 URL: https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation
