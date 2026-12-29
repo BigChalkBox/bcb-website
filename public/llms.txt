@@ -48,6 +48,12 @@
 
 ## Blog
 
+- https://bigchalkbox.com/blog/best-exam-grading-software-india-2026 — How to Choose a Digital Evaluation System in India: A Buyer's Checklist
+- https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation — Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
+- https://bigchalkbox.com/blog/co-po-mapping-examples — CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
+- https://bigchalkbox.com/blog/direct-and-indirect-attainment — Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend
+- https://bigchalkbox.com/blog/question-paper-blueprint-template — Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example
+- https://bigchalkbox.com/blog/co-attainment-calculation-excel — CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
 - https://bigchalkbox.com/blog/co-po-attainment-calculation — How to Calculate CO-PO Attainment: Step-by-Step Method With a Worked Example
 - https://bigchalkbox.com/blog/cie-vs-see-what-each-should-assess — CIE vs SEE: What Each Should Assess, According to AICTE's 2018 Policy
 - https://bigchalkbox.com/blog/co-attainment-for-lab-and-project-courses — CO Attainment for Lab and Project Courses: Using Rubric Scores
@@ -61,12 +67,6 @@
 - https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels — What Are Bloom's Taxonomy Levels? The Six Levels Explained
 - https://bigchalkbox.com/blog/rubric-template-for-exam-answers — Rubric Template for Exam Answers: How to Build One in 5 Steps
 - https://bigchalkbox.com/blog/automated-exam-evaluation-software-india — Automated Exam Evaluation: What the Software Does and What Faculty Keep
-- https://bigchalkbox.com/blog/best-exam-grading-software-india-2026 — How to Choose a Digital Evaluation System in India: A Buyer's Checklist
-- https://bigchalkbox.com/blog/onscreen-marking-vs-manual-evaluation — Onscreen Marking vs Manual Evaluation: What Changes and How to Evaluate a System
-- https://bigchalkbox.com/blog/co-po-mapping-examples — CO-PO Mapping Examples: Four Sample Matrices and How to Justify Each Entry
-- https://bigchalkbox.com/blog/co-attainment-calculation-excel — CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
-- https://bigchalkbox.com/blog/direct-and-indirect-attainment — Direct and Indirect Attainment: What Counts, How to Convert a Survey, How to Blend
-- https://bigchalkbox.com/blog/question-paper-blueprint-template — Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example
 - https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading — AI Grading vs Manual Grading: What Changes for Faculty
 - https://bigchalkbox.com/blog/lms-vs-ai-grading-software — LMS vs AI Grading Software: 4 Missing Features
 - https://bigchalkbox.com/blog/exam-checking-software-for-universities — Exam Checking Software for Universities: What to Look For
