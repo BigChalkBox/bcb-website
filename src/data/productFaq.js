@@ -28,3 +28,25 @@ export const faqPageLd = faq => ({
     '@type': 'FAQPage',
     mainEntity: faq.items.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
 })
+
+// /products/reports FAQ (hive/drafts/products-reports-1229.md, fact-checked in hive/factchecks/about-pages-1229.md)
+export const reportsFaq = {
+    items: [
+        { question: 'What reports does BigChalkBox produce?', answer: 'BigChalkBox has eight reports: student report with the marked sheet, question-wise analysis, class performance, CO mapping, CO-PO mapping, detailed paper-wise report, marks sheet and evaluation status report.' },
+        { question: 'What do you need from us for the CO-PO report?', answer: 'The mapping is built from the outcomes and CO-PO matrix your institution supplies.' },
+        { question: 'Does it replace faculty review?', answer: 'No. Faculty keep the final say on every mark.' },
+        { question: 'Is there a free option?', answer: 'Yes. This site has a free CO-PO attainment calculator and a free Excel workbook, each linked on this page.' },
+    ],
+}
+
+// /about FAQ (hive/drafts/about-1229.md, fact-checked in hive/factchecks/about-pages-1229.md)
+export const aboutFaq = {
+    items: [
+        { question: 'Who makes BigChalkBox?', answer: 'BigChalkBox is made by BCBX Innovations Private Limited, a company based in India.' },
+        { question: 'Is BigChalkBox the same as BCBX?', answer: 'BigChalkBox is the product suite. BCBX is the short form of the company name, BCBX Innovations Private Limited.' },
+        { question: 'What does BigChalkBox do?', answer: 'BigChalkBox is an AI examination suite for Indian universities. It has four parts: question bank, question paper generation, evaluation of handwritten answer sheets, and reports. Faculty keep the final say on every mark.' },
+        { question: 'Who uses BigChalkBox?', answer: 'BigChalkBox is in paid use at two universities and one coaching institute in India.' },
+        { question: 'Does AI decide the final marks?', answer: 'No. Faculty can change any mark, and the first AI mark stays on record.' },
+        { question: 'How do I book a demo?', answer: 'Use the book a demo form on this site, or write to admin@bigchalkbox.com.' },
+    ],
+}

@@ -38,6 +38,12 @@ export default function sitemap() {
         },
 
         {
+            url: `${baseUrl}/products/reports`,
+            lastModified: new Date('2026-12-29'),
+            changeFrequency: 'monthly',
+            priority: 0.85,
+        },
+        {
             url: `${baseUrl}/pricing`,
             lastModified: new Date(),
             changeFrequency: 'monthly',

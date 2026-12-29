@@ -118,6 +118,16 @@ export default function QPModerationPage({ answer = null }) {
           <p style={{ marginTop: '1.5rem', color: 'var(--color-ink-soft)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 500 }}>
             Preparing for a moderation meeting? Read our <Link href="/blog/question-paper-moderation-checklist" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>question paper moderation checklist</Link> and how to <Link href="/blog/how-to-map-exam-questions-to-blooms-taxonomy" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>map exam questions to Bloom&apos;s Taxonomy</Link>.
           </p>
+          {/* QuickPass line: fact-checker's wording (hive/factchecks/about-pages-1229.md rows 20-21); links only otherwise */}
+          <h3 style={{ marginTop: '2.5rem', marginBottom: '0.75rem', fontSize: '1.25rem', fontWeight: 700, color: 'var(--color-ink)' }}>Related: QuickPass paper analysis</h3>
+          <p style={{ color: 'var(--color-ink-soft)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 500, margin: 0 }}>
+            QuickPass™ paper analysis, part of BigChalkBox&apos;s answer sheet evaluation, checks a draft question paper before the exam and returns a quality report with recommendations and a Paper Health Score from 0 to 100. <Link href="/products/dases" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>See BigChalkBox&apos;s evaluation</Link>
+          </p>
+          <ul style={{ marginTop: '1rem', paddingLeft: '1.25rem', color: 'var(--color-ink-soft)', fontSize: '0.95rem', lineHeight: 1.8, fontWeight: 500 }}>
+            <li><Link href="/blog/question-paper-moderation-policy-template" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Question paper moderation policy template</Link></li>
+            <li><Link href="/blog/what-is-question-paper-moderation" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>What is question paper moderation?</Link></li>
+            <li><Link href="/blog/question-paper-moderation-checklist" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Question paper moderation checklist</Link></li>
+          </ul>
         </div>
       </section>
 

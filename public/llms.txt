@@ -24,6 +24,7 @@
 - https://bigchalkbox.com/products/dases — AI handwritten answer sheet evaluation
 - https://bigchalkbox.com/products/qp-generation — Question paper generator: blueprint, Set A/B
 - https://bigchalkbox.com/products/qp-moderation — AI question paper moderation
+- https://bigchalkbox.com/products/reports — CO-PO Reports and Attainment Figures for Exams
 - https://bigchalkbox.com/careers — Careers at BCBX Innovations
 
 ## Free Tools
