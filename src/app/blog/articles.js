@@ -1614,8 +1614,8 @@ export const articles = [
         "slug": "what-is-a-rubric-in-ai",
         "isHtml": true,
         "title": "What is a Rubric in AI? Meaning & How It Works",
-        "metaTitle": "What Is a Rubric in AI? Meaning, Example, How It Works",
-        "metaDescription": "Rubric meaning in AI: a set of criteria used to score an answer criterion by criterion, with marks for each. See a worked example and how it works.",
+        "metaTitle": "What Is a Rubric in AI? Rubrics Explained With an Example",
+        "metaDescription": "A rubric in AI is a set of criteria an AI model uses to score an answer, with marks for each criterion. See the meaning, an example and how it works.",
         "description": "A rubric in AI is a structured set of evaluation criteria that an artificial intelligence model uses to score and grade subjective content. Learn the meaning, definition, and how rubric-based AI grading works.",
         "category": "Glossary & Definitions",
         "tags": [
@@ -1673,7 +1673,8 @@ export const articles = [
         "slug": "what-is-question-paper-moderation",
         "isHtml": true,
         "title": "What Is Question Paper Moderation? Meaning, Steps and an Example",
-        "metaTitle": "What Is Question Paper Moderation? Meaning and an Example",
+        "metaTitle": "What Is Question Paper Moderation? Meaning and Checks",
+        "metaDescription": "Question paper moderation is a review of a finished paper by someone other than the setter, before approval. See what it checks and a short example.",
         "description": "Question paper moderation is an independent review of a finished paper before approval. See what it checks, who does it and a short worked example.",
         "category": "Glossary & Definitions",
         "tags": [
