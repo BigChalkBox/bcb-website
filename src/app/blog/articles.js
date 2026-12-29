@@ -1795,9 +1795,9 @@ export const articles = [
     {
         "slug": "what-is-outcome-based-education",
         "isHtml": true,
-        "title": "What Is Outcome-Based Education (OBE)? Meaning for Colleges",
-        "metaTitle": "What Is Outcome-Based Education (OBE)? Simple Meaning",
-        "description": "Outcome-based education (OBE) designs teaching and assessment backwards from what students should be able to do. Meaning, the PO-CO chain and an example.",
+        "title": "What Is OBE? Full Form, Meaning and a Simple Example",
+        "metaTitle": "What Is OBE? Full Form, Meaning and a Simple Example",
+        "description": "OBE stands for outcome-based education. It designs teaching and assessment backwards from what students should be able to do, with an example.",
         "category": "Glossary & Definitions",
         "tags": [
             "outcome based education",
@@ -1806,13 +1806,13 @@ export const articles = [
             "course outcomes"
         ],
         "publishedAt": "2026-12-21",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-29",
         "readTime": "2 min read",
         "author": {
             "name": "BigChalkBox Team",
             "type": "Organization"
         },
-        "heroAnswer": "Outcome-based education (OBE) is a way of designing a programme backwards from what students should be able to do at the end. Programme outcomes (POs) are set first, course outcomes (COs) are written to support them, and assessments are designed to show whether each CO was achieved.",
+        "heroAnswer": "OBE stands for outcome-based education. It designs a programme backwards from what students should be able to do at the end, then plans teaching and assessment to build and check those abilities. Programme outcomes lead to course outcomes, and each exam question is tagged to a course outcome.",
         "sections": [
             {
                 "heading": "What does outcome-based education mean?",
@@ -1840,6 +1840,10 @@ export const articles = [
             }
         ],
         "faqItems": [
+            {
+                "question": "What is the full form of OBE?",
+                "answer": "OBE stands for outcome-based education."
+            },
             {
                 "question": "What is outcome-based education?",
                 "answer": "Outcome-based education is a way of designing a programme backwards from what students should be able to do at the end, then planning teaching and assessment to build and check those abilities."
@@ -1985,7 +1989,7 @@ export const articles = [
         "slug": "what-are-blooms-taxonomy-levels",
         "isHtml": true,
         "title": "What Are Bloom's Taxonomy Levels? The Six Levels Explained",
-        "metaTitle": "Bloom's Taxonomy Levels: The Six Levels With Examples",
+        "metaTitle": "Bloom's Taxonomy Levels: Six Levels, Examples, Use in Papers",
         "description": "Bloom's taxonomy has six levels, from Remember to Create. See what each level asks a student to do, with example questions and how to balance a paper.",
         "category": "Glossary & Definitions",
         "tags": [
@@ -1994,7 +1998,7 @@ export const articles = [
             "exam question levels"
         ],
         "publishedAt": "2026-12-21",
-        "updatedAt": "2026-12-21",
+        "updatedAt": "2026-12-29",
         "readTime": "2 min read",
         "author": {
             "name": "BigChalkBox Team",
@@ -2005,6 +2009,10 @@ export const articles = [
             {
                 "heading": "What are the six levels?",
                 "content": "<p>AICTE, <em>Examination Reform Policy</em>, Nov 2018, pp.21-24 uses the revised Bloom&#39;s taxonomy, levels 1 to 6. The example questions below are illustrative, not from any paper.</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Name</th>\n<th>What the student does</th>\n<th>Example question</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1</td>\n<td>Remember</td>\n<td>Recalls facts</td>\n<td>Define a primary key.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Understand</td>\n<td>Explains in own words</td>\n<td>Explain why a table needs a primary key.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Apply</td>\n<td>Uses an idea in a new case</td>\n<td>Choose a primary key for a given student table.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Analyse</td>\n<td>Breaks a case into parts</td>\n<td>Compare two candidate keys for this table.</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Evaluate</td>\n<td>Judges and justifies</td>\n<td>Justify which key suits a large database.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Create</td>\n<td>Designs something new</td>\n<td>Design a schema for a library, with keys.</td>\n</tr>\n</tbody></table>"
+            },
+            {
+                "heading": "What is a Bloom's level in a question paper?",
+                "content": "<p>A Bloom&#39;s level in a question paper is the kind of thinking a question asks for: remember, understand, apply, analyse, evaluate or create. Each question is tagged with one level, and the marks at each level show whether the paper mostly tests recall or also tests application and analysis.</p>\n<p>To tag a real paper, see <a href=\"/blog/how-to-map-exam-questions-to-blooms-taxonomy\">how to map exam questions to Bloom&#39;s Taxonomy</a>. To plan the split, use the <a href=\"/tools/question-paper-blueprint-builder\">free question paper blueprint builder</a>.</p>"
             },
             {
                 "heading": "How do I know which level a question is?",
@@ -2027,6 +2035,14 @@ export const articles = [
             {
                 "question": "What are the six levels of Bloom's taxonomy?",
                 "answer": "Remember, Understand, Apply, Analyse, Evaluate and Create, numbered 1 to 6 in the revised taxonomy."
+            },
+            {
+                "question": "What is Bloom's level in a question paper?",
+                "answer": "A Bloom's level in a question paper is the kind of thinking a question asks for: remember, understand, apply, analyse, evaluate or create. Each question is tagged with one level."
+            },
+            {
+                "question": "Is a Bloom's level the same as difficulty level?",
+                "answer": "No. A Bloom's level describes the kind of thinking a question needs; difficulty describes how hard it is for the students. A recall question can be hard and an application question can be easy."
             },
             {
                 "question": "Are Bloom's levels a hierarchy?",

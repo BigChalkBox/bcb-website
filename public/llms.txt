@@ -59,7 +59,9 @@
 - https://bigchalkbox.com/blog/question-paper-moderation-checklist — Question Paper Moderation Checklist: What to Check Before You Approve a Paper
 - https://bigchalkbox.com/blog/question-paper-blueprint-template — Question Paper Blueprint Template: Fill-in Tables and a Worked 100-Mark Example
 - https://bigchalkbox.com/blog/what-is-a-rubric-in-ai — What is a Rubric in AI? Meaning & How It Works
+- https://bigchalkbox.com/blog/what-is-outcome-based-education — What Is OBE? Full Form, Meaning and a Simple Example
 - https://bigchalkbox.com/blog/what-is-a-question-paper-blueprint — What Is a Question Paper Blueprint? Meaning and an Example
+- https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels — What Are Bloom's Taxonomy Levels? The Six Levels Explained
 - https://bigchalkbox.com/blog/question-paper-moderation-policy-template — Question Paper Moderation Policy Template: 8 Clauses to Adapt
 - https://bigchalkbox.com/blog/co-attainment-calculation-excel — CO Attainment Calculation in Excel: Free Workbook, Layout and Formulas
 - https://bigchalkbox.com/blog/exam-checking-software-for-universities — Exam Checking Software for Universities: What to Look For
@@ -70,9 +72,7 @@
 - https://bigchalkbox.com/blog/how-to-create-accurate-answer-key-university-exams — How to Create an Accurate Answer Key for University Exams
 - https://bigchalkbox.com/blog/what-is-question-paper-moderation — What Is Question Paper Moderation? Meaning, Steps and an Example
 - https://bigchalkbox.com/blog/what-is-co-po-attainment — What Is CO-PO Attainment? Meaning in Plain Words
-- https://bigchalkbox.com/blog/what-is-outcome-based-education — What Is Outcome-Based Education (OBE)? Meaning for Colleges
 - https://bigchalkbox.com/blog/what-are-rubric-criteria — What Are Rubric Criteria? Meaning, Marks and an Example
-- https://bigchalkbox.com/blog/what-are-blooms-taxonomy-levels — What Are Bloom's Taxonomy Levels? The Six Levels Explained
 - https://bigchalkbox.com/blog/rubric-template-for-exam-answers — Rubric Template for Exam Answers: How to Build One in 5 Steps
 - https://bigchalkbox.com/blog/answer-sheet-evaluation-vs-manual-grading — AI Grading vs Manual Grading: What Changes for Faculty
 - https://bigchalkbox.com/blog/lms-vs-ai-grading-software — LMS vs AI Grading Software: 4 Missing Features
